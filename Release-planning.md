@@ -1,27 +1,25 @@
-## Release planning
-
 + `x` - Done or already released
 + `o` - Currently in progress
 + `(o)` - Scheduled for that release but not in progress yet
 
 <table>
   <tr>
-  	<th>Date</th>
-  	<th>Jun 2012</th>
-  	<th>Jul 2012</th>
-  	<th>Aug 2012</th>
-  	<th>Sep 2012</th>
-  	<th>…</th>
-  	<th>Oct 2012 / Spring One</th>
+    <th>Date</th>
+    <th>Jun 2012</th>
+    <th>Jul 2012</th>
+    <th>Aug 2012</th>
+    <th>Sep 2012</th>
+    <th>…</th>
+    <th>Oct 2012 / Spring One</th>
   </tr>
   <tr>
-  	<th>Commons</th>
-  	<th>1.3.0 GA</th>
-  	<th>1.4.0 M1</th>
-  	<th>1.4.0 RC</th>
-  	<th>1.4.0 GA</th>
-  	<th>…</th>
-  	<th>1.5.0 M1</th>
+    <th>Commons</th>
+    <th>1.3.0 GA</th>
+    <th>1.4.0 M1</th>
+    <th>1.4.0 RC</th>
+    <th>1.4.0 GA</th>
+    <th>…</th>
+    <th>1.5.0 M1</th>
   </tr>
   <tr>
     <td>JavaConfig</td>
@@ -60,13 +58,13 @@
     <td>-</td>
   </tr>
   <tr>
-  	<th>JPA</th>
-  	<th>1.1.0 GA</th>
-  	<th>1.2.0 M1</th>
-  	<th>1.2.0 RC</th>
-  	<th>1.2.0 GA</th>
-  	<th></th>
-  	<th>1.3.0 M1</th>
+    <th>JPA</th>
+    <th>1.1.0 GA</th>
+    <th>1.2.0 M1</th>
+    <th>1.2.0 RC</th>
+    <th>1.2.0 GA</th>
+    <th></th>
+    <th>1.3.0 M1</th>
   </tr>
   <tr>
     <td>CDI</td>
@@ -87,13 +85,13 @@
     <td>-</td>
   </tr>
   <tr>
-  	<th>MongoDB</th>
-  	<th>1.1.0 M1</th>
-  	<th>1.1.0 M2</th>
-  	<th>1.1.0 RC1</th>
-  	<th>1.1.0 GA</th>
-  	<th></th>
-  	<th>1.2.0 M1</th>
+    <th>MongoDB</th>
+    <th>1.1.0 M1</th>
+    <th>1.1.0 M2</th>
+    <th>1.1.0 RC1</th>
+    <th>1.1.0 GA</th>
+    <th></th>
+    <th>1.2.0 M1</th>
   </tr>
   <tr>
     <td>GridFS</td>
@@ -132,13 +130,13 @@
     <td>-</td>
   </tr>
   <tr>
-  	<th>Neo4j</th>
-  	<th>2.1.0 RC1</th>
-  	<th>2.1.0 RC2</th>
-  	<th></th>
-  	<th>2.1.0 GA</th>
-  	<th></th>
-  	<th>2.2.0 M1</th>
+    <th>Neo4j</th>
+    <th>2.1.0 RC1</th>
+    <th>2.1.0 RC2</th>
+    <th></th>
+    <th>2.1.0 GA</th>
+    <th></th>
+    <th>2.2.0 M1</th>
   </tr>
   <tr>
     <td>JavaConfig</td>
@@ -159,13 +157,13 @@
     <td>-</td>
   </tr>
   <tr>
-  	<th>Gemfire</th>
-  	<th>1.2.0 M1</th>
-  	<th>1.2.0 M2</th>
-  	<th>1.2.0 RC1</th>
-  	<th>1.2.0 GA</th>
-  	<th></th>
-  	<th>1.3.0 M1</th>
+    <th>Gemfire</th>
+    <th>1.2.0 M1</th>
+    <th>1.2.0 M2</th>
+    <th>1.2.0 RC1</th>
+    <th>1.2.0 GA</th>
+    <th></th>
+    <th>1.3.0 M1</th>
   </tr>
   <tr>
     <td>Mapping support</td>
@@ -222,13 +220,13 @@
     <td>-</td>
   </tr>
   <tr>
-  	<th>REST exporters</th>
-  	<th>1.0.0 RC1</th>
-  	<th></th>
-  	<th>1.0.0 RC2</th>
-  	<th>1.0.0 GA</th>
-  	<th></th>
-  	<th>1.1.0 M1</th>
+    <th>REST exporters</th>
+    <th>1.0.0 RC1</th>
+    <th></th>
+    <th>1.0.0 RC2</th>
+    <th>1.0.0 GA</th>
+    <th></th>
+    <th>1.1.0 M1</th>
   </tr>
   <tr>
     <td>Pagination</td>
