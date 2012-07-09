@@ -287,20 +287,20 @@
 + X - GridFS support
 + X - JSR-303 validation
 + X - CDI integration
-+ X - Keywords: Start(s|ing)With, End(s|ing)With, Contain(s|ing), After, Before
++ X - Keywords: `Start(s|ing)With`, `End(s|ing)With`, `Contain(s|ing)`, `After`, `Before`
 
 ### Neo4j 2.1
 
 + O - JavaConfig for repositories (Upgrade to Spring Data Commons 1.4)
 + CDI integration
-+ Keywords: Start(s|ing)With, End(s|ing)With, Contain(s|ing), After, Before
++ Keywords: `Start(s|ing)With`, `End(s|ing)With`, `Contain(s|ing)`, `After`, `Before`
 
 ### Gemfire 1.2
 
 + O - JavaConfig for repositories Upgrade to Spring Data Commons 1.4
 + X - Initial support for commons mapping (PDX)
 + X - Initial repository support
-+ Keywords: Start(s|ing)With, End(s|ing)With, Contain(s|ing), After, Before
++ Keywords: `Start(s|ing)With`, `End(s|ing)With`, `Contain(s|ing)`, `After`, `Before`
 + Complete cache namespace
 + CDI (?)
 
