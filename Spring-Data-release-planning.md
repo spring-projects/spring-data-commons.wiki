@@ -1,5 +1,3 @@
-# Spring Data Commons
-
 ## Release planning
 
 + `x` - Done or already released
