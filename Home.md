@@ -264,6 +264,12 @@
 
 ## Major themes
 
+### Overall
+
++ Consolidate release process for Maven based projects (all except Gemfire)
+  + Consolidate distribution assemblies being built by special profile instead of Maven site
+  + Create additional assembly distributions for static artifacts (distribution, javadoc, reference docs)
+
 ### Commons 1.4
 
 + O - JavaConfig for repositories
