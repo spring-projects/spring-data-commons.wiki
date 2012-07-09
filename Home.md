@@ -18,12 +18,12 @@
   </tr>
   <tr>
   	<th>Commons</th>
-  	<td>1.3.0 GA</td>
-  	<td>1.4.0 M1</td>
-  	<td>1.4.0 RC</td>
-  	<td>1.4.0 GA</td>
-  	<td>…</td>
-  	<td>1.5.0 M1</td>
+  	<th>1.3.0 GA</th>
+  	<th>1.4.0 M1</th>
+  	<th>1.4.0 RC</th>
+  	<th>1.4.0 GA</th>
+  	<th>…</th>
+  	<th>1.5.0 M1</th>
   </tr>
   <tr>
     <td>JavaConfig</td>
@@ -63,12 +63,12 @@
   </tr>
   <tr>
   	<th>JPA</th>
-  	<td>1.1.0 GA</td>
-  	<td>1.2.0 M1</td>
-  	<td>1.2.0 RC</td>
-  	<td>1.2.0 GA</td>
-  	<td></td>
-  	<td>1.3.0 M1</td>
+  	<th>1.1.0 GA</th>
+  	<th>1.2.0 M1</th>
+  	<th>1.2.0 RC</th>
+  	<th>1.2.0 GA</th>
+  	<th></th>
+  	<th>1.3.0 M1</th>
   </tr>
   <tr>
     <td>CDI</td>
@@ -90,12 +90,12 @@
   </tr>
   <tr>
   	<th>MongoDB</th>
-  	<td>1.1.0 M1</td>
-  	<td>1.1.0 M2</td>
-  	<td>1.1.0 RC1</td>
-  	<td>1.1.0 GA</td>
-  	<td></td>
-  	<td>1.2.0 M1</td>
+  	<th>1.1.0 M1</th>
+  	<th>1.1.0 M2</th>
+  	<th>1.1.0 RC1</th>
+  	<th>1.1.0 GA</th>
+  	<th></th>
+  	<th>1.2.0 M1</th>
   </tr>
   <tr>
     <td>GridFS</td>
@@ -135,12 +135,12 @@
   </tr>
   <tr>
   	<th>Neo4j</th>
-  	<td>2.1.0 RC1</td>
-  	<td>2.1.0 RC2</td>
-  	<td></td>
-  	<td>2.1.0 GA</td>
-  	<td></td>
-  	<td>2.2.0 M1</td>
+  	<th>2.1.0 RC1</th>
+  	<th>2.1.0 RC2</th>
+  	<th></th>
+  	<th>2.1.0 GA</th>
+  	<th></th>
+  	<th>2.2.0 M1</th>
   </tr>
   <tr>
     <td>JavaConfig</td>
@@ -162,12 +162,12 @@
   </tr>
   <tr>
   	<th>Gemfire</th>
-  	<td>1.2.0 M1</td>
-  	<td>1.2.0 M2</td>
-  	<td>1.2.0 RC1</td>
-  	<td>1.2.0 GA</td>
-  	<td></td>
-  	<td>1.3.0 M1</td>
+  	<th>1.2.0 M1</th>
+  	<th>1.2.0 M2</th>
+  	<th>1.2.0 RC1</th>
+  	<th>1.2.0 GA</th>
+  	<th></th>
+  	<th>1.3.0 M1</th>
   </tr>
   <tr>
     <td>Mapping support</td>
@@ -225,12 +225,12 @@
   </tr>
   <tr>
   	<th>REST exporters</th>
-  	<td>1.0.0 RC1</td>
-  	<td></td>
-  	<td>1.0.0 RC2</td>
-  	<td>1.0.0 GA</td>
-  	<td></td>
-  	<td>1.1.0 M1</td>
+  	<th>1.0.0 RC1</th>
+  	<th></th>
+  	<th>1.0.0 RC2</th>
+  	<th>1.0.0 GA</th>
+  	<th></th>
+  	<th>1.1.0 M1</th>
   </tr>
   <tr>
     <td>Pagination</td>
