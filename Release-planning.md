@@ -22,7 +22,7 @@
     <th>1.5.0 M1</th>
   </tr>
   <tr>
-    <td>JavaConfig</td>
+    <td><a href="https://jira.springsource.org/browse/DATACMNS-47">DATACMNS-47</a> - JavaConfig</td>
     <td>-</td>
     <td></td>
     <td>-</td>
@@ -31,7 +31,7 @@
     <td>-</td>
   </tr>
   <tr>
-    <td>Repo initializers</td>
+    <td><a href="https://jira.springsource.org/browse/DATACMNS-58">DATACMNS-58</a> - Repo initializers</td>
     <td>-</td>
     <td>x</td>
     <td>-</td>
@@ -49,7 +49,7 @@
     <td>-</td>
   </tr>
   <tr>
-    <td>Marshaled domain classes</td>
+    <td><a href="https://jira.springsource.org/browse/DATACMNS-164">DATACMNS-164</a> - Marshaled domain classes</td>
     <td>-</td>
     <td>o</td>
     <td>-</td>
@@ -76,7 +76,7 @@
     <td>-</td>
   </tr>
   <tr>
-    <td>JavaConfig</td>
+    <td><a href="https://jira.springsource.org/browse/DATAJPA-69">DATAJPA-69</a> JavaConfig</td>
     <td>-</td>
     <td>o</td>
     <td>-</td>
@@ -94,7 +94,7 @@
     <th>1.2.0 M1</th>
   </tr>
   <tr>
-    <td>GridFS</td>
+    <td><a href="https://jira.springsource.org/browse/DATAMONGO-6">DATAMONGO-6</a> - GridFS</td>
     <td>x</td>
     <td>-</td>
     <td>-</td>
@@ -103,7 +103,7 @@
     <td>-</td>
   </tr>
   <tr>
-    <td>JSR-303</td>
+    <td><a href="https://jira.springsource.org/browse/DATAMONGO-36">DATAMONGO-36</a> - JSR-303</td>
     <td>x</td>
     <td>-</td>
     <td>-</td>
@@ -112,7 +112,7 @@
     <td>-</td>
   </tr>
   <tr>
-    <td>CDI</td>
+    <td><a href="https://jira.springsource.org/browse/DATAMONGO-356">DATAMONGO-356</a> - CDI</td>
     <td>x</td>
     <td>-</td>
     <td>-</td>
@@ -121,7 +121,7 @@
     <td>-</td>
   </tr>
   <tr>
-    <td>JavaConfig</td>
+    <td><a href="https://jira.springsource.org/browse/DATAMONGO-476">DATAMONGO-476</a> - JavaConfig</td>
     <td>-</td>
     <td>o</td>
     <td>-</td>
@@ -139,7 +139,7 @@
     <th>2.2.0 M1</th>
   </tr>
   <tr>
-    <td>JavaConfig</td>
+    <td><a href="https://jira.springsource.org/browse/DATAGRAPH-266"DATAGRAPH-266</a> JavaConfig</td>
     <td>-</td>
     <td>o</td>
     <td>-</td>
@@ -166,7 +166,7 @@
     <th>1.3.0 M1</th>
   </tr>
   <tr>
-    <td>Mapping support</td>
+    <td><a href="https://jira.springsource.org/browse/SGF-82">SGF-82</a> - Mapping support</td>
     <td>x</td>
     <td>-</td>
     <td>-</td>
@@ -175,7 +175,7 @@
     <td>-</td>
   </tr>
   <tr>
-    <td>Repository support</td>
+    <td><a href="https://jira.springsource.org/browse/SGF-83">SGF-83</a> - Repository support</td>
     <td>x</td>
     <td>-</td>
     <td>-</td>
@@ -184,7 +184,7 @@
     <td>-</td>
   </tr>
   <tr>
-    <td>JavaConfig</td>
+    <td><a href="https://jira.springsource.org/browse/SGF-102">SGF-102</a> JavaConfig</td>
     <td>-</td>
     <td>(o)</td>
     <td>-</td>
