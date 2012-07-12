@@ -42,8 +42,8 @@
   <tr>
     <td>Developer guide</td>
     <td>-</td>
-    <td>(o)</td>
     <td>-</td>
+    <td>(o)</td>
     <td>-</td>
     <td></td>
     <td>-</td>
