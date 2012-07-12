@@ -274,6 +274,15 @@
     <td>(o)</td>
   </tr>
   <tr>
+    <td>Ditch Views for HttpMessageConverters</td>
+    <td>-</td>
+    <td>-</td>
+    <td>(o)</td>
+    <td>-</td>
+    <td></td>
+    <td>-</td>
+  </tr>
+  <tr>
     <td>XML support</td>
     <td>-</td>
     <td>-</td>
