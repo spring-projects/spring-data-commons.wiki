@@ -6,8 +6,8 @@
   <tr>
     <th>Date</th>
     <th>Jun 2012</th>
-    <th>Jul 2012</th>
-    <th>Aug 2012</th>
+    <th>Jul 23rd, 2012</th>
+    <th>Aug 3rd, 2012</th>
     <th>Aug 15th, 2012</th>
     <th>…</th>
     <th>Oct 2012 / Spring One</th>
