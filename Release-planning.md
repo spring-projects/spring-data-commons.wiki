@@ -24,7 +24,7 @@
   <tr>
     <td><a href="https://jira.springsource.org/browse/DATACMNS-47">DATACMNS-47</a> - JavaConfig</td>
     <td>-</td>
-    <td></td>
+    <td>o</td>
     <td>-</td>
     <td>-</td>
     <td></td>
