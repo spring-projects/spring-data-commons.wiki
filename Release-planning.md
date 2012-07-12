@@ -244,7 +244,7 @@
     <td>-</td>
     <td>-</td>
     <td></td>
-    <td>-</td>
+    <td>(o)</td>
   </tr>
   <tr>
     <td>Non-CrudRepositories</td>
