@@ -211,6 +211,24 @@
     <td>-</td>
   </tr>
   <tr>
+    <td>Indexing</td>
+    <td>-</td>
+    <td>(o)</td>
+    <td>-</td>
+    <td>-</td>
+    <td></td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>Associations</td>
+    <td>-</td>
+    <td>(o)</td>
+    <td>-</td>
+    <td>-</td>
+    <td></td>
+    <td>-</td>
+  </tr>
+  <tr>
     <td>CDI (?)</td>
     <td>-</td>
     <td>-</td>
