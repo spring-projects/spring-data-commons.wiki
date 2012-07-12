@@ -67,7 +67,7 @@
     <th>1.3.0 M1</th>
   </tr>
   <tr>
-    <td>CDI</td>
+    <td><a href="https://jira.springsource.org/browse/DATAJPA-211">DATAJPA-211</a> - CDI</td>
     <td>x</td>
     <td>-</td>
     <td>-</td>
