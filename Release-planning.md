@@ -139,7 +139,7 @@
     <th>2.2.0 M1</th>
   </tr>
   <tr>
-    <td><a href="https://jira.springsource.org/browse/DATAGRAPH-266"DATAGRAPH-266</a> - JavaConfig</td>
+    <td><a href="https://jira.springsource.org/browse/DATAGRAPH-266">DATAGRAPH-266</a> - JavaConfig</td>
     <td>-</td>
     <td>o</td>
     <td>-</td>
