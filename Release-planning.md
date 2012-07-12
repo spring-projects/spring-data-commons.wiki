@@ -76,7 +76,7 @@
     <td>-</td>
   </tr>
   <tr>
-    <td><a href="https://jira.springsource.org/browse/DATAJPA-69">DATAJPA-69</a> JavaConfig</td>
+    <td><a href="https://jira.springsource.org/browse/DATAJPA-69">DATAJPA-69</a> - JavaConfig</td>
     <td>-</td>
     <td>o</td>
     <td>-</td>
@@ -139,7 +139,7 @@
     <th>2.2.0 M1</th>
   </tr>
   <tr>
-    <td><a href="https://jira.springsource.org/browse/DATAGRAPH-266"DATAGRAPH-266</a> JavaConfig</td>
+    <td><a href="https://jira.springsource.org/browse/DATAGRAPH-266"DATAGRAPH-266</a> - JavaConfig</td>
     <td>-</td>
     <td>o</td>
     <td>-</td>
@@ -184,7 +184,7 @@
     <td>-</td>
   </tr>
   <tr>
-    <td><a href="https://jira.springsource.org/browse/SGF-102">SGF-102</a> JavaConfig</td>
+    <td><a href="https://jira.springsource.org/browse/SGF-102">SGF-102</a> - JavaConfig</td>
     <td>-</td>
     <td>(o)</td>
     <td>-</td>
