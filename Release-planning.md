@@ -159,7 +159,7 @@
   <tr>
     <th>Gemfire</th>
     <th>1.2.0 M1</th>
-    <th>1.2.0 M2</th>
+    <th></th>
     <th>1.2.0 RC1</th>
     <th>1.2.0 GA</th>
     <th></th>
@@ -186,8 +186,8 @@
   <tr>
     <td><a href="https://jira.springsource.org/browse/SGF-102">SGF-102</a> - JavaConfig</td>
     <td>-</td>
-    <td>(o)</td>
     <td>-</td>
+    <td>(o)</td>
     <td>-</td>
     <td></td>
     <td>-</td>
@@ -195,8 +195,8 @@
   <tr>
     <td>Cache namespace</td>
     <td>-</td>
-    <td>o</td>
     <td>-</td>
+    <td>o</td>
     <td>-</td>
     <td></td>
     <td>-</td>
@@ -204,8 +204,8 @@
   <tr>
     <td>Keywords</td>
     <td>-</td>
-    <td>(o)</td>
     <td>-</td>
+    <td>o</td>
     <td>-</td>
     <td></td>
     <td>-</td>
@@ -213,8 +213,8 @@
   <tr>
     <td><a href="https://jira.springsource.org/browse/SGF-106">SGF-106</a> - Indexing</td>
     <td>-</td>
-    <td>(o)</td>
     <td>-</td>
+    <td>(o)</td>
     <td>-</td>
     <td></td>
     <td>-</td>
@@ -222,8 +222,8 @@
   <tr>
     <td><a href="https://jira.springsource.org/browse/SGF-105">SGF-105</a> - Associations</td>
     <td>-</td>
-    <td>(o)</td>
     <td>-</td>
+    <td>(o)</td>
     <td>-</td>
     <td></td>
     <td>-</td>
