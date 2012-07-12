@@ -211,7 +211,7 @@
     <td>-</td>
   </tr>
   <tr>
-    <td>Indexing</td>
+    <td><a href="https://jira.springsource.org/browse/SGF-106">SGF-106</a> - Indexing</td>
     <td>-</td>
     <td>(o)</td>
     <td>-</td>
@@ -220,7 +220,7 @@
     <td>-</td>
   </tr>
   <tr>
-    <td>Associations</td>
+    <td><a href="https://jira.springsource.org/browse/SGF-105">SGF-105</a> - Associations</td>
     <td>-</td>
     <td>(o)</td>
     <td>-</td>
