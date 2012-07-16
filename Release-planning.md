@@ -78,7 +78,7 @@
   <tr>
     <td><a href="https://jira.springsource.org/browse/DATAJPA-69">DATAJPA-69</a> - JavaConfig</td>
     <td>-</td>
-    <td>o</td>
+    <td>x</td>
     <td>-</td>
     <td>-</td>
     <td></td>
