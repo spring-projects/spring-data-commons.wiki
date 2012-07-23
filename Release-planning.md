@@ -43,15 +43,15 @@
     <td>Developer guide</td>
     <td>-</td>
     <td>-</td>
-    <td>(o)</td>
     <td>-</td>
+    <td>(o)</td>
     <td></td>
     <td>-</td>
   </tr>
   <tr>
     <td><a href="https://jira.springsource.org/browse/DATACMNS-164">DATACMNS-164</a> - Marshaled domain classes</td>
     <td>-</td>
-    <td>o</td>
+    <td>x</td>
     <td>-</td>
     <td>-</td>
     <td></td>
