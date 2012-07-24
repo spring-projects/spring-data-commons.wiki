@@ -123,7 +123,7 @@
   <tr>
     <td><a href="https://jira.springsource.org/browse/DATAMONGO-476">DATAMONGO-476</a> - JavaConfig</td>
     <td>-</td>
-    <td>o</td>
+    <td>x</td>
     <td>-</td>
     <td>-</td>
     <td></td>
@@ -132,8 +132,8 @@
   <tr>
     <th>Neo4j</th>
     <th>2.1.0 RC1</th>
-    <th>2.1.0 RC2</th>
     <th></th>
+    <th>2.1.0 RC2</th>
     <th>2.1.0 GA</th>
     <th></th>
     <th>2.2.0 M1</th>
@@ -141,8 +141,8 @@
   <tr>
     <td><a href="https://jira.springsource.org/browse/DATAGRAPH-266">DATAGRAPH-266</a> - JavaConfig</td>
     <td>-</td>
-    <td>o</td>
     <td>-</td>
+    <td>x</td>
     <td>-</td>
     <td></td>
     <td>-</td>
@@ -150,8 +150,8 @@
   <tr>
     <td>CDI</td>
     <td>-</td>
-    <td>(o)</td>
     <td>-</td>
+    <td>(o)</td>
     <td>-</td>
     <td></td>
     <td>-</td>
@@ -187,7 +187,7 @@
     <td><a href="https://jira.springsource.org/browse/SGF-102">SGF-102</a> - JavaConfig</td>
     <td>-</td>
     <td>-</td>
-    <td>(o)</td>
+    <td>x</td>
     <td>-</td>
     <td></td>
     <td>-</td>
