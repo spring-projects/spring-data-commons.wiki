@@ -130,6 +130,15 @@
     <td>-</td>
   </tr>
   <tr>
+    <td><a href="https://jira.springsource.org/browse/DATAMONGO-279">DATAMONGO-279</a> - Optimistic locking</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>x</td>
+    <td></td>
+    <td>-</td>
+  </tr>
+  <tr>
     <th>Neo4j</th>
     <th>2.1.0 RC1</th>
     <th></th>
