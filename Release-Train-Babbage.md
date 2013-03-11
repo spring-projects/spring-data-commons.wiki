@@ -13,11 +13,11 @@ EDA - May 3rd, 2013
 * TBD
 
 ### Spring Data MongoDB - 1.3
-* Support for MongoDB aggregation framework
+* Support for MongoDB aggregation framework - [DATAMONGO-586](https://jira.springsource.org/browse/DATAMONGO-586)
 
 ### Spring Data Neo4j - 2.3
-* CDI integration
-* Support for `@PersistenceConstructor`
+* CDI integration - [DATAGRAPH-340](https://jira.springsource.org/browse/DATAGRAPH-340)
+* Support for `@PersistenceConstructor` - [DATAGRPAH-341](https://jira.springsource.org/browse/DATAGRAPH-341)
 * `AnnotationBasedPersistentProperty` (to benefit from annotation caching introduced in Spring Data Commons)
 
 ### Spring Data Gemfire
