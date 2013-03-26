@@ -9,6 +9,7 @@ EDA - May 3rd, 2013
 * Extended `Pageable`/`Page` API - [~~DATACMNS-286~~](https://jira.springsource.org/browse/DATACMNS-286)
 * General support for ignoring case on `Order` - [~~DATACMNS-281~~](https://jira.springsource.org/browse/DATACMNS-281)
 * Basic support for `count…By(…)` in derived queries - [~~DATACMNS-303~~](https://jira.springsource.org/browse/DATACMNS-303)
+
 ### Spring Data JPA - 1.4
 * Support for `count…By(…)` in derived queries - [~~DATAJPA-231~~](https://jira.springsource.org/browse/DATAJPA-231)
 
