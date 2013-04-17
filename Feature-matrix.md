@@ -10,12 +10,12 @@ The following tables provide a quick overview over the features available in the
     <thead>
         <tr>
             <th></th>
-            <th>SD Commons</th>
-            <th>SD JPA</th>
-            <th>SD MongoDB</th>
-            <th>SD Neo4j</th>
-            <th>SD Gemfire</th>
-            <th>SD Redis</th>
+            <th><a href="https://github.com/SpringSource/spring-data-commons">SD Commons</a></th>
+            <th><a href="https://github.com/SpringSource/spring-data-jpa">SD JPA</a></th>
+            <th><a href="https://github.com/SpringSource/spring-data-mongodb">SD MongoDB</a></th>
+            <th><a href="https://github.com/SpringSource/spring-data-neo4j">SD Neo4j</a></th>
+            <th><a href="https://github.com/SpringSource/spring-gemfire">SD Gemfire</a></th>
+            <th><a href="https://github.com/SpringSource/spring-data-redis">SD Redis</a></th>
         <tr>
     </thead>
     <tbody>
@@ -47,15 +47,6 @@ The following tables provide a quick overview over the features available in the
             <td><code>+</code></td>
         </tr>
         <tr>
-            <th>JavaConfig support</th>
-            <td><code>+</code></td>
-            <td><code>+</code></td>
-            <td><code>+</code></td>
-            <td><code>+</code></td>
-            <td><code>+</code></td>
-            <td><code>o</code></td>
-        </tr>
-        <tr>
             <th>Auditing</th>
             <td><code>+</code></td>
             <td><code>+</code></td>
@@ -74,7 +65,7 @@ The following tables provide a quick overview over the features available in the
             <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
-            <td rowspan="5"><code>o</code></td>
+            <td rowspan="6"><code>o</code></td>
         </tr>
         <tr>
             <th>CRUD implementation</th>
@@ -101,6 +92,14 @@ The following tables provide a quick overview over the features available in the
             <td><code>o</code></td>
         </tr>
         <tr>
+            <th>JavaConfig support</th>
+            <td><code>+</code></td>
+            <td><code>+</code></td>
+            <td><code>+</code></td>
+            <td><code>+</code></td>
+            <td><code>+</code></td>
+        </tr>
+        <tr>
             <th>CDI integration</th>
             <td><code>+</code></td>
             <td><code>+</code></td>
@@ -119,10 +118,10 @@ The following tables provide a quick overview over the features available in the
     <thead>
         <tr>
             <th></th>
-            <th>SD Solr</th>
-            <th>SD Elasticsearch</th>
-            <th>SD Couchbase</th>
-            <th>SD FuzzyDB</th>
+            <th><a href="https://github.com/SpringSource/spring-data-solr">SD Solr</a></th>
+            <th><a href="https://github.com/BioMedCentralLtd/spring-data-elasticsearch">SD Elasticsearch</a></th>
+            <th><a href="https://github.com/couchbaselabs/spring-data-couchbase">SD Couchbase</a></th>
+            <th><a href="https://github.com/whirlwind-match/fuzzydb-spring">SD FuzzyDB</a></th>
         <tr>
     </thead>
     <tbody>
@@ -145,13 +144,6 @@ The following tables provide a quick overview over the features available in the
             <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
-            <td><code>+</code></td>
-        </tr>
-        <tr>
-            <th>JavaConfig support</th>
-            <td><code>+</code></td>
-            <td><code>-</code></td>
-            <td><code>-</code></td>
             <td><code>+</code></td>
         </tr>
         <tr>
@@ -190,6 +182,13 @@ The following tables provide a quick overview over the features available in the
             <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
+            <td><code>+</code></td>
+        </tr>
+        <tr>
+            <th>JavaConfig support</th>
+            <td><code>+</code></td>
+            <td><code>-</code></td>
+            <td><code>-</code></td>
             <td><code>+</code></td>
         </tr>
         <tr>
