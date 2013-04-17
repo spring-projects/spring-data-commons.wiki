@@ -152,7 +152,7 @@ The following tables provide a quick overview over the features available in the
             <td><code>+</code></td>
             <td><code>-</code></td>
             <td><code>-</code></td>
-            <td><code>-</code></td>
+            <td><code>+</code></td>
         </tr>
         <tr>
             <th>Auditing</th>
@@ -183,7 +183,7 @@ The following tables provide a quick overview over the features available in the
             <td><code>o</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
-            <td><code>+</code></td>
+            <td><code>-</code></td>
         </tr>
         <tr>
             <th>Pagination support</th>
