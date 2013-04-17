@@ -3,3 +3,4 @@
 * Spring Data JPA 1.3.1 - [Tickets](https://jira.springsource.org/issues/?jql=project%20%3D%20DATAJPA%20AND%20fixVersion%20%3D%20%221.3.1%22)
 * Spring Data Mongo 1.2.1 - [Tickets](https://jira.springsource.org/issues/?jql=project%20%3D%20DATAMONGO%20AND%20fixVersion%20%3D%20%221.2.1%22)
 * Spring Data Redis 1.0.4 - [Tickets](https://jira.springsource.org/issues/?jql=fixVersion%20%3D%20%221.0.4%22%20AND%20project%20%3D%20DATAREDIS)
+* Spring Data Gemfire 1.1.2 - [Tickets](https://jira.springsource.org/issues/?jql=project%20%3D%20SGF%20AND%20fixVersion%20%3D%20%221.1.2%22)
