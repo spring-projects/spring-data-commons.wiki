@@ -172,7 +172,7 @@ The following tables provide a quick overview over the features available in the
         </tr>
         <tr>
             <th>Declarative query methods</th>
-            <td><code>o</code></td>
+            <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>-</code></td>
