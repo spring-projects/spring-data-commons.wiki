@@ -187,7 +187,7 @@ The following tables provide a quick overview over the features available in the
         <tr>
             <th>JavaConfig support</th>
             <td><code>+</code></td>
-            <td><code>-</code></td>
+            <td><code>+</code></td>
             <td><code>-</code></td>
             <td><code>+</code></td>
         </tr>
