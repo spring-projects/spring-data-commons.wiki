@@ -1,5 +1,6 @@
 ## Upcoming
-* May 2013 - [Babbage](Release-Train-Babbage)
+* April 19th, 2013 [Arora SR1](Release-Train-Arora-SR1)
+* May 2013 - [Babbage M1](Release-Train-Babbage)
 
 ## Released
 * Feb 2013 - [Arora](Release-Train-Arora)
