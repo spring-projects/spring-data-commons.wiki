@@ -1,4 +1,4 @@
-First service release for the Arora release train. EDA: Apr 19th, 2013.
+First service release for the Arora release train. EDA: Apr 25th, 2013.
 
 * All tickets - [JIRA](https://jira.springsource.org/issues/?filter=14332)
 * Spring Data Commons 1.5.1 - [Tickets](https://jira.springsource.org/issues/?jql=fixVersion%20%3D%20%221.5.1%22%20AND%20project%20%3D%20DATACMNS)
