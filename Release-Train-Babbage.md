@@ -33,7 +33,7 @@ EDA - May 3rd, 2013
 ### Spring Data Neo4j - 2.3
 * CDI integration - [DATAGRAPH-340](https://jira.springsource.org/browse/DATAGRAPH-340)
 * Support for `@PersistenceConstructor` - [DATAGRAPH-341](https://jira.springsource.org/browse/DATAGRAPH-341)
-* `AnnotationBasedPersistentProperty` (to benefit from annotation caching introduced in Spring Data Commons)
+* `AnnotationBasedPersistentProperty` (to benefit from annotation caching introduced in Spring Data Commons) - M1 - [DATAGRAPH-351](https://jira.springsource.org/browse/DATAGRAPH-351)
 * Support for `count…By(…)` in derived queries (?)
 
 ### Spring Data Gemfire
