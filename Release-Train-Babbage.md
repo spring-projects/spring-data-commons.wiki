@@ -4,18 +4,31 @@ EDA - May 3rd, 2013
 
 ## Participating modules
 
+### Spring Data Build - 1.1
+* Upgrade to latest Querydsl (3.x) - M1 - [10](https://github.com/SpringSource/spring-data-build/issues/10)
+* Raise source compatibility to 1.6 - M1 - [15](https://github.com/SpringSource/spring-data-build/issues/15)
+
 ### Spring Data Commons - 1.6
-* `HandlerMethodArgumentResolver` implementations for `Pageable` and `Sort` - [~~DATACMNS-117~~](https://jira.springsource.org/browse/DATACMNS-117)
-* Extended `Pageable`/`Page` API - [~~DATACMNS-286~~](https://jira.springsource.org/browse/DATACMNS-286)
-* General support for ignoring case on `Order` - [~~DATACMNS-281~~](https://jira.springsource.org/browse/DATACMNS-281)
-* Basic support for `count…By(…)` in derived queries - [~~DATACMNS-303~~](https://jira.springsource.org/browse/DATACMNS-303)
+* `HandlerMethodArgumentResolver` implementations for `Pageable` and `Sort` - M1 - [~~DATACMNS-117~~](https://jira.springsource.org/browse/DATACMNS-117)
+* Extended `Pageable`/`Page` API - M1 - [~~DATACMNS-286~~](https://jira.springsource.org/browse/DATACMNS-286)
+* General support for ignoring case on `Order` - M1 - [~~DATACMNS-281~~](https://jira.springsource.org/browse/DATACMNS-281)
+* Basic support for `count…By(…)` in derived queries - M1 - [~~DATACMNS-303~~](https://jira.springsource.org/browse/DATACMNS-303)
+* More lenient lookup of repository beans from `Repositories` - M1 - [~~DATACMNS-319~~](https://jira.springsource.org/browse/DATACMNS-319)
+* Integrate best-effort transaction manager from Neo4j module - M1 - [~~DATACMNS-310~~](https://jira.springsource.org/browse/DATACMNS-310)
+* Improved CDI features - M1 - [~~DATACMNS-299~~](https://jira.springsource.org/browse/DATACMNS-299), [~~DATACMNS-322~~](https://jira.springsource.org/browse/DATACMNS-322)
+* Ability to set `modifyOnCreation` flag on `AuditingHandler` - M1 - [~~DATACMNS-295~~](https://jira.springsource.org/browse/DATACMNS-295)
 
 ### Spring Data JPA - 1.4
-* Support for `count…By(…)` in derived queries - [~~DATAJPA-231~~](https://jira.springsource.org/browse/DATAJPA-231)
+* Support for `count…By(…)` in derived queries - M1 - [~~DATAJPA-231~~](https://jira.springsource.org/browse/DATAJPA-231)
+* Case insensitive sorting - M1 - [~~DATAJPA-296~~](https://jira.springsource.org/browse/DATAJPA-296), [~~DATAJPA-327~~](https://jira.springsource.org/browse/DATAJPA-327)
 
 ### Spring Data MongoDB - 1.3
-* Support for `count…By(…)` in derived queries - [~~DATAMONGO-636~~](https://jira.springsource.org/browse/DATAMONGO-636)
-* Support for MongoDB aggregation framework - [DATAMONGO-586](https://jira.springsource.org/browse/DATAMONGO-586)
+* Support for `count…By(…)` in derived queries - M1 - [~~DATAMONGO-636~~](https://jira.springsource.org/browse/DATAMONGO-636)
+* DBRefs as `Map` values - M1 - [~~DATAMONGO-657~~](https://jira.springsource.org/browse/DATAMONGO-657)
+* Support for MongoDB aggregation framework - M1 - [DATAMONGO-586](https://jira.springsource.org/browse/DATAMONGO-586)
+* Background attributes for `@Indexed` and `@CompoundIndex` - M1 - [~~DATAMONGO-569~~](https://jira.springsource.org/browse/DATAMONGO-569)
+* XML namespace elements for `MongoTemplate` and `GridFsTemplate` - M1 - [~~DATAMONGO-628~~](https://jira.springsource.org/browse/DATAMONGO-628)
+* Strategy for abbreviating field names - M1 - [~~DATAMONGO-607~~](https://jira.springsource.org/browse/DATAMONGO-607)
 
 ### Spring Data Neo4j - 2.3
 * CDI integration - [DATAGRAPH-340](https://jira.springsource.org/browse/DATAGRAPH-340)
@@ -28,7 +41,7 @@ EDA - May 3rd, 2013
 * CDI support (?)
 
 ### Spring Data REST - 1.1
-* Support for non-JPA repositories
+* Support for non-JPA repositories - M1
 
 ### Spring Data Solr - 1.0
 * TBD
