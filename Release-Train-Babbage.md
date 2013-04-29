@@ -1,6 +1,6 @@
 # Release train - Babbage
 
-EDA - May 3rd, 2013
+EDA - M1 - May 3rd, 2013
 
 ## Participating modules
 
