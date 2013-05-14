@@ -48,7 +48,7 @@ EDA - M1 - May 3rd, 2013
 * Boost query terms via `@Boost` in derived Queries - [~~DATASOLR-58~~](https://jira.springsource.org/browse/DATASOLR-58)
 * Limit query execution time via `timeAllowed` in `@Query` - [~~DATASOLR-43~~](https://jira.springsource.org/browse/DATASOLR-43)
 * Support for `join` - [~~DATASOLR-42~~](https://jira.springsource.org/browse/DATASOLR-42)
-* Support highlighting of query results - [DATASOLR-60](https://jira.springsource.org/browse/DATASOLR-60)
+* Support highlighting of query results - [~~DATASOLR-60~~](https://jira.springsource.org/browse/DATASOLR-60)
 
 ### Spring Data Elasticsearch - 1.0 M1
 * TBD
