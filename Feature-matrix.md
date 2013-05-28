@@ -143,7 +143,7 @@ The following tables provide a quick overview over the features available in the
             <th>Spring XML namespace</th>
             <td><code>+</code></td>
             <td><code>+</code></td>
-            <td><code>+</code></td>
+            <td><code>-</code></td>
             <td><code>+</code></td>
         </tr>
         <tr>
@@ -160,42 +160,42 @@ The following tables provide a quick overview over the features available in the
             <th>General support</th>
             <td><code>+</code></td>
             <td><code>+</code></td>
-            <td><code>+</code></td>
+            <td><code>-</code></td>
             <td><code>+</code></td>
         </tr>
         <tr>
             <th>CRUD implementation</th>
             <td><code>+</code></td>
             <td><code>+</code></td>
-            <td><code>+</code></td>
+            <td><code>-</code></td>
             <td><code>+</code></td>
         </tr>
         <tr>
             <th>Declarative query methods</th>
             <td><code>+</code></td>
             <td><code>+</code></td>
-            <td><code>+</code></td>
+            <td><code>-</code></td>
             <td><code>-</code></td>
         </tr>
         <tr>
             <th>Pagination support</th>
             <td><code>+</code></td>
             <td><code>+</code></td>
-            <td><code>+</code></td>
+            <td><code>-</code></td>
             <td><code>+</code></td>
         </tr>
         <tr>
             <th>JavaConfig support</th>
             <td><code>+</code></td>
             <td><code>+</code></td>
-            <td><code>-</code></td>
+            <td><code>+</code></td>
             <td><code>+</code></td>
         </tr>
         <tr>
             <th>CDI integration</th>
             <td><code>+</code></td>
             <td><code>+</code></td>
-            <td><code>+</code></td>
+            <td><code>-</code></td>
             <td><code>-</code></td>
         </tr>
     </tbod>
