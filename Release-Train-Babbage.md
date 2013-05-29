@@ -19,6 +19,7 @@ EDA - M1 - May 3rd, 2013
 * Ability to set `modifyOnCreation` flag on `AuditingHandler` - M1 - [~~DATACMNS-295~~](https://jira.springsource.org/browse/DATACMNS-295)
 * Simplified configuration of web integration - M1 - [~~DATACMNS-330~~](https://jira.springsource.org/browse/DATACMNS-330)
 * Introduce `PagedResourcesAssembler` to turn `Page` instances into `PagedResources` - M1 - [~~DATACMNS-331~~](https://jira.springsource.org/browse/DATACMNS-331)
+* Jackson 2 support for repository initializers - M1 - [~~DATACMNS-333~~](https://jira.springsource.org/browse/DATACMNS-333)
 
 ### Spring Data JPA - 1.4
 * Support for `count…By(…)` in derived queries - M1 - [~~DATAJPA-231~~](https://jira.springsource.org/browse/DATAJPA-231)
