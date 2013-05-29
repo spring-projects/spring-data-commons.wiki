@@ -150,7 +150,7 @@ The following tables provide a quick overview over the features available in the
             <th>Auditing</th>
             <td><code>-</code></td>
             <td><code>-</code></td>
-            <td><code>-</code></td>
+            <td><code>+</code></td>
             <td><code>-</code></td>
         </tr>
         <tr>
