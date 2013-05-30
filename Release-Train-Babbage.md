@@ -28,15 +28,15 @@ EDA - M1 - May 3rd, 2013
 ### Spring Data MongoDB - 1.3
 * Support for `count…By(…)` in derived queries - M1 - [~~DATAMONGO-636~~](https://jira.springsource.org/browse/DATAMONGO-636)
 * DBRefs as `Map` values - M1 - [~~DATAMONGO-657~~](https://jira.springsource.org/browse/DATAMONGO-657)
-* Support for MongoDB aggregation framework - M1 - [DATAMONGO-586](https://jira.springsource.org/browse/DATAMONGO-586)
 * Background attributes for `@Indexed` and `@CompoundIndex` - M1 - [~~DATAMONGO-569~~](https://jira.springsource.org/browse/DATAMONGO-569)
 * XML namespace elements for `MongoTemplate` and `GridFsTemplate` - M1 - [~~DATAMONGO-628~~](https://jira.springsource.org/browse/DATAMONGO-628)
 * Strategy for abbreviating field names - M1 - [~~DATAMONGO-607~~](https://jira.springsource.org/browse/DATAMONGO-607)
+* Support for MongoDB aggregation framework - M2 - [DATAMONGO-586](https://jira.springsource.org/browse/DATAMONGO-586)
 
 ### Spring Data Neo4j - 2.3
-* CDI integration - [DATAGRAPH-340](https://jira.springsource.org/browse/DATAGRAPH-340)
-* Support for `@PersistenceConstructor` - [DATAGRAPH-341](https://jira.springsource.org/browse/DATAGRAPH-341)
-* `AnnotationBasedPersistentProperty` (to benefit from annotation caching introduced in Spring Data Commons) - M1 - [DATAGRAPH-351](https://jira.springsource.org/browse/DATAGRAPH-351)
+* CDI integration - M2 - [DATAGRAPH-340](https://jira.springsource.org/browse/DATAGRAPH-340)
+* Support for `@PersistenceConstructor` - M2 - [DATAGRAPH-341](https://jira.springsource.org/browse/DATAGRAPH-341)
+* `AnnotationBasedPersistentProperty` - M1 - (to benefit from annotation caching introduced in Spring Data Commons) - M1 - [~~DATAGRAPH-351~~](https://jira.springsource.org/browse/DATAGRAPH-351)
 * Support for `count…By(…)` in derived queries (?)
 
 ### Spring Data Gemfire
@@ -44,7 +44,7 @@ EDA - M1 - May 3rd, 2013
 * CDI support (?)
 
 ### Spring Data REST - 1.1
-* Support for non-JPA repositories - M1
+* Support for non-JPA repositories - M2
 
 ### Spring Data Solr - 1.0
 * Support for `facet.prefix` in `@Facet` - [~~DATASOLR-68~~](https://jira.springsource.org/browse/DATASOLR-68)
