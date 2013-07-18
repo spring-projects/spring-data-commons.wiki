@@ -47,7 +47,7 @@ EDA - M1 - May 3rd, 2013
 * Support for non-JPA repositories - M2
 
 ### Spring Data Solr - 1.0
-* Support for `facet.prefix` in `@Facet` - [~~DATASOLR-68~~](https://jira.springsource.org/browse/DATASOLR-68)
+* Extensible Document Mapping - [~~DATASOLR-87~~](https://jira.springsource.org/browse/DATASOLR-87)
 * Boost query terms via `@Boost` in derived Queries - [~~DATASOLR-58~~](https://jira.springsource.org/browse/DATASOLR-58)
 * Limit query execution time via `timeAllowed` in `@Query` - [~~DATASOLR-43~~](https://jira.springsource.org/browse/DATASOLR-43)
 * Support for `join` - [~~DATASOLR-42~~](https://jira.springsource.org/browse/DATASOLR-42)
