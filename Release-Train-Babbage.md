@@ -21,9 +21,14 @@ EDA - M1 - May 3rd, 2013
 * Introduce `PagedResourcesAssembler` to turn `Page` instances into `PagedResources` - M1 - [~~DATACMNS-331~~](https://jira.springsource.org/browse/DATACMNS-331)
 * Jackson 2 support for repository initializers - M1 - [~~DATACMNS-333~~](https://jira.springsource.org/browse/DATACMNS-333)
 
+* `Repositories` now also works with non-`CrudRepository` implementations - RC1 - [~~DATACMNS-344~~](https://jira.springsource.org/browse/DATACMNS-344)
+
 ### Spring Data JPA - 1.4
+* Support for Querydsl 3.0 - M1 - [~~DATAJPA-231~~](https://jira.springsource.org/browse/DATAJPA-231)
 * Support for `count…By(…)` in derived queries - M1 - [~~DATAJPA-231~~](https://jira.springsource.org/browse/DATAJPA-231)
 * Case insensitive sorting - M1 - [~~DATAJPA-296~~](https://jira.springsource.org/browse/DATAJPA-296), [~~DATAJPA-327~~](https://jira.springsource.org/browse/DATAJPA-327)
+
+* Support for SpEL expressions in manually defined queries - RC1 - [~~DATAJPA-170~~](https://jira.springsource.org/browse/DATAJPA-170), [~~DATAJPA-368~~](https://jira.springsource.org/browse/DATAJPA-368)
 
 ### Spring Data MongoDB - 1.3
 * Support for `count…By(…)` in derived queries - M1 - [~~DATAMONGO-636~~](https://jira.springsource.org/browse/DATAMONGO-636)
@@ -31,13 +36,16 @@ EDA - M1 - May 3rd, 2013
 * Background attributes for `@Indexed` and `@CompoundIndex` - M1 - [~~DATAMONGO-569~~](https://jira.springsource.org/browse/DATAMONGO-569)
 * XML namespace elements for `MongoTemplate` and `GridFsTemplate` - M1 - [~~DATAMONGO-628~~](https://jira.springsource.org/browse/DATAMONGO-628)
 * Strategy for abbreviating field names - M1 - [~~DATAMONGO-607~~](https://jira.springsource.org/browse/DATAMONGO-607)
-* Support for MongoDB aggregation framework - M2 - [DATAMONGO-586](https://jira.springsource.org/browse/DATAMONGO-586)
+
+* Support for MongoDB aggregation framework - RC1 - [DATAMONGO-586](https://jira.springsource.org/browse/DATAMONGO-586)
+* Improved storage of type information in update cases [~~DATAMONGO-721~~](https://jira.springsource.org/browse/DATAMONGO-721)
 
 ### Spring Data Neo4j - 2.3
+* `AnnotationBasedPersistentProperty` (to benefit from annotation caching introduced in Spring Data Commons) - M1 - [~~DATAGRAPH-351~~](https://jira.springsource.org/browse/DATAGRAPH-351)
+
+* Support for `count…By(…)` in derived queries - RC1 - [~~DATAGRAPH-345~~](https://jira.springsource.org/browse/DATAGRAPH-345)
+* Support for `@PersistenceConstructor` - RC1 - [DATAGRAPH-341](https://jira.springsource.org/browse/DATAGRAPH-341)
 * CDI integration - M2 - [DATAGRAPH-340](https://jira.springsource.org/browse/DATAGRAPH-340)
-* Support for `@PersistenceConstructor` - M2 - [DATAGRAPH-341](https://jira.springsource.org/browse/DATAGRAPH-341)
-* `AnnotationBasedPersistentProperty` - M1 - (to benefit from annotation caching introduced in Spring Data Commons) - M1 - [~~DATAGRAPH-351~~](https://jira.springsource.org/browse/DATAGRAPH-351)
-* Support for `count…By(…)` in derived queries (?)
 
 ### Spring Data Gemfire
 * Support for `count…By(…)` in derived queries (?)
