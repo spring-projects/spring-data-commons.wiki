@@ -8,46 +8,47 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ## Spring Data Build - 1.1
 ### M1
-* [#10](https://github.com/SpringSource/spring-data-build/issues/10) - Upgrade to latest Querydsl (3.x)
-* [#15](https://github.com/SpringSource/spring-data-build/issues/15) - Raise source compatibility to 1.6
+* [#10](https://github.com/SpringSource/spring-data-build/issues/10) - Upgrade to latest Querydsl (3.x).
+* [#15](https://github.com/SpringSource/spring-data-build/issues/15) - Raise source compatibility to 1.6.
 
 ## Spring Data Commons - 1.6
 ### M1
-* [~~DATACMNS-117~~](https://jira.springsource.org/browse/DATACMNS-117) - `HandlerMethodArgumentResolver` implementations for `Pageable` and `Sort`
-* [~~DATACMNS-286~~](https://jira.springsource.org/browse/DATACMNS-286) - Extended `Pageable`/`Page` API
-* [~~DATACMNS-281~~](https://jira.springsource.org/browse/DATACMNS-281) - General support for ignoring case on `Order`
-* [~~DATACMNS-303~~](https://jira.springsource.org/browse/DATACMNS-303) - Basic support for `count…By(…)` in derived queries
-* [~~DATACMNS-319~~](https://jira.springsource.org/browse/DATACMNS-319) - More lenient lookup of repository beans from `Repositories`
-* [~~DATACMNS-310~~](https://jira.springsource.org/browse/DATACMNS-310) - Integrate best-effort transaction manager from Neo4j module
-* [~~DATACMNS-299~~](https://jira.springsource.org/browse/DATACMNS-299), [~~DATACMNS-322~~](https://jira.springsource.org/browse/DATACMNS-322) - Improved CDI features
-* [~~DATACMNS-295~~](https://jira.springsource.org/browse/DATACMNS-295) - Ability to set `modifyOnCreation` flag on `AuditingHandler` 
-* [~~DATACMNS-330~~](https://jira.springsource.org/browse/DATACMNS-330) - Simplified configuration of web integration
-* [~~DATACMNS-331~~](https://jira.springsource.org/browse/DATACMNS-331) - Introduce `PagedResourcesAssembler` to turn `Page` instances into `PagedResources`
-* [~~DATACMNS-333~~](https://jira.springsource.org/browse/DATACMNS-333) - Jackson 2 support for repository initializers
+* [~~DATACMNS-117~~](https://jira.springsource.org/browse/DATACMNS-117) - `HandlerMethodArgumentResolver` implementations for `Pageable` and `Sort`.
+* [~~DATACMNS-286~~](https://jira.springsource.org/browse/DATACMNS-286) - Extended `Pageable`/`Page` API.
+* [~~DATACMNS-281~~](https://jira.springsource.org/browse/DATACMNS-281) - General support for ignoring case on `Order`.
+* [~~DATACMNS-303~~](https://jira.springsource.org/browse/DATACMNS-303) - Basic support for `count…By(…)` in derived queries.
+* [~~DATACMNS-319~~](https://jira.springsource.org/browse/DATACMNS-319) - More lenient lookup of repository beans from `Repositories`.
+* [~~DATACMNS-310~~](https://jira.springsource.org/browse/DATACMNS-310) - Integrate best-effort transaction manager from Neo4j module.
+* [~~DATACMNS-299~~](https://jira.springsource.org/browse/DATACMNS-299), [~~DATACMNS-322~~](https://jira.springsource.org/browse/DATACMNS-322) - Improved CDI features.
+* [~~DATACMNS-295~~](https://jira.springsource.org/browse/DATACMNS-295) - Ability to set `modifyOnCreation` flag on `AuditingHandler`.
+* [~~DATACMNS-330~~](https://jira.springsource.org/browse/DATACMNS-330) - Simplified configuration of web integration.
+* [~~DATACMNS-331~~](https://jira.springsource.org/browse/DATACMNS-331) - Introduce `PagedResourcesAssembler` to turn `Page` instances into `PagedResources`.
+* [~~DATACMNS-333~~](https://jira.springsource.org/browse/DATACMNS-333) - Jackson 2 support for repository initializers.
 
 ### RC1
-* [~~DATACMNS-344~~](https://jira.springsource.org/browse/DATACMNS-344) - `Repositories` now also works with non-`CrudRepository` implementations
+* [~~DATACMNS-344~~](https://jira.springsource.org/browse/DATACMNS-344) - `Repositories` now also works with non-`CrudRepository` implementations.
 
 ## Spring Data JPA - 1.4
 ### M1
-* [~~DATAJPA-231~~](https://jira.springsource.org/browse/DATAJPA-231) - Support for Querydsl 3.0
-* [~~DATAJPA-231~~](https://jira.springsource.org/browse/DATAJPA-231) - Support for `count…By(…)` in derived queries
-* [~~DATAJPA-296~~](https://jira.springsource.org/browse/DATAJPA-296), [~~DATAJPA-327~~](https://jira.springsource.org/browse/DATAJPA-327) - Case insensitive sorting
+* [~~DATAJPA-231~~](https://jira.springsource.org/browse/DATAJPA-231) - Support for Querydsl 3.0.
+* [~~DATAJPA-231~~](https://jira.springsource.org/browse/DATAJPA-231) - Support for `count…By(…)` in derived queries.
+* [~~DATAJPA-296~~](https://jira.springsource.org/browse/DATAJPA-296), [~~DATAJPA-327~~](https://jira.springsource.org/browse/DATAJPA-327) - Case insensitive sorting.
 
 ### RC1
-* [~~DATAJPA-170~~](https://jira.springsource.org/browse/DATAJPA-170), [~~DATAJPA-368~~](https://jira.springsource.org/browse/DATAJPA-368) - Support for SpEL expressions in manually defined queries
+* [~~DATAJPA-170~~](https://jira.springsource.org/browse/DATAJPA-170), [~~DATAJPA-368~~](https://jira.springsource.org/browse/DATAJPA-368) - Support for SpEL expressions in manually defined queries.
 
 ## Spring Data MongoDB - 1.3
 ### M1
-* [~~DATAMONGO-636~~](https://jira.springsource.org/browse/DATAMONGO-636) - Support for `count…By(…)` in derived queries
-* [~~DATAMONGO-657~~](https://jira.springsource.org/browse/DATAMONGO-657) - DBRefs as `Map` values
-* [~~DATAMONGO-569~~](https://jira.springsource.org/browse/DATAMONGO-569) - Background attributes for `@Indexed` and `@CompoundIndex`
-* [~~DATAMONGO-628~~](https://jira.springsource.org/browse/DATAMONGO-628) - XML namespace elements for `MongoTemplate` and `GridFsTemplate`
-* [~~DATAMONGO-607~~](https://jira.springsource.org/browse/DATAMONGO-607) - Strategy for abbreviating field names
+* [~~DATAMONGO-636~~](https://jira.springsource.org/browse/DATAMONGO-636) - Support for `count…By(…)` in derived queries.
+* [~~DATAMONGO-657~~](https://jira.springsource.org/browse/DATAMONGO-657) - DBRefs as `Map` values.
+* [~~DATAMONGO-569~~](https://jira.springsource.org/browse/DATAMONGO-569) - Background attributes for `@Indexed` and `@CompoundIndex`.
+* [~~DATAMONGO-628~~](https://jira.springsource.org/browse/DATAMONGO-628) - XML namespace elements for `MongoTemplate` and `GridFsTemplate`.
+* [~~DATAMONGO-607~~](https://jira.springsource.org/browse/DATAMONGO-607) - Strategy for abbreviating field names.
 
 ### RC1
-* [DATAMONGO-586](https://jira.springsource.org/browse/DATAMONGO-586) - Support for MongoDB aggregation framework
-* [~~DATAMONGO-721~~](https://jira.springsource.org/browse/DATAMONGO-721) - Improved storage of type information in update cases
+* [DATAMONGO-586](https://jira.springsource.org/browse/DATAMONGO-586) - Support for MongoDB aggregation framework.
+* [~~DATAMONGO-721~~](https://jira.springsource.org/browse/DATAMONGO-721) - Improved storage of type information in update cases.
+* [~~DATAMONGO-709~~](https://jira.springsource.org/browse/DATAMONGO-709) - Added support for restricting queries to find only documents of a given type.
 
 ## Spring Data Neo4j - 2.3
 ### M1
@@ -56,7 +57,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### RC1
 * [~~DATAGRAPH-345~~](https://jira.springsource.org/browse/DATAGRAPH-345) - Support for `count…By(…)` in derived queries.
 * [DATAGRAPH-341](https://jira.springsource.org/browse/DATAGRAPH-341) - Support for `@PersistenceConstructor`.
-* [DATAGRAPH-340](https://jira.springsource.org/browse/DATAGRAPH-340) - CDI integration
+* [DATAGRAPH-340](https://jira.springsource.org/browse/DATAGRAPH-340) - CDI integration.
 
 ## Spring Data Gemfire
 * Support for `count…By(…)` in derived queries (?)
