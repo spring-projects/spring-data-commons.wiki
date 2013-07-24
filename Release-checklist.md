@@ -1,1 +1,15 @@
-## Release checklist+ Close/move remaining tickets in JIRA+ Create release ticket in JIRA+ Changelog updated?+ Link current revision of core repository documentation+ Release through Bamboo+ Promote to Nexus (for GA releases only)+ Close staging repository in Nexus (for GA releases only)+ Pull release commits and tags+ Checkout release tag  + Build reference documentation and JavaDoc  + Upload JavaDoc to static.springsource.org  + Upload XSD schemas if necessary + Distribute zip to s3+ Write release announcement on springsource.org+ Write release announcement to dev mailing list+ Tweet, Google+, Facebook
++ Close/move remaining tickets in JIRA
++ Create release ticket in JIRA
++ Changelog updated? (`readme.md`, `readme.txt`, `notice.txt`)
++ Link current revision of core repository documentation
++ Update Spring Data Commons version reference to latest release
++ Remove snapshot repos and make sure only the libs-release release repo stays in the pom
++ Release through Bamboo
++ Promote to Nexus (for GA releases only)
++ Close staging repository in Nexus (for GA releases only)
++ Pull release commits and tags
++ Checkout release tag
+  + Build reference documentation, JavaDoc and static resources (`mvn clean deploy -Pdistribute,(release|milestone)`)
++ Write release announcement on springsource.org
++ Write release announcement to dev mailing list
++ Tweet, Google+, Facebook
