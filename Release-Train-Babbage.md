@@ -7,9 +7,12 @@ This page contains a list of the most significant features and bugfixes implemen
 # Participating modules
 
 ## Spring Data Build - 1.1
-### M1
+### M1 (1.1.0)
 * [#10](https://github.com/SpringSource/spring-data-build/issues/10) - Upgrade to latest Querydsl (3.x).
 * [#15](https://github.com/SpringSource/spring-data-build/issues/15) - Raise source compatibility to 1.6.
+
+### RC1 (1.1.1)
+* [#19](https://github.com/SpringSource/spring-data-build/issues/19) - Upgrade to Querydsl 3.2.2.
 
 ## Spring Data Commons - 1.6
 ### M1
@@ -27,6 +30,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### RC1
 * [~~DATACMNS-344~~](https://jira.springsource.org/browse/DATACMNS-344) - `Repositories` now also works with non-`CrudRepository` implementations.
+* [~~DATACMNS-350~~](https://jira.springsource.org/browse/DATACMNS-350) - Improve extensibility of ``Parameters/`Parameter` in repository subsystem.
 
 ## Spring Data JPA - 1.4
 ### M1
@@ -36,6 +40,10 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### RC1
 * [~~DATAJPA-170~~](https://jira.springsource.org/browse/DATAJPA-170), [~~DATAJPA-368~~](https://jira.springsource.org/browse/DATAJPA-368) - Support for SpEL expressions in manually defined queries.
+* [~~DATAJPA-348~~](https://jira.springsource.org/browse/DATAJPA-348), [~~DATAJPA-269~~](https://jira.springsource.org/browse/DATAJPA-269) - Improvements in handling of `@IdClass`
+* [~~DATAJPA-346~~](https://jira.springsource.org/browse/DATAJPA-346) - EclipseLink specific fix to avoid full joins on adding sort options to a query.
+* [~~DATAJPA-107~~](https://jira.springsource.org/browse/DATAJPA-107) - Support for `TemporalType` on query parameter binding.
+* [~~DATAJPA-353~~](https://jira.springsource.org/browse/DATAJPA-353) - `ClassPathScanningPersistenceUnitPostProcessor` now returns mapping file paths as defined in the JPA spec.
 
 ## Spring Data MongoDB - 1.3
 ### M1
