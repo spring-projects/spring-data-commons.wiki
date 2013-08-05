@@ -64,6 +64,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### RC1
 * [~~DATAGRAPH-345~~](https://jira.springsource.org/browse/DATAGRAPH-345) - Support for `count…By(…)` in derived queries.
+* Support for type type safe query methods on repositories.
+
+### TODO
 * [DATAGRAPH-341](https://jira.springsource.org/browse/DATAGRAPH-341) - Support for `@PersistenceConstructor`.
 * [DATAGRAPH-340](https://jira.springsource.org/browse/DATAGRAPH-340) - CDI integration.
 
@@ -78,6 +81,3 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATASOLR-43~~](https://jira.springsource.org/browse/DATASOLR-43) - Limit query execution time via `timeAllowed` in `@Query`.
 * [~~DATASOLR-42~~](https://jira.springsource.org/browse/DATASOLR-42) - Support for `join`.
 * [~~DATASOLR-60~~](https://jira.springsource.org/browse/DATASOLR-60) - Support highlighting of query results.
-
-## Spring Data Elasticsearch - 1.0 M1
-* TBD
