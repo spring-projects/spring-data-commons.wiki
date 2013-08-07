@@ -33,7 +33,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATACMNS-350~~](https://jira.springsource.org/browse/DATACMNS-350) - Improve extensibility of ``Parameters/`Parameter` in repository subsystem.
 
 ### GA 
-* [~~DATACMNS-355~~], [~~DATACMNS-356~~] - Spring 4 integration improvements (ConversionService in auditing and JDK 8 variable name resolving if present.
+* [~~DATACMNS-355~~](https://jira.springsource.org/browse/DATACMNS-355), [~~DATACMNS-356~~](https://jira.springsource.org/browse/DATACMNS-356) - Spring 4 integration improvements (ConversionService in auditing and JDK 8 variable name resolving if present.
 
 ## Spring Data JPA - 1.4
 ### M1
