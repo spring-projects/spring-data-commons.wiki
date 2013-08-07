@@ -1,7 +1,7 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data Babbage release train that will *not* be back-ported into Arora service releases.
 
 * M1 - May 3rd, 2013
-* RC1 - EDA, early August
+* RC1 - Aug 5th, 2013
 * GA - EDA, SpringOne 2013
 
 # Participating modules
