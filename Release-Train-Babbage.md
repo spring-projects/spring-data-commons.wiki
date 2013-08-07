@@ -32,6 +32,9 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATACMNS-344~~](https://jira.springsource.org/browse/DATACMNS-344) - `Repositories` now also works with non-`CrudRepository` implementations.
 * [~~DATACMNS-350~~](https://jira.springsource.org/browse/DATACMNS-350) - Improve extensibility of ``Parameters/`Parameter` in repository subsystem.
 
+### GA 
+* [~~DATACMNS-355~~], [~~DATACMNS-356~~] - Spring 4 integration improvements (ConversionService in auditing and JDK 8 variable name resolving if present.
+
 ## Spring Data JPA - 1.4
 ### M1
 * [~~DATAJPA-231~~](https://jira.springsource.org/browse/DATAJPA-231) - Support for Querydsl 3.0.
