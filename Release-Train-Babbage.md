@@ -34,6 +34,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### GA 
 * [~~DATACMNS-355~~](https://jira.springsource.org/browse/DATACMNS-355), [~~DATACMNS-356~~](https://jira.springsource.org/browse/DATACMNS-356) - Spring 4 integration improvements (ConversionService in auditing and JDK 8 variable name resolving if present.
+* [~~DATACMNS-341~~](https://jira.springsource.org/browse/DATACMNS-341) - Repository proxying now uses container provided class loader.
 
 ## Spring Data JPA - 1.4
 ### M1
@@ -73,9 +74,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * [DATAGRAPH-341](https://jira.springsource.org/browse/DATAGRAPH-341) - Support for `@PersistenceConstructor`.
 * [DATAGRAPH-340](https://jira.springsource.org/browse/DATAGRAPH-340) - CDI integration.
 
-## Spring Data Gemfire
-* Support for `count…By(…)` in derived queries (?)
-* CDI support (?)
+# Optional modules
 
 ## Spring Data Solr - 1.0
 ### RC2
