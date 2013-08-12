@@ -30,7 +30,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### RC1
 * [~~DATACMNS-344~~](https://jira.springsource.org/browse/DATACMNS-344) - `Repositories` now also works with non-`CrudRepository` implementations.
-* [~~DATACMNS-350~~](https://jira.springsource.org/browse/DATACMNS-350) - Improve extensibility of ``Parameters/`Parameter` in repository subsystem.
+* [~~DATACMNS-350~~](https://jira.springsource.org/browse/DATACMNS-350) - Improve extensibility of `Parameters`/`Parameter` in repository subsystem.
 
 ### GA 
 * [~~DATACMNS-355~~](https://jira.springsource.org/browse/DATACMNS-355), [~~DATACMNS-356~~](https://jira.springsource.org/browse/DATACMNS-356) - Spring 4 integration improvements (ConversionService in auditing and JDK 8 variable name resolving if present.
@@ -48,6 +48,9 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAJPA-346~~](https://jira.springsource.org/browse/DATAJPA-346) - EclipseLink specific fix to avoid full joins on adding sort options to a query.
 * [~~DATAJPA-107~~](https://jira.springsource.org/browse/DATAJPA-107) - Support for `TemporalType` on query parameter binding.
 * [~~DATAJPA-353~~](https://jira.springsource.org/browse/DATAJPA-353) - `ClassPathScanningPersistenceUnitPostProcessor` now returns mapping file paths as defined in the JPA spec.
+
+### GA
+* [~~DATAJPA-388~~](https://jira.springsource.org/browse/DATAJPA-388) - Added support for @Alternative in `EntityManager` selection.
 
 ## Spring Data MongoDB - 1.3
 ### M1
