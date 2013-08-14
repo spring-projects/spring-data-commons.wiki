@@ -35,6 +35,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### GA 
 * [~~DATACMNS-355~~](https://jira.springsource.org/browse/DATACMNS-355), [~~DATACMNS-356~~](https://jira.springsource.org/browse/DATACMNS-356) - Spring 4 integration improvements (ConversionService in auditing and JDK 8 variable name resolving if present.
 * [~~DATACMNS-341~~](https://jira.springsource.org/browse/DATACMNS-341) - Repository proxying now uses container provided class loader.
+* [~~DATACMNS-357~~](https://jira.springsource.org/browse/DATACMNS-357) - Out of the box support for is-new state detection for primitive identifiers.
 
 ## Spring Data JPA - 1.4
 ### M1
