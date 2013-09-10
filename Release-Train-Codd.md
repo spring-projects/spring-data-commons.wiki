@@ -1,6 +1,7 @@
 ## Spring Data Neo4j 2.4
 
 ### TODO
+* Support for type type safe query methods on repositories.
 * [DATAGRAPH-341](https://jira.springsource.org/browse/DATAGRAPH-341) - Support for `@PersistenceConstructor`.
 * [DATAGRAPH-340](https://jira.springsource.org/browse/DATAGRAPH-340) - CDI integration.
 
