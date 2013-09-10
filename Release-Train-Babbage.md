@@ -8,11 +8,11 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ## Spring Data Build - 1.1
 ### M1 (1.1.0)
-* [#10](https://github.com/SpringSource/spring-data-build/issues/10) - Upgrade to latest Querydsl (3.x).
-* [#15](https://github.com/SpringSource/spring-data-build/issues/15) - Raise source compatibility to 1.6.
+* [~~#10~~](https://github.com/SpringSource/spring-data-build/issues/10) - Upgrade to latest Querydsl (3.x).
+* [~~#15~~](https://github.com/SpringSource/spring-data-build/issues/15) - Raise source compatibility to 1.6.
 
 ### RC1 (1.1.1)
-* [#19](https://github.com/SpringSource/spring-data-build/issues/19) - Upgrade to Querydsl 3.2.2.
+* [~~#19~~](https://github.com/SpringSource/spring-data-build/issues/19) - Upgrade to Querydsl 3.2.2.
 
 ## Spring Data Commons - 1.6
 ### M1
