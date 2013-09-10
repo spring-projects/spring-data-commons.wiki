@@ -62,7 +62,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAMONGO-607~~](https://jira.springsource.org/browse/DATAMONGO-607) - Strategy for abbreviating field names.
 
 ### RC1
-* [DATAMONGO-586](https://jira.springsource.org/browse/DATAMONGO-586) - Support for MongoDB aggregation framework.
+* [~~DATAMONGO-586~~](https://jira.springsource.org/browse/DATAMONGO-586) - Support for MongoDB aggregation framework.
 * [~~DATAMONGO-721~~](https://jira.springsource.org/browse/DATAMONGO-721) - Improved storage of type information in update cases.
 * [~~DATAMONGO-709~~](https://jira.springsource.org/browse/DATAMONGO-709) - Added support for restricting queries to find only documents of a given type.
 
@@ -72,4 +72,3 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### RC1
 * [~~DATAGRAPH-345~~](https://jira.springsource.org/browse/DATAGRAPH-345) - Support for `count…By(…)` in derived queries.
-* Support for type type safe query methods on repositories.
