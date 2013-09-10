@@ -2,7 +2,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 * M1 - May 3rd, 2013
 * RC1 - Aug 5th, 2013
-* GA - EDA, SpringOne 2013
+* GA - Sept 9th, 2013
 
 # Participating modules
 
@@ -73,17 +73,3 @@ This page contains a list of the most significant features and bugfixes implemen
 ### RC1
 * [~~DATAGRAPH-345~~](https://jira.springsource.org/browse/DATAGRAPH-345) - Support for `count…By(…)` in derived queries.
 * Support for type type safe query methods on repositories.
-
-### TODO
-* [DATAGRAPH-341](https://jira.springsource.org/browse/DATAGRAPH-341) - Support for `@PersistenceConstructor`.
-* [DATAGRAPH-340](https://jira.springsource.org/browse/DATAGRAPH-340) - CDI integration.
-
-# Optional modules
-
-## Spring Data Solr - 1.0
-### RC2
-* [~~DATASOLR-87~~](https://jira.springsource.org/browse/DATASOLR-87) - Extensible document mapping.
-* [~~DATASOLR-58~~](https://jira.springsource.org/browse/DATASOLR-58) - Boost query terms via `@Boost` in derived queries.
-* [~~DATASOLR-43~~](https://jira.springsource.org/browse/DATASOLR-43) - Limit query execution time via `timeAllowed` in `@Query`.
-* [~~DATASOLR-42~~](https://jira.springsource.org/browse/DATASOLR-42) - Support for `join`.
-* [~~DATASOLR-60~~](https://jira.springsource.org/browse/DATASOLR-60) - Support highlighting of query results.
