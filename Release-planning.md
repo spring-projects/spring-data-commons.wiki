@@ -1,8 +1,11 @@
 ## Upcoming
-* Sept 2013 - [Babbage GA](Release-Train-Babbage)
-* July 2013 - [Babbage RC1](Release-Train-Babbage)
+* Oct 2013 - [Codd M1](Release-Train-Codd)
+* Oct 2013 - Babbage SR1
+* Sept 2013 - Arora SR3 (final service release)
 
 ## Released
+* Sept 2013 - [Babbage GA](Release-Train-Babbage)
+* August 2013 - [Babbage RC1](Release-Train-Babbage)
 * July 2013 - [Arora SR2](Release-Train-Arora-SR2)
 * April 2013 - [Arora SR1](Release-Train-Arora-SR1)
 * May 2013 - [Babbage M1](Release-Train-Babbage)

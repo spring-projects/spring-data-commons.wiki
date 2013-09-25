@@ -1,14 +1,42 @@
-## Spring Data Neo4j 2.4
+This page contains a list of the most significant features and bugfixes implemented in the Spring Data Codd release train that will *not* be back-ported into Babbage service releases.
+
+* M1 - end of Oct, 2013 (tbc)
+* RC1 - end of Nov, 2013 (tbc)
+* GA - Dec, 2013 (tbc)
+
+## Participating modules
+* Spring Data Commons 1.7
+* Spring Data JPA 1.5
+* Spring Data MongoDB 1.4
+* Spring Data Neo4j 2.4
+* Spring Data Solr 1.1 (tbc)
+* Spring Data REST 2.0 (tbc)
+
+## Spring Data Commons - 1.7
+
+### M1
+* [~~DATACMNS-364~~](https://jira.springsource.org/browse/DATACMNS-364) - Ability to override CRUD methods with manually defined query.
+
+## Spring Data JPA - 1.5
+
+### M1
+* [~~DATAJPA-398~~](https://jira.springsource.org/browse/DATAJPA-398) - Ability to override CRUD methods with manually defined query.
+
+## Spring Data MongoDB - 1.4
+
+### M1
+* [~~DATAMONGO-760~~](https://jira.springsource.org/browse/DATAMONGO-760) - Ability to override CRUD methods with manually defined query.
+
+## Spring Data Neo4j - 2.4
+
+### M1
+* [~~DATAGRAPH-392~~](https://jira.springsource.org/browse/DATAGRAPH-392) - Ability to override CRUD methods with manually defined query.
+* [DATAGRAPH-340](https://jira.springsource.org/browse/DATAGRAPH-340) - CDI integration.
 
 ### TODO
 * Support for type type safe query methods on repositories.
 * [DATAGRAPH-341](https://jira.springsource.org/browse/DATAGRAPH-341) - Support for `@PersistenceConstructor`.
-* [DATAGRAPH-340](https://jira.springsource.org/browse/DATAGRAPH-340) - CDI integration.
 
-## Spring Data Solr - 1.0
-### RC2
-* [~~DATASOLR-87~~](https://jira.springsource.org/browse/DATASOLR-87) - Extensible document mapping.
-* [~~DATASOLR-58~~](https://jira.springsource.org/browse/DATASOLR-58) - Boost query terms via `@Boost` in derived queries.
-* [~~DATASOLR-43~~](https://jira.springsource.org/browse/DATASOLR-43) - Limit query execution time via `timeAllowed` in `@Query`.
-* [~~DATASOLR-42~~](https://jira.springsource.org/browse/DATASOLR-42) - Support for `join`.
-* [~~DATASOLR-60~~](https://jira.springsource.org/browse/DATASOLR-60) - Support highlighting of query results.
+
+## Spring Data Solr - 1.1
+## Spring Data REST - 2.0
