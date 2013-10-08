@@ -21,11 +21,15 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### M1
 * [~~DATAJPA-398~~](https://jira.springsource.org/browse/DATAJPA-398) - Ability to override CRUD methods with manually defined query.
+* [~~DATAJPA-83~~](https://jira.springsource.org/browse/DATAJPA-83) - Added getOne(…) to `JpaRepository` (to expose `EntityManager.getReference(…)`).
+
 
 ## Spring Data MongoDB - 1.4
 
 ### M1
 * [~~DATAMONGO-760~~](https://jira.springsource.org/browse/DATAMONGO-760) - Ability to override CRUD methods with manually defined query.
+* [~~DATAMONGO-766~~}(https://jira.springsource.org/browse/DATAMONGO-766) - Support for nested field references through @Field.
+* [~~DATAMONGO-770~~}(https://jira.springsource.org/browse/DATAMONGO-776) - Support for IgnoreCase in query derivation.
 
 ## Spring Data Neo4j - 2.4
 
