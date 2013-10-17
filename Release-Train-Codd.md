@@ -29,13 +29,14 @@ This page contains a list of the most significant features and bugfixes implemen
 ### M1
 * [~~DATAMONGO-760~~](https://jira.springsource.org/browse/DATAMONGO-760) - Ability to override CRUD methods with manually defined query.
 * [~~DATAMONGO-766~~](https://jira.springsource.org/browse/DATAMONGO-766) - Support for nested field references through @Field.
-* [~~DATAMONGO-770~~](https://jira.springsource.org/browse/DATAMONGO-776) - Support for IgnoreCase in query derivation.
+* [~~DATAMONGO-770~~](https://jira.springsource.org/browse/DATAMONGO-770) - Support for IgnoreCase in query derivation.
+* [~~DATAMONGO-774~~](https://jira.springsource.org/browse/DATAMONGO-774) - Support for IgnoreCase in query derivation.
 
 ## Spring Data Neo4j - 2.4
 
 ### M1
 * [~~DATAGRAPH-392~~](https://jira.springsource.org/browse/DATAGRAPH-392) - Ability to override CRUD methods with manually defined query.
-* [DATAGRAPH-340](https://jira.springsource.org/browse/DATAGRAPH-340) - CDI integration.
+* [~~DATAGRAPH-340~~](https://jira.springsource.org/browse/DATAGRAPH-340) - CDI integration.
 
 ### TODO
 * Support for type type safe query methods on repositories.
