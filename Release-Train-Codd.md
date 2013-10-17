@@ -30,7 +30,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAMONGO-760~~](https://jira.springsource.org/browse/DATAMONGO-760) - Ability to override CRUD methods with manually defined query.
 * [~~DATAMONGO-766~~](https://jira.springsource.org/browse/DATAMONGO-766) - Support for nested field references through @Field.
 * [~~DATAMONGO-770~~](https://jira.springsource.org/browse/DATAMONGO-770) - Support for IgnoreCase in query derivation.
-* [~~DATAMONGO-774~~](https://jira.springsource.org/browse/DATAMONGO-774) - Support for IgnoreCase in query derivation.
+* [~~DATAMONGO-774~~](https://jira.springsource.org/browse/DATAMONGO-774) - Support for SpEL expressions in aggregation framework support.
 
 ## Spring Data Neo4j - 2.4
 
