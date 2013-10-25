@@ -1,7 +1,7 @@
 ## Upcoming
 * Jan 2014 - [Codd GA](Release-Train-Codd)
 * Dec 2013 - Babbage SR3 (final service release)
-* Dec 2013 - [Codd RC2](Release-Train-Codd)
+* Dec 2013 - [Codd RC1](Release-Train-Codd)
 * Nov 2013 - Babbage SR2
 * Nov 2013 - [Codd M1](Release-Train-Codd)
 * Oct 2013 - Babbage SR1
