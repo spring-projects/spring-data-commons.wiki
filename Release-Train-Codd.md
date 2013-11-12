@@ -8,17 +8,17 @@ This page contains a list of the most significant features and bugfixes implemen
 * Spring Data Commons 1.7
 * Spring Data JPA 1.5
 * Spring Data MongoDB 1.4
-* Spring Data Neo4j 2.4
+* Spring Data Neo4j 3.0
 * Spring Data Solr 1.1 (tbc)
 * Spring Data REST 2.0 (tbc)
 
 ## Spring Data Commons - 1.7
 
 ### M1
+* [~~DATACMNS-368~~](https://jira.springsource.org/browse/DATACMNS-386) - Upgrade to Spring 3.2.5.
 * [~~DATACMNS-364~~](https://jira.springsource.org/browse/DATACMNS-364) - Ability to override CRUD methods with manually defined query.
 * [~~DATACMNS-389~~](https://jira.springsource.org/browse/DATACMNS-389) - Support for annotation based auditing configuration.
 * [~~DATACMNS-392~~](https://jira.springsource.org/browse/DATACMNS-392) - Dedicated control for repository instantiation (eager VS. lazy).
-
 
 ## Spring Data JPA - 1.5
 
@@ -40,6 +40,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ## Spring Data Neo4j - 2.4
 
 ### M1
+* [~~DATAGRAPH-384~~](https://jira.springsource.org/browse/DATAGRAPH-384) - Upgrade to Neo4j 2.0.
 * [~~DATAGRAPH-392~~](https://jira.springsource.org/browse/DATAGRAPH-392) - Ability to override CRUD methods with manually defined query.
 * [~~DATAGRAPH-340~~](https://jira.springsource.org/browse/DATAGRAPH-340) - CDI integration.
 
