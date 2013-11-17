@@ -120,7 +120,7 @@ The following tables provide a quick overview over the features available in the
             <th></th>
             <th><a href="https://github.com/SpringSource/spring-data-solr">SD Solr</a></th>
             <th><a href="https://github.com/BioMedCentralLtd/spring-data-elasticsearch">SD Elasticsearch</a></th>
-            <th><a href="https://github.com/couchbaselabs/spring-data-couchbase">SD Couchbase</a></th>
+            <th><a href="https://github.com/SpringSource/spring-data-couchbase">SD Couchbase</a></th>
             <th><a href="https://github.com/whirlwind-match/fuzzydb-spring">SD FuzzyDB</a></th>
         <tr>
     </thead>
