@@ -10,8 +10,8 @@ This page contains a list of the most significant features and bugfixes implemen
 * Spring Data JPA 1.5
 * Spring Data MongoDB 1.4
 * Spring Data Neo4j 3.0
-* Spring Data Solr 1.1 (tbc)
-* Spring Data REST 2.0 (tbc)
+* Spring Data Solr 1.1
+* Spring Data REST 2.0
 
 ## Spring Data Build - 1.3
 
