@@ -1,10 +1,11 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data Codd release train that will *not* be back-ported into Babbage service releases.
 
-* M1 - end of Oct, 2013 (tbc)
-* RC1 - end of Nov, 2013 (tbc)
-* GA - Dec, 2013 (tbc)
+* M1 - Nov 21st, 2013
+* RC1 - Dec, 2013 (tbc)
+* GA - January, 2014 (tbc)
 
 ## Participating modules
+* Spring Data Build 1.3
 * Spring Data Commons 1.7
 * Spring Data JPA 1.5
 * Spring Data MongoDB 1.4
@@ -12,21 +13,30 @@ This page contains a list of the most significant features and bugfixes implemen
 * Spring Data Solr 1.1 (tbc)
 * Spring Data REST 2.0 (tbc)
 
+## Spring Data Build - 1.3
+
+* Upgrade to Java 6.
+* Upgrade to Spring 3.2.5.
+
 ## Spring Data Commons - 1.7
 
 ### M1
-* [~~DATACMNS-368~~](https://jira.springsource.org/browse/DATACMNS-386) - Upgrade to Spring 3.2.5.
+* [~~DATACMNS-386~~](https://jira.springsource.org/browse/DATACMNS-386) - Upgrade to Spring 3.2.5.
+* [~~DATACMNS-391~~](https://jira.springsource.org/browse/DATACMNS-391) - Ensure compatibility with Spring 4.
 * [~~DATACMNS-364~~](https://jira.springsource.org/browse/DATACMNS-364) - Ability to override CRUD methods with manually defined query.
-* [~~DATACMNS-389~~](https://jira.springsource.org/browse/DATACMNS-389) - Support for annotation based auditing configuration.
+* [~~DATACMNS-389~~](https://jira.springsource.org/browse/DATACMNS-389) - Support for annotation based auditing configuration (`@Enable…Auditing`}.
 * [~~DATACMNS-392~~](https://jira.springsource.org/browse/DATACMNS-392) - Dedicated control for repository instantiation (eager VS. lazy).
+* [~~DATACMNS-363~~](https://jira.springsource.org/browse/DATACMNS-363) - Support for unicode characters in property reference expressions.
+* [~~DATACMNS-395~~](https://jira.springsource.org/browse/DATACMNS-395) - General performance improvements
 
 ## Spring Data JPA - 1.5
 
 ### M1
 * [~~DATAJPA-398~~](https://jira.springsource.org/browse/DATAJPA-398) - Ability to override CRUD methods with manually defined query.
 * [~~DATAJPA-83~~](https://jira.springsource.org/browse/DATAJPA-83) - Added getOne(…) to `JpaRepository` (to expose `EntityManager.getReference(…)`).
-* [~~DATAJPA-265~~](https://jira.springsource.org/browse/DATAJPA-265) - Support for annotation based auditing configuration.
+* [~~DATAJPA-265~~](https://jira.springsource.org/browse/DATAJPA-265) - Support for annotation based auditing configuration (`@EnableJpaAuditing`).
 * [~~DATAJPA-419-~~](https://jira.springsource.org/browse/DATAJPA-419) - Dedicated control for repository instantiation (eager VS. lazy).
+* [~~DATAJPA-401~~](https://jira.springsource.org/browse/DATAJPA-401), [~~DATAJPA-403~~](https://jira.springsource.org/browse/DATAJPA-403) - Improved JOIN handling during query derivation.
 
 ## Spring Data MongoDB - 1.4
 
@@ -35,7 +45,11 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAMONGO-766~~](https://jira.springsource.org/browse/DATAMONGO-766) - Support for nested field references through @Field.
 * [~~DATAMONGO-770~~](https://jira.springsource.org/browse/DATAMONGO-770) - Support for IgnoreCase in query derivation.
 * [~~DATAMONGO-774~~](https://jira.springsource.org/browse/DATAMONGO-774) - Support for SpEL expressions in aggregation framework support.
-* [~~DATAMONGO-792~~](https://jira.springsource.org/browse/DATAMONGO-792) - Support for annotation based auditing configuration.
+* [~~DATAMONGO-792~~](https://jira.springsource.org/browse/DATAMONGO-792) - Support for annotation based auditing configuration (`@EnableMongoAuditing`).
+* [~~DATAMONGO-789~~](https://jira.springsource.org/browse/DATAMONGO-789) - Support for dedicated authentication database.
+* [~~DATAMONGO-764~~](https://jira.springsource.org/browse/DATAMONGO-764) - Support for SSL connections to Mongo.
+* [~~DATAMONGO-777~~](https://jira.springsource.org/browse/DATAMONGO-777) - Upgrade to Mongo Java Driver 2.11.
+* [~~DATAMONGO-534~~](https://jira.springsource.org/browse/DATAMONGO-534) - Support for sorted access to GridFS resources.
 
 ## Spring Data Neo4j - 2.4
 
@@ -43,11 +57,21 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAGRAPH-384~~](https://jira.springsource.org/browse/DATAGRAPH-384) - Upgrade to Neo4j 2.0.
 * [~~DATAGRAPH-392~~](https://jira.springsource.org/browse/DATAGRAPH-392) - Ability to override CRUD methods with manually defined query.
 * [~~DATAGRAPH-340~~](https://jira.springsource.org/browse/DATAGRAPH-340) - CDI integration.
+* [~~DATAGRAPH-409~~](https://jira.springsource.org/browse/DATAGRAPH-409) - Improved default transaction configuration.
 
 ### TODO
 * Support for type type safe query methods on repositories.
 * [DATAGRAPH-341](https://jira.springsource.org/browse/DATAGRAPH-341) - Support for `@PersistenceConstructor`.
 
-
 ## Spring Data Solr - 1.1
+
+### M1
+* [~~DATASOLR-99~~](https://jira.springsource.org/browse/DATASOLR-99) - Allow defining Solr field name via `@Indexed`.
+* [~~DATASOLR-113~~](https://jira.springsource.org/browse/DATASOLR-113) - Support for pivot faceting.
+
 ## Spring Data REST - 2.0
+
+### M1
+* [~~DATAREST-103~~](https://jira.springsource.org/browse/DATAREST-103) - Support for non-CrudRepositories.
+* [~~DATAREST-94~~](https://jira.springsource.org/browse/DATAREST-94) - Remove project dependency on Guava.
+* [DATAREST-93](https://jira.springsource.org/browse/DATAREST-93) - A *lot* of code cleanups and internal  refactorings (ongoing).
