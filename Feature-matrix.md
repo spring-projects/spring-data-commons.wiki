@@ -122,6 +122,7 @@ The following tables provide a quick overview over the features available in the
             <th><a href="https://github.com/BioMedCentralLtd/spring-data-elasticsearch">SD Elasticsearch</a></th>
             <th><a href="https://github.com/SpringSource/spring-data-couchbase">SD Couchbase</a></th>
             <th><a href="https://github.com/whirlwind-match/fuzzydb-spring">SD FuzzyDB</a></th>
+            <th><a href="https://github.com/SciSpike/spring-data-cassandra">SD Cassandra</a></th>
         <tr>
     </thead>
     <tbody>
@@ -131,9 +132,11 @@ The following tables provide a quick overview over the features available in the
             <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
+            <td><code>+</code></td>
         </tr>
         <tr>
             <th>Template API</th>
+            <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
@@ -145,12 +148,14 @@ The following tables provide a quick overview over the features available in the
             <td><code>+</code></td>
             <td><code>-</code></td>
             <td><code>+</code></td>
+            <td><code>+</code></td>
         </tr>
         <tr>
             <th>Auditing</th>
             <td><code>-</code></td>
             <td><code>-</code></td>
             <td><code>+</code></td>
+            <td><code>-</code></td>
             <td><code>-</code></td>
         </tr>
         <tr>
@@ -162,6 +167,7 @@ The following tables provide a quick overview over the features available in the
             <td><code>+</code></td>
             <td><code>-</code></td>
             <td><code>+</code></td>
+            <td><code>-</code></td>
         </tr>
         <tr>
             <th>CRUD implementation</th>
@@ -169,11 +175,13 @@ The following tables provide a quick overview over the features available in the
             <td><code>+</code></td>
             <td><code>-</code></td>
             <td><code>+</code></td>
+            <td><code>-</code></td>
         </tr>
         <tr>
             <th>Declarative query methods</th>
             <td><code>+</code></td>
             <td><code>+</code></td>
+            <td><code>-</code></td>
             <td><code>-</code></td>
             <td><code>-</code></td>
         </tr>
@@ -183,9 +191,11 @@ The following tables provide a quick overview over the features available in the
             <td><code>+</code></td>
             <td><code>-</code></td>
             <td><code>+</code></td>
+            <td><code>-</code></td>
         </tr>
         <tr>
             <th>JavaConfig support</th>
+            <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
@@ -197,6 +207,7 @@ The following tables provide a quick overview over the features available in the
             <td><code>+</code></td>
             <td><code>-</code></td>
             <td><code>-</code></td>
+            <td><code>+</code></td>
         </tr>
     </tbod>
 </table>
