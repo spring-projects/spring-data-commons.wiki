@@ -1,8 +1,8 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data Codd release train that will *not* be back-ported into Babbage service releases.
 
 * M1 - Nov 21st, 2013
-* RC1 - Dec, 2013 (tbc)
-* GA - January, 2014 (tbc)
+* RC1 - Jan 24th, 2014
+* GA - Feb 24th, 2014
 
 ## Participating modules
 * Spring Data Build 1.3
@@ -27,7 +27,12 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATACMNS-389~~](https://jira.springsource.org/browse/DATACMNS-389) - Support for annotation based auditing configuration (`@Enable…Auditing`}.
 * [~~DATACMNS-392~~](https://jira.springsource.org/browse/DATACMNS-392) - Dedicated control for repository instantiation (eager VS. lazy).
 * [~~DATACMNS-363~~](https://jira.springsource.org/browse/DATACMNS-363) - Support for unicode characters in property reference expressions.
-* [~~DATACMNS-395~~](https://jira.springsource.org/browse/DATACMNS-395) - General performance improvements
+* [~~DATACMNS-395~~](https://jira.springsource.org/browse/DATACMNS-395) - General performance improvements.
+
+### RC1
+* [~~DATACMNS-411~~](https://jira.springsource.org/browse/DATACMNS-411) - Support for Java 8 date/time types on Spring 4.0.1 or better.
+* [~~DATACMNS-415~~](https://jira.springsource.org/browse/DATACMNS-416) - Performance improvements in repository scanning.
+* [~~DATACMNS-416~~](https://jira.springsource.org/browse/DATACMNS-416) - Provide means to enforce eager instantiation of CDI repository beans.
 
 ## Spring Data JPA - 1.5
 
