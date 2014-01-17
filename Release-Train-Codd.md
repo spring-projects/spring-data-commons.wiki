@@ -43,6 +43,8 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAJPA-419-~~](https://jira.springsource.org/browse/DATAJPA-419) - Dedicated control for repository instantiation (eager VS. lazy).
 * [~~DATAJPA-401~~](https://jira.springsource.org/browse/DATAJPA-401), [~~DATAJPA-403~~](https://jira.springsource.org/browse/DATAJPA-403) - Improved JOIN handling during query derivation.
 
+### [~~DATAJPA-417~~](https://jira.springsource.org/browse/DATAJPA-417) - Upgraded to EclipseLink 2.5.1.
+
 ## Spring Data MongoDB - 1.4
 
 ### M1
