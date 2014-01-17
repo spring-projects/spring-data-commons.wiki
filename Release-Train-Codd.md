@@ -33,6 +33,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATACMNS-411~~](https://jira.springsource.org/browse/DATACMNS-411) - Support for Java 8 date/time types on Spring 4.0.1 or better.
 * [~~DATACMNS-415~~](https://jira.springsource.org/browse/DATACMNS-416) - Performance improvements in repository scanning.
 * [~~DATACMNS-416~~](https://jira.springsource.org/browse/DATACMNS-416) - Provide means to enforce eager instantiation of CDI repository beans.
+* [~~DATACMNS-418~~](https://jira.springsource.org/browse/DATACMNS-418), [~~DATACMNS-419~~](https://jira.springsource.org/browse/DATACMNS-419) - `PagedResourcesAssembler` adds self links to `PagedResources`(including template variables).
 
 ## Spring Data JPA - 1.5
 
