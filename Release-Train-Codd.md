@@ -34,6 +34,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATACMNS-415~~](https://jira.springsource.org/browse/DATACMNS-416) - Performance improvements in repository scanning.
 * [~~DATACMNS-416~~](https://jira.springsource.org/browse/DATACMNS-416) - Provide means to enforce eager instantiation of CDI repository beans.
 * [~~DATACMNS-418~~](https://jira.springsource.org/browse/DATACMNS-418), [~~DATACMNS-419~~](https://jira.springsource.org/browse/DATACMNS-419) - `PagedResourcesAssembler` adds self links to `PagedResources`(including template variables).
+* [~~DATACMNS-420~~](https://jira.springsource.org/browse/DATACMNS-420) - Introduced `RepositoryConfigurationDelegate`.
 
 ## Spring Data JPA - 1.5
 
@@ -44,7 +45,11 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAJPA-419-~~](https://jira.springsource.org/browse/DATAJPA-419) - Dedicated control for repository instantiation (eager VS. lazy).
 * [~~DATAJPA-401~~](https://jira.springsource.org/browse/DATAJPA-401), [~~DATAJPA-403~~](https://jira.springsource.org/browse/DATAJPA-403) - Improved JOIN handling during query derivation.
 
-### [~~DATAJPA-417~~](https://jira.springsource.org/browse/DATAJPA-417) - Upgraded to EclipseLink 2.5.1.
+### RC1
+* [~~DATAJPA-12~~](https://jira.springsource.org/browse/DATAJPA-12) - Added `Sort` implementations for the JPA meta-model API and Querydsl.
+* [~~DATAJPA-430~~](https://jira.springsource.org/browse/DATAJPA-430) - Compatibility with Hibernate 4.3.
+* [~~DATAJPA-442~~](https://jira.springsource.org/browse/DATACMNS-442) - Provide means to enforce eager instantiation of CDI repository beans.
+* [~~DATAJPA-417~~](https://jira.springsource.org/browse/DATAJPA-417) - Upgraded to EclipseLink 2.5.1.
 
 ## Spring Data MongoDB - 1.4
 
@@ -59,6 +64,13 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAMONGO-777~~](https://jira.springsource.org/browse/DATAMONGO-777) - Upgrade to Mongo Java Driver 2.11.
 * [~~DATAMONGO-534~~](https://jira.springsource.org/browse/DATAMONGO-534) - Support for sorted access to GridFS resources.
 
+### RC1
+* [~~DATAMONGO-790~~](https://jira.springsource.org/browse/DATAMONGO-790) - Finalized Spring 4.0 compatibility.
+* [~~DATAMONGO-778~~](https://jira.springsource.org/browse/DATAMONG-778) - Support for 2D sphere and geo-haystack indexes.
+* [~~DATAMONGO-806~~](https://jira.springsource.org/browse/DATAMONG-806) - Improved id field references in aggregation framework.
+* [~~DATAMONGO-808~](https://jira.springsource.org/browse/DATAMONG-808) - Support for IPV6 server addresses.
+* [~~DATAMONGO-822~~](https://jira.springsource.org/browse/DATAMONG-822) - Provide means to enforce eager instantiation of CDI repository beans.
+
 ## Spring Data Neo4j - 2.4
 
 ### M1
@@ -66,6 +78,10 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAGRAPH-392~~](https://jira.springsource.org/browse/DATAGRAPH-392) - Ability to override CRUD methods with manually defined query.
 * [~~DATAGRAPH-340~~](https://jira.springsource.org/browse/DATAGRAPH-340) - CDI integration.
 * [~~DATAGRAPH-409~~](https://jira.springsource.org/browse/DATAGRAPH-409) - Improved default transaction configuration.
+
+### RC1
+* [~~DATAGRAPH-423~~](https://jira.springsource.org/browse/DATAGRAPH-423) - Upgrade to Neo4j 2.0.
+* [~~DATAGRAPH-422~~](https://jira.springsource.org/browse/DATAGRAPH-422) - Provide means to enforce eager instantiation of CDI repository beans.
 
 ### TODO
 * Support for type type safe query methods on repositories.
@@ -82,4 +98,10 @@ This page contains a list of the most significant features and bugfixes implemen
 ### M1
 * [~~DATAREST-103~~](https://jira.springsource.org/browse/DATAREST-103) - Support for non-CrudRepositories.
 * [~~DATAREST-94~~](https://jira.springsource.org/browse/DATAREST-94) - Remove project dependency on Guava.
-* [DATAREST-93](https://jira.springsource.org/browse/DATAREST-93) - A *lot* of code cleanups and internal  refactorings (ongoing).
+* [~~DATAREST-93~~](https://jira.springsource.org/browse/DATAREST-93) - A *lot* of code cleanups and internal  refactorings.
+
+### RC1
+* [~~DATAREST-203~~](https://jira.springsource.org/browse/DATAREST-203), [~~DATAREST-72~~](https://jira.springsource.org/browse/DATAREST-72) - Support HAL as default representation format.
+* [~~DATAREST-31~~](https://jira.springsource.org/browse/DATAREST-31) - Search links now list parameters in link templates now.
+* [~~DATAREST-233~~](https://jira.springsource.org/browse/DATAREST-233) - Introduce `@RepositoryRestResource` to ease customizing of collection and item resource.
+* [DATAREST-229](https://jira.springsource.org/browse/DATAREST-229) - Links pointing to paging resources expose the request parameters in link templates now.
