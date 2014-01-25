@@ -47,6 +47,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### RC1
 * [~~DATAJPA-12~~](https://jira.springsource.org/browse/DATAJPA-12) - Added `Sort` implementations for the JPA meta-model API and Querydsl.
+* [~~DATAJPA-445~~](https://jira.springsource.org/browse/DATAJPA-445) - Support to constructor-inject `EntityManager` instances into application components.
 * [~~DATAJPA-430~~](https://jira.springsource.org/browse/DATAJPA-430) - Compatibility with Hibernate 4.3.
 * [~~DATAJPA-442~~](https://jira.springsource.org/browse/DATACMNS-442) - Provide means to enforce eager instantiation of CDI repository beans.
 * [~~DATAJPA-417~~](https://jira.springsource.org/browse/DATAJPA-417) - Upgraded to EclipseLink 2.5.1.
