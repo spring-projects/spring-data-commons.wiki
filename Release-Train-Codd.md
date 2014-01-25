@@ -42,7 +42,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAJPA-398~~](https://jira.springsource.org/browse/DATAJPA-398) - Ability to override CRUD methods with manually defined query.
 * [~~DATAJPA-83~~](https://jira.springsource.org/browse/DATAJPA-83) - Added getOne(…) to `JpaRepository` (to expose `EntityManager.getReference(…)`).
 * [~~DATAJPA-265~~](https://jira.springsource.org/browse/DATAJPA-265) - Support for annotation based auditing configuration (`@EnableJpaAuditing`).
-* [~~DATAJPA-419-~~](https://jira.springsource.org/browse/DATAJPA-419) - Dedicated control for repository instantiation (eager VS. lazy).
+* [~~DATAJPA-419~~](https://jira.springsource.org/browse/DATAJPA-419) - Dedicated control for repository instantiation (eager VS. lazy).
 * [~~DATAJPA-401~~](https://jira.springsource.org/browse/DATAJPA-401), [~~DATAJPA-403~~](https://jira.springsource.org/browse/DATAJPA-403) - Improved JOIN handling during query derivation.
 
 ### RC1
@@ -69,7 +69,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAMONGO-790~~](https://jira.springsource.org/browse/DATAMONGO-790) - Finalized Spring 4.0 compatibility.
 * [~~DATAMONGO-778~~](https://jira.springsource.org/browse/DATAMONG-778) - Support for 2D sphere and geo-haystack indexes.
 * [~~DATAMONGO-806~~](https://jira.springsource.org/browse/DATAMONG-806) - Improved id field references in aggregation framework.
-* [~~DATAMONGO-808~](https://jira.springsource.org/browse/DATAMONG-808) - Support for IPV6 server addresses.
+* [~~DATAMONGO-808~~](https://jira.springsource.org/browse/DATAMONG-808) - Support for IPV6 server addresses.
 * [~~DATAMONGO-822~~](https://jira.springsource.org/browse/DATAMONG-822) - Provide means to enforce eager instantiation of CDI repository beans.
 
 ## Spring Data Neo4j - 2.4
