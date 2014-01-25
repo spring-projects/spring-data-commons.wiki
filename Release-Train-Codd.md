@@ -105,4 +105,4 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAREST-203~~](https://jira.springsource.org/browse/DATAREST-203), [~~DATAREST-72~~](https://jira.springsource.org/browse/DATAREST-72) - Support HAL as default representation format.
 * [~~DATAREST-31~~](https://jira.springsource.org/browse/DATAREST-31) - Search links now list parameters in link templates now.
 * [~~DATAREST-233~~](https://jira.springsource.org/browse/DATAREST-233) - Introduce `@RepositoryRestResource` to ease customizing of collection and item resource.
-* [DATAREST-229](https://jira.springsource.org/browse/DATAREST-229) - Links pointing to paging resources expose the request parameters in link templates now.
+* [~~DATAREST-229~~](https://jira.springsource.org/browse/DATAREST-229) - Links pointing to paging resources expose the request parameters in link templates now.
