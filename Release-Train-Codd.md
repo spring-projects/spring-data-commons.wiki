@@ -1,7 +1,7 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data Codd release train that will *not* be back-ported into Babbage service releases.
 
 * M1 - Nov 21st, 2013
-* RC1 - Jan 28th, 2014
+* RC1 - Jan 29th, 2014
 * GA - Feb 24th, 2014
 
 ## Participating modules
@@ -16,7 +16,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ## Spring Data Build - 1.3
 
 * Upgrade to Java 6.
-* Upgrade to Spring 3.2.5.
+* Upgrade to Spring 3.2.7.
 
 ## Spring Data Commons - 1.7
 
