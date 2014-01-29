@@ -94,6 +94,11 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATASOLR-99~~](https://jira.springsource.org/browse/DATASOLR-99) - Allow defining Solr field name via `@Indexed`.
 * [~~DATASOLR-113~~](https://jira.springsource.org/browse/DATASOLR-113) - Support for pivot faceting.
 
+### RC1
+* [~~DATASOLR-104~~](https://jira.springsource.org/browse/DATASOLR-104) - Extended multicore support within `@EnableSolrRepositories`.
+* [~~DATASOLR-122~~](https://jira.springsource.org/browse/DATASOLR-122) - Return distance as part of result.
+* [~~DATASOLR-132~~](https://jira.springsource.org/browse/DATASOLR-132) - Add support for Solr functions.
+
 ## Spring Data REST - 2.0
 
 ### M1
