@@ -1,12 +1,21 @@
 ## Upcoming
-* Jan 2014 - [Codd GA](Release-Train-Codd)
-* Dec 2013 - Babbage SR3 (final service release)
-* Dec 2013 - [Codd RC1](Release-Train-Codd)
-* Nov 2013 - Babbage SR2
-* Nov 2013 - [Codd M1](Release-Train-Codd)
-* Oct 2013 - Babbage SR1
+* May 2014 - Codd SR4
+* May 2014 - [Dijkstra GA](Release-Train-Dijkstra)
+* May 2014 - Codd SR3
+* Apr 2014 - [Dijkstra RC1](Release-Train-Dijkstra)
+* Apr 2014 - Codd SR2
+* Mar 2014 - [Dijkstra M1](Release-Train-Dijkstra)
+* Mar 2014 - Codd SR1
+* Mar 2014 - Babbage SR4 (final service release) 
+* Feb 2014 - [Codd GA](Release-Train-Codd)
+* Feb 2013 - Babbage SR3
 
 ## Released
+
+* Jan 2014 - [Codd RC1](Release-Train-Codd)
+* Dec 2013 - Babbage SR2
+* Nov 2013 - [Codd M1](Release-Train-Codd)
+* Oct 2013 - Babbage SR1
 * Oct 2013 - [Arora SR3](Release-Train-Arora-SR3) (final service release)
 * Sept 2013 - [Babbage GA](Release-Train-Babbage)
 * August 2013 - [Babbage RC1](Release-Train-Babbage)
