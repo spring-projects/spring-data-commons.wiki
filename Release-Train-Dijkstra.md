@@ -11,6 +11,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * Spring Data MongoDB 1.5
 * Spring Data Neo4j 3.1
 * Spring Data Solr 1.2
+* Spring Data Elasticsearch 1.0
 * Spring Data Couchbase 1.1 (tbc)
 * Spring Data Cassandra 1.0 (tbc)
 * Spring Data Gemfire 1.4 (tbc)
@@ -34,6 +35,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Solr - 1.2
 #### M1
+
+### Spring Data Elasticsearch - 1.0
+#### M2
 
 ### Spring Data Couchbase - 1.1
 #### M1
