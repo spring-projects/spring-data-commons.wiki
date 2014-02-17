@@ -37,7 +37,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 ### Spring Data Elasticsearch - 1.0
-#### M1
+#### M2
 
 ### Spring Data Couchbase - 1.1
 #### M1
