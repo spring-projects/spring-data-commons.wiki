@@ -16,12 +16,11 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Build - 1.3
 
 * Upgrade to Java 6.
-* Upgrade to Spring 3.2.7.
+* Upgrade to Spring 3.2.8.
 
 ### Spring Data Commons - 1.7
 
 #### M1
-* [~~DATACMNS-386~~](https://jira.springsource.org/browse/DATACMNS-386) - Upgrade to Spring 3.2.5.
 * [~~DATACMNS-391~~](https://jira.springsource.org/browse/DATACMNS-391) - Ensure compatibility with Spring 4.
 * [~~DATACMNS-364~~](https://jira.springsource.org/browse/DATACMNS-364) - Ability to override CRUD methods with manually defined query.
 * [~~DATACMNS-389~~](https://jira.springsource.org/browse/DATACMNS-389) - Support for annotation based auditing configuration (`@Enable…Auditing`}.
