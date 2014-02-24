@@ -83,9 +83,8 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAGRAPH-423~~](https://jira.springsource.org/browse/DATAGRAPH-423) - Upgrade to Neo4j 2.0.
 * [~~DATAGRAPH-422~~](https://jira.springsource.org/browse/DATAGRAPH-422) - Provide means to enforce eager instantiation of CDI repository beans.
 
-#### TODO
-* Support for type type safe query methods on repositories.
-* [DATAGRAPH-341](https://jira.springsource.org/browse/DATAGRAPH-341) - Support for `@PersistenceConstructor`.
+#### GA
+* [~~DATAGRAPH-388~~](https://jira.springsource.org/browse/DATAGRAPH-388) - Support for label based indexes.
 
 ### Spring Data Solr - 1.1
 
