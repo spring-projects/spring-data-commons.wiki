@@ -15,7 +15,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * Spring Data Couchbase 1.1 (tbc)
 * Spring Data Cassandra 1.0 (tbc)
 * Spring Data Gemfire 1.4 (tbc)
-* Spring Data Redis 1.2
+* Spring Data Redis 1.3
 * Spring Data REST 2.1
 
 ### Spring Data Build - 1.4
