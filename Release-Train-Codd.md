@@ -71,7 +71,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAMONGO-808~~](https://jira.springsource.org/browse/DATAMONG-808) - Support for IPV6 server addresses.
 * [~~DATAMONGO-822~~](https://jira.springsource.org/browse/DATAMONG-822) - Provide means to enforce eager instantiation of CDI repository beans.
 
-### Spring Data Neo4j - 2.4
+### Spring Data Neo4j - 3.0
 
 #### M1
 * [~~DATAGRAPH-384~~](https://jira.springsource.org/browse/DATAGRAPH-384) - Upgrade to Neo4j 2.0.
