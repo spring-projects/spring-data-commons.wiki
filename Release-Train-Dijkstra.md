@@ -12,7 +12,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * Spring Data Neo4j 3.1
 * Spring Data Solr 1.2
 * Spring Data Elasticsearch 1.0
-* Spring Data Couchbase 1.1 (tbc)
+* Spring Data Couchbase 1.1
 * Spring Data Cassandra 1.0 (tbc)
 * Spring Data Gemfire 1.4 (tbc)
 * Spring Data Redis 1.3
@@ -22,13 +22,22 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 ### Spring Data Commons - 1.8
+
 #### M1
+- [DATAJPA-437](https://jira.springsource.org/browse/DATAJPA-437) - Add common geo spatial types.
+- [~~DATAJPA-397~~](https://jira.springsource.org/browse/DATAJPA-397) - Support for `Slice`s.
+- [~~DATAJPA-448~~](https://jira.springsource.org/browse/DATAJPA-448) - Infrastructure to support derived delete queries.
+- [~~DATAJPA-458~~](https://jira.springsource.org/browse/DATAJPA-458) - Introduce `PersistentEntities` value object to safely access `PersistentEntity` instances from a set of `MappingContext`s
 
 ### Spring Data JPA - 1.6
+
 #### M1
+- [~~DATAJPA-486~~](https://jira.springsource.org/browse/DATAJPA-486) - Support for sliced query execution.
 
 ### Spring Data MongoDB - 1.5
+
 #### M1
+- [~~DATAMONGO-870~~](https://jira.springsource.org/browse/DATAMONGO-870) - Support for sliced query execution.
 
 ### Spring Data Neo4j - 3.1
 #### M1
@@ -53,5 +62,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Redis - 1.3
 #### M1
+
 ### Spring Data REST - 2.1
+
 #### M1
+- [~~DATAREST-221~~](https://jira.springsource.org/browse/DATAREST-221) - Support for projections.
+- [~~DATAREST-262~~](https://jira.springsource.org/browse/DATAREST-253) - Support for nested associations.
