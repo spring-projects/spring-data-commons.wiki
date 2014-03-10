@@ -2,7 +2,11 @@ This page contains a list of the most significant features and bugfixes implemen
 
 * M1 - May 3rd, 2013
 * RC1 - Aug 5th, 2013
-* GA - Sept 9th, 2013
+* GA - Sep 9th, 2013
+* SR1 - Oct 25th, 2013
+* SR2 - Dec 11th, 2013
+* SR3 - Feb 17th, 2014
+* SR4 - Mar 10th, 2014
 
 # Participating modules
 
