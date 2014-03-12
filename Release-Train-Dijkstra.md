@@ -33,6 +33,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 - [~~DATAJPA-486~~](https://jira.springsource.org/browse/DATAJPA-486) - Support for sliced query execution.
+- [~~DATAJPA-173~~](https://jira.springsource.org/browse/DATAJPA-173) - Support for `@QueryHints` on CRUD methods.
 
 ### Spring Data MongoDB - 1.5
 
@@ -68,3 +69,4 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [~~DATAREST-221~~](https://jira.springsource.org/browse/DATAREST-221) - Support for projections.
 - [~~DATAREST-262~~](https://jira.springsource.org/browse/DATAREST-253) - Support for nested associations.
+- [~~DATAREST-155~~](https://jira.springsource.org/browse/DATAREST-155) - SPI to manually map the id being exposed in URIs.
