@@ -38,6 +38,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data MongoDB - 1.5
 
 #### M1
+- [~~DATAMONGO-566~~](https://jira.springsource.org/browse/DATAMONGO-566) - Support for derived `deleteBy...` queries.
 - [~~DATAMONGO-870~~](https://jira.springsource.org/browse/DATAMONGO-870) - Support for sliced query execution.
 
 ### Spring Data Neo4j - 3.1
@@ -47,7 +48,11 @@ This page contains a list of the most significant features and bugfixes implemen
 * [DATAGRAPH-341](https://jira.springsource.org/browse/DATAGRAPH-341) - Support for `@PersistenceConstructor`.
 
 ### Spring Data Solr - 1.2
+
 #### M1
+* [~~DATASOLR-88~~](https://jira.spring.io/browse/DATASOLR-88) - Support for index time boosting. (kudos @franciscospaeth)
+* [~~DATASOLR-105~~](https://jira.spring.io/browse/DATASOLR-105) - Fixed problem with complex queries having nested `Critieria` expressions.
+* [~~DATASOLR-143~~](https://jira.spring.io/browse/DATASOLR-143) - Support for derived `countBy...` queries. 
 
 ### Spring Data Elasticsearch - 1.0
 #### M2
