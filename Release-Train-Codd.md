@@ -4,6 +4,9 @@ This page contains a list of the most significant features and bugfixes implemen
 * RC1 - Jan 29th, 2014
 * GA - Feb 24th, 2014
 * SR1 - Mar 13th, 2014
+* SR2 - CW 15
+* SR3 - CW 19
+* SR4 - CW 23 (final service release)
 
 ### Participating modules
 * Spring Data Build 1.3
