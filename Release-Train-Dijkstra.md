@@ -50,9 +50,10 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Solr - 1.2
 
 #### M1
-* [~~DATASOLR-88~~](https://jira.spring.io/browse/DATASOLR-88) - Support for index time boosting. (kudos @franciscospaeth)
+* [~~DATASOLR-88~~](https://jira.spring.io/browse/DATASOLR-88) - Support for index time boosting. (kudos [@franciscospaeth](https://github.com/franciscospaeth))
 * [~~DATASOLR-105~~](https://jira.spring.io/browse/DATASOLR-105) - Fixed problem with complex queries having nested `Critieria` expressions.
-* [~~DATASOLR-143~~](https://jira.spring.io/browse/DATASOLR-143) - Support for derived `countBy...` queries. 
+* [~~DATASOLR-143~~](https://jira.spring.io/browse/DATASOLR-143) - Support for derived `countBy...` queries.
+* [~~DATASOLR-144~~](https://jira.spring.io/browse/DATASOLR-144) - Support for derived `deleteBy...` queries. 
 
 ### Spring Data Elasticsearch - 1.0
 #### M2
@@ -67,7 +68,12 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 ### Spring Data Redis - 1.3
+
 #### M1
+- [~~DATAREDIS-73~~](https://jira.springsource.org/browse/DATAREDIS-73) - `RedisTemplate` uses `MULTI`, `EXEC`|`DISCARD` within spring managed transaction boundaries.
+- [~~DATAREDIS-268~~](https://jira.springsource.org/browse/DATAREDIS-268) - Support for `CLIENT` commands.
+- [~~DATAREDIS-271~~](https://jira.springsource.org/browse/DATAREDIS-271) - Support for `PSETEX`.
+
 
 ### Spring Data REST - 2.1
 
