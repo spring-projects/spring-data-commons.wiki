@@ -58,6 +58,11 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Elasticsearch - 1.0
 #### M2
 
+* [~~DATAES-61~~](https://jira.spring.io/browse/DATAES-61) Upgrade to elasticsearch 1.0.1
+* [~~DATAES-52~~](https://jira.spring.io/browse/DATAES-52) Support Get & Multi Get
+* [~~DATAES-51~~](https://jira.spring.io/browse/DATAES-51) Allow for multiple sort builders when using NativeSearchQuery
+* [~~DATAES-64~~](https://jira.spring.io/browse/DATAES-64) Add dynamic settings using `@Setting`
+ 
 ### Spring Data Couchbase - 1.1
 #### M1
 
