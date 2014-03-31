@@ -66,6 +66,7 @@ This page contains a list of the most significant features and bugfixes implemen
  
 ### Spring Data Couchbase - 1.1
 #### M1
+* No specific changes for the M1
 
 ### Spring Data Cassandra - 1.0
 #### M1
