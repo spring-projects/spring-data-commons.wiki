@@ -44,9 +44,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Neo4j - 3.1
 #### M1
-#### TODO
-* Support for type type safe query methods on repositories.
-* [DATAGRAPH-341](https://jira.springsource.org/browse/DATAGRAPH-341) - Support for `@PersistenceConstructor`.
+- [~~DATAGRAPH-440~~](https://jira.springsource.org/browse/DATAGRAPH-440) - Add support for Slice API
+- [~~DATAGRAPH-451~~](https://jira.springsource.org/browse/DATAGRAPH-451) - RelationshipEntities will be validated when manipulated
+- [~~DATAGRAPH-454~~](https://jira.springsource.org/browse/DATAGRAPH-454) - Support for Common Geospatial Types and Derived spatial Queries
 
 ### Spring Data Solr - 1.2
 
