@@ -74,9 +74,19 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Gemfire - 1.4
 #### M1
 
+- [~~SGF-201~~](https://jira.spring.io/browse/SGF-201) - Support for Spring Data GemFire/GemFire in Spring Boot; adds a "Starter" POM and "Sample" Application demonstrating how to use SDG and GemFire with Spring Boot.
+- [~~SGF-248~~](https://jira.spring.io/browse/SGF-248) - Adds ability to bootstrap a Spring ApplicationContext in a GemFire Server using a small snippet of GemFire cache.xml to launch that Server from Gfsh.
+- [~~SGF-261~~](https://jira.spring.io/browse/SGF-261) - Enables persisting application domain objects to multiple Regions.
+- [~~SGF-260~~](https://jira.spring.io/browse/SGF-260) - Allows the @Id annotation on domain entity interface/class methods in addition to domain entity class fields.
+- [~~SGF-251~~](https://jira.spring.io/browse/SGF-251) - Fixes issue storing application domain objects in Sub-Regions as well as identically named Sub-Regions (e.g. /Parent1/Child1 & /Parent2/Child1).
+- [~~SGF-204~~](https://jira.spring.io/browse/SGF-204) - Changes the default 'lookup' behavior of peer Region type elements to create only; adds the 'ignore-if-exists' attribute restoring previous behavior.
+- [~~SGF-88~~](https://jira.spring.io/browse/SGF-88) - Support for Region Shortcuts.
+
+
 ### Spring Data Redis - 1.3
 
 #### M1
+
 - [~~DATAREDIS-73~~](https://jira.springsource.org/browse/DATAREDIS-73) - `RedisTemplate` uses `MULTI`, `EXEC`|`DISCARD` within spring managed transaction boundaries.
 - [~~DATAREDIS-268~~](https://jira.springsource.org/browse/DATAREDIS-268) - Support for `CLIENT` commands.
 - [~~DATAREDIS-271~~](https://jira.springsource.org/browse/DATAREDIS-271) - Support for `PSETEX`.
