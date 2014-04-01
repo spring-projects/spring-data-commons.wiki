@@ -34,6 +34,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [~~DATAJPA-486~~](https://jira.springsource.org/browse/DATAJPA-486) - Support for sliced query execution.
 - [~~DATAJPA-173~~](https://jira.springsource.org/browse/DATAJPA-173) - Support for `@QueryHints` on CRUD methods.
+- [~~DATAJPA-466~~](https://jira.springsource.org/browse/DATAJPA-466) - Add support for lazy loading configuration via JPA 2.1 fetch-/loadgraph.
 
 ### Spring Data MongoDB - 1.5
 
