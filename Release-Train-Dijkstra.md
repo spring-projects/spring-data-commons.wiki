@@ -5,15 +5,15 @@ This page contains a list of the most significant features and bugfixes implemen
 * GA - CW 21, 2014
 
 ### Participating modules
- 1. Spring Data Build 1.4
- 2. Spring Data Commons 1.8
- 3. Spring Data JPA 1.6
- 4. Spring Data MongoDB 1.5
- 5. Spring Data Neo4j 3.1
- 6. Spring Data Solr 1.2
- 7. Spring Data Elasticsearch 1.0
- 8. Spring Data Couchbase 1.1
- 9. Spring Data Cassandra 1.0
+1. Spring Data Build 1.4
+2. Spring Data Commons 1.8
+3. Spring Data JPA 1.6
+4. Spring Data MongoDB 1.5
+5. Spring Data Neo4j 3.1
+6. Spring Data Solr 1.2
+7. Spring Data Elasticsearch 1.0
+8. Spring Data Couchbase 1.1
+9. Spring Data Cassandra 1.0
 10. Spring Data Gemfire 1.4
 11. Spring Data Redis 1.3
 12. Spring Data REST 2.1
