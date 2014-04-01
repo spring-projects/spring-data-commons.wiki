@@ -41,7 +41,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [~~DATAMONGO-566~~](https://jira.springsource.org/browse/DATAMONGO-566) - Support for derived `deleteBy...` queries.
 - [~~DATAMONGO-870~~](https://jira.springsource.org/browse/DATAMONGO-870) - Support for sliced query execution.
-- #[~~DATAMONGO-858~~](https://jira.springsource.org/browse/DATAMONGO-858) - Support for Spring Data Commons' geo types.
+- [~~DATAMONGO-858~~](https://jira.springsource.org/browse/DATAMONGO-858) - Support for Spring Data Commons' geo types.
 
 ### Spring Data Neo4j - 3.1
 #### M1
