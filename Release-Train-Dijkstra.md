@@ -24,10 +24,10 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Commons - 1.8
 
 #### M1
-- [DATAJPA-437](https://jira.springsource.org/browse/DATAJPA-437) - Add common geo spatial types.
-- [~~DATAJPA-397~~](https://jira.springsource.org/browse/DATAJPA-397) - Support for `Slice`s.
-- [~~DATAJPA-448~~](https://jira.springsource.org/browse/DATAJPA-448) - Infrastructure to support derived delete queries.
-- [~~DATAJPA-458~~](https://jira.springsource.org/browse/DATAJPA-458) - Introduce `PersistentEntities` value object to safely access `PersistentEntity` instances from a set of `MappingContext`s
+- [~~DATAJPA-437~~](https://jira.springsource.org/browse/DATACMNS-437) - Add common geo spatial types.
+- [~~DATAJPA-397~~](https://jira.springsource.org/browse/DATACMNS-397) - Support for `Slice`s.
+- [~~DATAJPA-448~~](https://jira.springsource.org/browse/DATACMNS-448) - Infrastructure to support derived delete queries.
+- [~~DATAJPA-458~~](https://jira.springsource.org/browse/DATACMNS-458) - Introduce `PersistentEntities` value object to safely access `PersistentEntity` instances from a set of `MappingContext`s
 
 ### Spring Data JPA - 1.6
 
