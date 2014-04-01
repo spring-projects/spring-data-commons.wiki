@@ -20,6 +20,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Build - 1.4
 #### M1
+- [~~#60~~](https://github.com/spring-projects/spring-data-build/issues/60) - Updated to Querydsl 3.3.2
 
 ### Spring Data Commons - 1.8
 
@@ -28,29 +29,33 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-397~~](https://jira.springsource.org/browse/DATACMNS-397) - Support for `Slice`s.
 - [~~DATACMNS-448~~](https://jira.springsource.org/browse/DATACMNS-448) - Infrastructure to support derived delete queries.
 - [~~DATACMNS-458~~](https://jira.springsource.org/browse/DATACMNS-458) - Introduce `PersistentEntities` value object to safely access `PersistentEntity` instances from a set of `MappingContext`s
+- [~~DATACMNS-470~~](https://jira.springsource.org/browse/DATACMNS-470) - Removed deprecations introduced in Babbage.
+- [~~DATACMNS-464~~](https://jira.springsource.org/browse/DATACMNS-464) - Improved transaction handling for non-CRUD repositories.
+- [~~DATACMNS-243~~](https://jira.springsource.org/browse/DATACMNS-243) - Support for persistent properties without backing fields.
+- [~~DATACMNS-365~~](https://jira.springsource.org/browse/DATACMNS-365) - Support for auditing annotations on accessor methods.
 
 ### Spring Data JPA - 1.6
 
 #### M1
 - [~~DATAJPA-486~~](https://jira.springsource.org/browse/DATAJPA-486) - Support for sliced query execution.
 - [~~DATAJPA-173~~](https://jira.springsource.org/browse/DATAJPA-173) - Support for `@QueryHints` on CRUD methods.
-- [~~DATAJPA-466~~](https://jira.springsource.org/browse/DATAJPA-466) - Add support for lazy loading configuration via JPA 2.1 fetch-/loadgraph.
+- [~~DATAJPA-466~~](https://jira.springsource.org/browse/DATAJPA-466) - Support for JPA 2.1 load and fetch graphs.
+- [~~DATAJPA-460~~](https://jira.springsource.org/browse/DATAJPA-460) - Support for derived delete queries.
 
 ### Spring Data MongoDB - 1.5
 
 #### M1
-- [~~DATAMONGO-566~~](https://jira.springsource.org/browse/DATAMONGO-566) - Support for derived `deleteBy...` queries.
+- [~~DATAMONGO-566~~](https://jira.springsource.org/browse/DATAMONGO-566) - Support for derived delete queries.
 - [~~DATAMONGO-870~~](https://jira.springsource.org/browse/DATAMONGO-870) - Support for sliced query execution.
 - [~~DATAMONGO-858~~](https://jira.springsource.org/browse/DATAMONGO-858) - Support for Spring Data Commons' geo types.
 
 ### Spring Data Neo4j - 3.1
 #### M1
-- [~~DATAGRAPH-440~~](https://jira.springsource.org/browse/DATAGRAPH-440) - Add support for Slice API
-- [~~DATAGRAPH-451~~](https://jira.springsource.org/browse/DATAGRAPH-451) - RelationshipEntities will be validated when manipulated
-- [~~DATAGRAPH-454~~](https://jira.springsource.org/browse/DATAGRAPH-454) - Support for Common Geospatial Types and Derived spatial Queries
+- [~~DATAGRAPH-440~~](https://jira.springsource.org/browse/DATAGRAPH-440) - Add support for Slice API.
+- [~~DATAGRAPH-451~~](https://jira.springsource.org/browse/DATAGRAPH-451) - RelationshipEntities will be validated when manipulated.
+- [~~DATAGRAPH-454~~](https://jira.springsource.org/browse/DATAGRAPH-454) - Support for Common Geospatial Types and Derived spatial Queries.
 
 ### Spring Data Solr - 1.2
-
 #### M1
 * [~~DATASOLR-88~~](https://jira.spring.io/browse/DATASOLR-88) - Support for index time boosting. (kudos [@franciscospaeth](https://github.com/franciscospaeth))
 * [~~DATASOLR-105~~](https://jira.spring.io/browse/DATASOLR-105) - Fixed problem with complex queries having nested `Critieria` expressions.
@@ -60,7 +65,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Elasticsearch - 1.0
 #### M2
 
-* [~~DATAES-79~~](https://jira.spring.io/browse/DATAES-79) - Upgrade to elasticsearch 1.1.0.
+* [~~DATAES-79~~](https://jira.spring.io/browse/DATAES-79) - Upgrade to Elasticsearch 1.1.0.
 * [~~DATAES-52~~](https://jira.spring.io/browse/DATAES-52) - Support Get & Multi Get.
 * [~~DATAES-51~~](https://jira.spring.io/browse/DATAES-51) - Allow for multiple sort builders when using NativeSearchQuery.
 * [~~DATAES-64~~](https://jira.spring.io/browse/DATAES-64) - Add dynamic settings using `@Setting`.
@@ -71,16 +76,16 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Cassandra - 1.0
 #### M1
+* Initial release. See the [feature matrix](https://github.com/spring-projects/spring-data-commons/wiki/Feature-matrix) for a general overview
 
 ### Spring Data Gemfire - 1.4
 #### M1
 
-- [~~SGF-201~~](https://jira.spring.io/browse/SGF-201) - Support for Spring Data GemFire/GemFire in Spring Boot; adds a "Starter" POM and "Sample" Application demonstrating how to use SDG and GemFire with Spring Boot.
-- [~~SGF-248~~](https://jira.spring.io/browse/SGF-248) - Adds ability to bootstrap a Spring ApplicationContext in a GemFire Server using a small snippet of GemFire cache.xml to launch that Server from Gfsh.
-- [~~SGF-261~~](https://jira.spring.io/browse/SGF-261) - Enables persisting application domain objects to multiple Regions.
-- [~~SGF-260~~](https://jira.spring.io/browse/SGF-260) - Allows the @Id annotation on domain entity interface/class methods in addition to domain entity class fields.
-- [~~SGF-251~~](https://jira.spring.io/browse/SGF-251) - Fixes issue storing application domain objects in Sub-Regions as well as identically named Sub-Regions (e.g. /Parent1/Child1 & /Parent2/Child1).
-- [~~SGF-204~~](https://jira.spring.io/browse/SGF-204) - Changes the default 'lookup' behavior of peer Region type elements to create only; adds the 'ignore-if-exists' attribute restoring previous behavior.
+- [~~SGF-201~~](https://jira.spring.io/browse/SGF-201) - Support for Spring Data GemFire/GemFire in Spring Boot.
+- [~~SGF-248~~](https://jira.spring.io/browse/SGF-248) - Support for bootstrapping a Spring ApplicationContext in a GemFire server.
+- [~~SGF-261~~](https://jira.spring.io/browse/SGF-261) - Support for persisting application domain objects to multiple Regions.
+- [~~SGF-260~~](https://jira.spring.io/browse/SGF-260) - Support for @Id annotation on domain entity interface/class methods in addition to domain entity class fields.
+- [~~SGF-204~~](https://jira.spring.io/browse/SGF-204) - Change of the default lookup' behavior of peer Region type elements to "create only".
 - [~~SGF-88~~](https://jira.spring.io/browse/SGF-88) - Support for Region Shortcuts.
 
 
