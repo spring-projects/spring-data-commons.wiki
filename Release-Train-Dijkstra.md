@@ -87,7 +87,6 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
-- [~~DATAREDIS-73~~](https://jira.springsource.org/browse/DATAREDIS-73) - `RedisTemplate` uses `MULTI`, `EXEC`|`DISCARD` within spring managed transaction boundaries.
 - [~~DATAREDIS-268~~](https://jira.springsource.org/browse/DATAREDIS-268) - Support for `CLIENT` commands.
 - [~~DATAREDIS-271~~](https://jira.springsource.org/browse/DATAREDIS-271) - Support for `PSETEX`.
 
