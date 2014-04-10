@@ -49,6 +49,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-870~~](https://jira.springsource.org/browse/DATAMONGO-870) - Support for sliced query execution.
 - [~~DATAMONGO-858~~](https://jira.springsource.org/browse/DATAMONGO-858) - Support for Spring Data Commons' geo types.
 
+#### RC1
+- [~~DATAMONGO-910~~](https://jira.springsource.org/browse/DATAMONGO-910) - Upgrade to MongoDB Java driver 2.12.0.
+
 ### Spring Data Neo4j - 3.1
 #### M1
 - [~~DATAGRAPH-440~~](https://jira.springsource.org/browse/DATAGRAPH-440) - Add support for Slice API.
