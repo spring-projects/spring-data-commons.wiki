@@ -4,6 +4,13 @@ This page contains a list of the most significant features and bugfixes implemen
 * RC1 - CW 17, 2014
 * GA - CW 21, 2014
 
+### Core themes
+- Adding 5 new (community driven) modules to the release train
+- Simplified pagination (slices) - [Commons](#spring-data-commons---18) and store modules
+- Support for geo-spatial types - [Commons](#spring-data-commons---18) (previously only in store modules) 
+- JPA 2.1 support (entity graphs and execution of store procedures) - [JPA](#spring-data-jpa---16)
+- Support for wrapper types (Guava and JDK 8 `Optional`s) - [Commons](#spring-data-commons---18) and store modules
+
 ### Participating modules
 1. Spring Data Build 1.4
 2. Spring Data Commons 1.8
