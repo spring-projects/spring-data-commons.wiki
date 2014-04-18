@@ -72,6 +72,9 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATASOLR-143~~](https://jira.spring.io/browse/DATASOLR-143) - Support for derived `countBy...` queries.
 * [~~DATASOLR-144~~](https://jira.spring.io/browse/DATASOLR-144) - Support for derived `deleteBy...` queries. 
 
+#### RC1
+* [~~DATASOLR-95~~](https://jira.spring.io/browse/DATASOLR-95) - Support getting MaxScore. (kudos [@franciscospaeth](https://github.com/franciscospaeth))
+
 ### Spring Data Elasticsearch - 1.0
 #### M2
 
@@ -102,7 +105,6 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~SGF-204~~](https://jira.spring.io/browse/SGF-204) - Change of the default lookup' behavior of peer Region type elements to "create only".
 - [~~SGF-88~~](https://jira.spring.io/browse/SGF-88) - Support for Region Shortcuts.
 
-
 ### Spring Data Redis - 1.3
 
 #### M1
@@ -110,6 +112,8 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAREDIS-268~~](https://jira.springsource.org/browse/DATAREDIS-268) - Support for `CLIENT` commands.
 - [~~DATAREDIS-271~~](https://jira.springsource.org/browse/DATAREDIS-271) - Support for `PSETEX`.
 
+#### RC1
+- [DATAREDIS-73](https://jira.springsource.org/browse/DATAREDIS-73) - Decent support for spring managed transactions.
 
 ### Spring Data REST - 2.1
 
