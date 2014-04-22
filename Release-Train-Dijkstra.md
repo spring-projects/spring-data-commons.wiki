@@ -41,6 +41,10 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-243~~](https://jira.springsource.org/browse/DATACMNS-243) - Support for persistent properties without backing fields.
 - [~~DATACMNS-365~~](https://jira.springsource.org/browse/DATACMNS-365) - Support for auditing annotations on accessor methods.
 
+#### RC1
+
+- [~~DATACMNS-483~~](https://jira.springsource.org/browse/DATACMNS-483) - Support for wrapper types at repository methods (Google Guava / JDK 8 `Optional`).
+
 ### Spring Data JPA - 1.6
 
 #### M1
@@ -48,6 +52,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAJPA-173~~](https://jira.springsource.org/browse/DATAJPA-173) - Support for `@QueryHints` on CRUD methods.
 - [~~DATAJPA-466~~](https://jira.springsource.org/browse/DATAJPA-466) - Support for JPA 2.1 load and fetch graphs.
 - [~~DATAJPA-460~~](https://jira.springsource.org/browse/DATAJPA-460) - Support for derived delete queries.
+
+#### RC1
+- [DATAJPA-455](https://jira.springsource.org/browse/DATAJPA-455) - Support for JPA 2.1 stored procedure executions via repository query methods.
 
 ### Spring Data MongoDB - 1.5
 
