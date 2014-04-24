@@ -65,6 +65,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 - [~~DATAMONGO-910~~](https://jira.springsource.org/browse/DATAMONGO-910) - Upgrade to MongoDB Java driver 2.12.0.
+- [DATAMONGO-899](https://jira.springsource.org/browse/DATAMONGO-899) - Retreaded index creation.
 
 ### Spring Data Neo4j - 3.1
 #### M1
@@ -81,6 +82,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 * [~~DATASOLR-95~~](https://jira.spring.io/browse/DATASOLR-95) - Support getting MaxScore. (kudos [@franciscospaeth](https://github.com/franciscospaeth))
+* [~~DATASOLR-118~~](https://jira.spring.io/browse/DATASOLR-118) - `MappingSolrConverter` now honors generic type information within Maps and Collections.
 
 ### Spring Data Elasticsearch - 1.0
 #### M2
