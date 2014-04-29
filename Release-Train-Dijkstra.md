@@ -96,11 +96,11 @@ This page contains a list of the most significant features and bugfixes implemen
  
 ### Spring Data Couchbase - 1.1
 
-#### RC1
-* [~~DATACOUCH-82~~](https://jira.spring.io/browse/DATACOUCH-82)  - Implement FieldNamingStrategies and abbreviation support.
-
 #### M1
 * No specific changes for the M1, general compatibility with Spring Data Commons 1.8.
+
+#### RC1
+* [~~DATACOUCH-82~~](https://jira.spring.io/browse/DATACOUCH-82)  - Implement FieldNamingStrategies and abbreviation support.
 
 ### Spring Data Cassandra - 1.0
 #### M1
