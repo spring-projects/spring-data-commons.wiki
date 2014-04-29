@@ -44,6 +44,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### RC1
 
 - [~~DATACMNS-483~~](https://jira.springsource.org/browse/DATACMNS-483) - Support for wrapper types at repository methods (Google Guava / JDK 8 `Optional`).
+- [~~DATACMNS-491~~](https://jira.springsource.org/browse/DATACMNS-491) - Ability to define null handling on `Sort`.
 
 ### Spring Data JPA - 1.6
 
@@ -55,6 +56,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 - [DATAJPA-455](https://jira.springsource.org/browse/DATAJPA-455) - Support for JPA 2.1 stored procedure executions via repository query methods.
+- [~~DATAJPA-499~~](https://jira.springsource.org/browse/DATAJPA-499) - Forward null-handling defined in `Order` to Querydsl.
 
 ### Spring Data MongoDB - 1.5
 
@@ -65,7 +67,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 - [~~DATAMONGO-910~~](https://jira.springsource.org/browse/DATAMONGO-910) - Upgrade to MongoDB Java driver 2.12.0.
-- [DATAMONGO-899](https://jira.springsource.org/browse/DATAMONGO-899) - Retreaded index creation.
+- [~~DATAMONGO-899~~](https://jira.springsource.org/browse/DATAMONGO-899) - Revised index creation.
 
 ### Spring Data Neo4j - 3.1
 #### M1
