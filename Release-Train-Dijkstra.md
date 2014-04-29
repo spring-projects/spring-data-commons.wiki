@@ -1,7 +1,7 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data Dijkstra release train that will *not* be back-ported into Codd service releases.
 
 * M1 - Mar 31th, 2014
-* RC1 - CW 17, 2014
+* RC1 - May 2nd, 2014
 * GA - CW 21, 2014
 
 ### Core themes
