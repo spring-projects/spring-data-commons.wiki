@@ -44,6 +44,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### RC1
 
 - [~~DATACMNS-483~~](https://jira.springsource.org/browse/DATACMNS-483) - Support for wrapper types at repository methods (Google Guava / JDK 8 `Optional`).
+- [~~DATACMNS-489~~](https://jira.springsource.org/browse/DATACMNS-489) - Support for asynchronous repository method execution using `@Async` & `Future<T>` as return type.
 - [~~DATACMNS-491~~](https://jira.springsource.org/browse/DATACMNS-491) - Ability to define null handling on `Sort`.
 
 ### Spring Data JPA - 1.6
