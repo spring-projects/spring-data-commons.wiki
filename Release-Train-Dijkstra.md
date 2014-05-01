@@ -95,6 +95,11 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAES-51~~](https://jira.spring.io/browse/DATAES-51) - Allow for multiple sort builders when using NativeSearchQuery.
 * [~~DATAES-64~~](https://jira.spring.io/browse/DATAES-64) - Add dynamic settings using `@Setting`.
  
+#### RC1
+* [~~DATAES-83~~](https://jira.spring.io/browse/DATAES-83) - Upgrade to elasticsearch 1.1.1
+* [~~DATAES-85~~](https://jira.spring.io/browse/DATAES-85) - Add support to get elasticsearch mappings
+* [~~DATAES-86~~](https://jira.spring.io/browse/DATAES-86) - Add dynamic mapping(json) using `@Mapping` annotation
+
 ### Spring Data Couchbase - 1.1
 
 #### M1
