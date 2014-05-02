@@ -27,7 +27,10 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Build - 1.4
 #### M1
-- [~~#60~~](https://github.com/spring-projects/spring-data-build/issues/60) - Updated to Querydsl 3.3.2
+- [~~#60~~](https://github.com/spring-projects/spring-data-build/issues/60) - Updated to Querydsl 3.3.2.
+
+#### RC1
+- [~~#65~~](https://github.com/spring-projects/spring-data-build/issues/65) - Add JDK 8 types stub module.
 
 ### Spring Data Commons - 1.8
 
@@ -56,7 +59,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAJPA-460~~](https://jira.springsource.org/browse/DATAJPA-460) - Support for derived delete queries.
 
 #### RC1
-- [DATAJPA-455](https://jira.springsource.org/browse/DATAJPA-455) - Support for JPA 2.1 stored procedure executions via repository query methods.
+- [~~DATAJPA-455~~](https://jira.springsource.org/browse/DATAJPA-455) - Support for JPA 2.1 stored procedure executions via repository query methods.
 - [~~DATAJPA-499~~](https://jira.springsource.org/browse/DATAJPA-499) - Forward null-handling defined in `Order` to Querydsl.
 
 ### Spring Data MongoDB - 1.5
@@ -69,6 +72,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### RC1
 - [~~DATAMONGO-910~~](https://jira.springsource.org/browse/DATAMONGO-910) - Upgrade to MongoDB Java driver 2.12.0.
 - [~~DATAMONGO-899~~](https://jira.springsource.org/browse/DATAMONGO-899) - Revised index creation.
+- [~~DATAMONGO-921~~](https://jira.springsource.org/browse/DATAMONGO-921) - Upgrade to MongoDB Java driver 2.12.1.
 
 ### Spring Data Neo4j - 3.1
 #### M1
@@ -76,12 +80,15 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAGRAPH-451~~](https://jira.springsource.org/browse/DATAGRAPH-451) - RelationshipEntities will be validated when manipulated.
 - [~~DATAGRAPH-454~~](https://jira.springsource.org/browse/DATAGRAPH-454) - Support for Common Geospatial Types and Derived spatial Queries.
 
+#### RC1
+- [~~DATAGRAPH-463~~](https://jira.springsource.org/browse/DATAGRAPH-463) - Upgrade to Neo4j 2.0.2.
+
 ### Spring Data Solr - 1.2
 #### M1
 * [~~DATASOLR-88~~](https://jira.spring.io/browse/DATASOLR-88) - Support for index time boosting. (kudos [@franciscospaeth](https://github.com/franciscospaeth))
 * [~~DATASOLR-105~~](https://jira.spring.io/browse/DATASOLR-105) - Fixed problem with complex queries having nested `Critieria` expressions.
-* [~~DATASOLR-143~~](https://jira.spring.io/browse/DATASOLR-143) - Support for derived `countBy...` queries.
-* [~~DATASOLR-144~~](https://jira.spring.io/browse/DATASOLR-144) - Support for derived `deleteBy...` queries. 
+* [~~DATASOLR-143~~](https://jira.spring.io/browse/DATASOLR-143) - Support for derived `countBy…` queries.
+* [~~DATASOLR-144~~](https://jira.spring.io/browse/DATASOLR-144) - Support for derived `deleteBy…` queries. 
 
 #### RC1
 * [~~DATASOLR-95~~](https://jira.spring.io/browse/DATASOLR-95) - Support getting MaxScore. (kudos [@franciscospaeth](https://github.com/franciscospaeth))
@@ -96,9 +103,9 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAES-64~~](https://jira.spring.io/browse/DATAES-64) - Add dynamic settings using `@Setting`.
  
 #### RC1
-* [~~DATAES-83~~](https://jira.spring.io/browse/DATAES-83) - Upgrade to elasticsearch 1.1.1
-* [~~DATAES-85~~](https://jira.spring.io/browse/DATAES-85) - Add support to get elasticsearch mappings
-* [~~DATAES-86~~](https://jira.spring.io/browse/DATAES-86) - Add dynamic mapping(json) using `@Mapping` annotation
+* [~~DATAES-83~~](https://jira.spring.io/browse/DATAES-83) - Upgrade to Elasticsearch 1.1.1.
+* [~~DATAES-85~~](https://jira.spring.io/browse/DATAES-85) - Add support to get Elasticsearch mappings.
+* [~~DATAES-86~~](https://jira.spring.io/browse/DATAES-86) - Add dynamic mapping(json) using `@Mapping` annotation.
 
 ### Spring Data Couchbase - 1.1
 
@@ -106,11 +113,14 @@ This page contains a list of the most significant features and bugfixes implemen
 * No specific changes for the M1, general compatibility with Spring Data Commons 1.8.
 
 #### RC1
-* [~~DATACOUCH-82~~](https://jira.spring.io/browse/DATACOUCH-82)  - Implement FieldNamingStrategies and abbreviation support.
+- [~~DATACOUCH-82~~](https://jira.spring.io/browse/DATACOUCH-82)  - Implement FieldNamingStrategies and abbreviation support.
 
 ### Spring Data Cassandra - 1.0
 #### M1
-* Initial release. See the [feature matrix](https://github.com/spring-projects/spring-data-commons/wiki/Feature-matrix) for a general overview
+- Initial release. See the [feature matrix](https://github.com/spring-projects/spring-data-commons/wiki/Feature-matrix) for a general overview.
+
+#### RC1
+- [~~DATACASS-126~~](https://jira.springsource.org/browse/DATACASS-126) - Upgrade to DataStax Driver 2.0.x.
 
 ### Spring Data Gemfire - 1.4
 #### M1
@@ -121,6 +131,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~SGF-260~~](https://jira.spring.io/browse/SGF-260) - Support for @Id annotation on domain entity interface/class methods in addition to domain entity class fields.
 - [~~SGF-204~~](https://jira.spring.io/browse/SGF-204) - Change of the default lookup' behavior of peer Region type elements to "create only".
 - [~~SGF-88~~](https://jira.spring.io/browse/SGF-88) - Support for Region Shortcuts.
+
+#### RC1
+- #[~~SGF-265~~](https://jira.springsource.org/browse/SGF-265) - Upgrade to the latest version GemFire (7.0.2).
 
 ### Spring Data Redis - 1.3
 
@@ -138,3 +151,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAREST-221~~](https://jira.springsource.org/browse/DATAREST-221) - Support for projections.
 - [~~DATAREST-262~~](https://jira.springsource.org/browse/DATAREST-253) - Support for nested associations.
 - [~~DATAREST-155~~](https://jira.springsource.org/browse/DATAREST-155) - SPI to manually map the id being exposed in URIs.
+
+#### RC1
+- [~~DATAREST-294~~](https://jira.springsource.org/browse/DATAREST-294) - Improved media type defaulting.
+- [~~DATAREST-292~~](https://jira.springsource.org/browse/DATAREST-292) - Improved application of base URI.
