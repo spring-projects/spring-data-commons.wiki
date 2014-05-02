@@ -134,6 +134,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 - #[~~SGF-265~~](https://jira.springsource.org/browse/SGF-265) - Upgrade to the latest version GemFire (7.0.2).
+- #[~~SGF-268~~](https://jira.spring.io/browse/SGF-268) - Support for Java 7/Java 8.
+- #[~~SGF-273~~](https://jira.spring.io/browse/SGF-273) - Support for ORDERED OQL Queries specified with Sort parameter.
+- #[~~SGF-277~~](https://jira.spring.io/browse/SGF-277) - Support for OQL JOINS.
 
 ### Spring Data Redis - 1.3
 
