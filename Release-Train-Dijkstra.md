@@ -146,7 +146,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAREDIS-271~~](https://jira.springsource.org/browse/DATAREDIS-271) - Support for `PSETEX`.
 
 #### RC1
-- [DATAREDIS-73](https://jira.springsource.org/browse/DATAREDIS-73) - Decent support for spring managed transactions.
+- [~~DATAREDIS-73~~](https://jira.springsource.org/browse/DATAREDIS-73) - Decent support for spring managed transactions.
 
 ### Spring Data REST - 2.1
 
