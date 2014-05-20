@@ -42,7 +42,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-437~~](https://jira.springsource.org/browse/DATACMNS-437) - Add common geo spatial types.
 - [~~DATACMNS-397~~](https://jira.springsource.org/browse/DATACMNS-397) - Support for `Slice`s.
 - [~~DATACMNS-448~~](https://jira.springsource.org/browse/DATACMNS-448) - Infrastructure to support derived delete queries.
-- [~~DATACMNS-458~~](https://jira.springsource.org/browse/DATACMNS-458) - Introduce `PersistentEntities` value object to safely access `PersistentEntity` instances from a set of `MappingContext`s
+- [~~DATACMNS-458~~](https://jira.springsource.org/browse/DATACMNS-458) - Introduce `PersistentEntities` value object to safely access `PersistentEntity` instances from a set of `MappingContext`s.
 - [~~DATACMNS-470~~](https://jira.springsource.org/browse/DATACMNS-470) - Removed deprecations introduced in Babbage.
 - [~~DATACMNS-464~~](https://jira.springsource.org/browse/DATACMNS-464) - Improved transaction handling for non-CRUD repositories.
 - [~~DATACMNS-243~~](https://jira.springsource.org/browse/DATACMNS-243) - Support for persistent properties without backing fields.
