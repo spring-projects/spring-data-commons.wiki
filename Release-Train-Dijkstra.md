@@ -32,6 +32,10 @@ This page contains a list of the most significant features and bugfixes implemen
 #### RC1
 - [~~#65~~](https://github.com/spring-projects/spring-data-build/issues/65) - Add JDK 8 types stub module.
 
+#### GA
+- [~~#70~~](https://github.com/spring-projects/spring-data-build/issues/70) - Upgrade to Querydsl 3.3.3.
+- [~~#74~~](https://github.com/spring-projects/spring-data-build/issues/74) - Upgrade to Spring 3.2.9.
+
 ### Spring Data Commons - 1.8
 
 #### M1
@@ -50,6 +54,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-489~~](https://jira.springsource.org/browse/DATACMNS-489) - Support for asynchronous repository method execution using `@Async` & `Future<T>` as return type.
 - [~~DATACMNS-491~~](https://jira.springsource.org/browse/DATACMNS-491) - Ability to define null handling on `Sort`.
 
+#### GA
+- [~~DATACMNS-494~~](https://jira.springsource.org/browse/DATACMNS-494), [~~DATACMNS-498~~](https://jira.springsource.org/browse/DATACMNS-498) - Remove workarounds after Spring 3.2.9 upgrade.
+
 ### Spring Data JPA - 1.6
 
 #### M1
@@ -61,6 +68,9 @@ This page contains a list of the most significant features and bugfixes implemen
 #### RC1
 - [~~DATAJPA-455~~](https://jira.springsource.org/browse/DATAJPA-455) - Support for JPA 2.1 stored procedure executions via repository query methods.
 - [~~DATAJPA-499~~](https://jira.springsource.org/browse/DATAJPA-499) - Forward null-handling defined in `Order` to Querydsl.
+
+#### GA
+- [~~DATAJPA-456~~](https://jira.springsource.org/browse/DATAJPA-456) - Add support to specify only the count proection in `@Query`.
 
 ### Spring Data MongoDB - 1.5
 
@@ -85,14 +95,17 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Solr - 1.2
 #### M1
-* [~~DATASOLR-88~~](https://jira.spring.io/browse/DATASOLR-88) - Support for index time boosting. (kudos [@franciscospaeth](https://github.com/franciscospaeth))
-* [~~DATASOLR-105~~](https://jira.spring.io/browse/DATASOLR-105) - Fixed problem with complex queries having nested `Critieria` expressions.
-* [~~DATASOLR-143~~](https://jira.spring.io/browse/DATASOLR-143) - Support for derived `countBy…` queries.
-* [~~DATASOLR-144~~](https://jira.spring.io/browse/DATASOLR-144) - Support for derived `deleteBy…` queries. 
+- [~~DATASOLR-88~~](https://jira.spring.io/browse/DATASOLR-88) - Support for index time boosting. (kudos [@franciscospaeth](https://github.com/franciscospaeth))
+- [~~DATASOLR-105~~](https://jira.spring.io/browse/DATASOLR-105) - Fixed problem with complex queries having nested `Critieria` expressions.
+- [~~DATASOLR-143~~](https://jira.spring.io/browse/DATASOLR-143) - Support for derived `countBy…` queries.
+- [~~DATASOLR-144~~](https://jira.spring.io/browse/DATASOLR-144) - Support for derived `deleteBy…` queries. 
 
 #### RC1
-* [~~DATASOLR-95~~](https://jira.spring.io/browse/DATASOLR-95) - Support getting MaxScore. (kudos [@franciscospaeth](https://github.com/franciscospaeth))
-* [~~DATASOLR-118~~](https://jira.spring.io/browse/DATASOLR-118) - `MappingSolrConverter` now honors generic type information within Maps and Collections.
+- [~~DATASOLR-95~~](https://jira.spring.io/browse/DATASOLR-95) - Support getting MaxScore. (kudos [@franciscospaeth](https://github.com/franciscospaeth))
+- [~~DATASOLR-118~~](https://jira.spring.io/browse/DATASOLR-118) - `MappingSolrConverter` now honors generic type information within Maps and Collections.
+
+#### GA
+- [~~DATASOLR-155~~](https://jira.springsource.org/browse/DATASOLR-155) - Improve pivot facet annotation syntax.
 
 ### Spring Data Elasticsearch - 1.0
 #### M2
@@ -114,6 +127,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 - [~~DATACOUCH-82~~](https://jira.spring.io/browse/DATACOUCH-82)  - Implement FieldNamingStrategies and abbreviation support.
+
+#### GA
+- [~~DATACOUCH-89~~](https://jira.springsource.org/browse/DATACOUCH-89) - Upgrade to Couchbase SDK 1.4.1.
 
 ### Spring Data Cassandra - 1.0
 #### M1
@@ -158,3 +174,6 @@ This page contains a list of the most significant features and bugfixes implemen
 #### RC1
 - [~~DATAREST-294~~](https://jira.springsource.org/browse/DATAREST-294) - Improved media type defaulting.
 - [~~DATAREST-292~~](https://jira.springsource.org/browse/DATAREST-292) - Improved application of base URI.
+
+#### GA
+- [~~DATAREST-300~~](https://jira.springsource.org/browse/DATAREST-300), [~~DATAREST-301~~](https://jira.springsource.org/browse/DATAREST-301) - Gracefully handle requests to URIs containing template fragments.
