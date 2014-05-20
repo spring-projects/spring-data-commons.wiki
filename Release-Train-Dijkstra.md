@@ -71,6 +71,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### GA
 - [~~DATAJPA-456~~](https://jira.springsource.org/browse/DATAJPA-456) - Add support to specify only the count proection in `@Query`.
+- Stabilizing and further bugfixes.
 
 ### Spring Data MongoDB - 1.5
 
@@ -84,6 +85,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-899~~](https://jira.springsource.org/browse/DATAMONGO-899) - Revised index creation.
 - [~~DATAMONGO-921~~](https://jira.springsource.org/browse/DATAMONGO-921) - Upgrade to MongoDB Java driver 2.12.1.
 
+#### GA
+- Bugfixes.
+
 ### Spring Data Neo4j - 3.1
 #### M1
 - [~~DATAGRAPH-440~~](https://jira.springsource.org/browse/DATAGRAPH-440) - Add support for Slice API.
@@ -92,6 +96,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 - [~~DATAGRAPH-463~~](https://jira.springsource.org/browse/DATAGRAPH-463) - Upgrade to Neo4j 2.0.2.
+
+#### GA
+- Bugfixes.
 
 ### Spring Data Solr - 1.2
 #### M1
@@ -106,6 +113,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### GA
 - [~~DATASOLR-155~~](https://jira.springsource.org/browse/DATASOLR-155) - Improve pivot facet annotation syntax.
+- Stabilizing and further bugfixes.
 
 ### Spring Data Elasticsearch - 1.0
 #### M2
@@ -120,6 +128,9 @@ This page contains a list of the most significant features and bugfixes implemen
 * [~~DATAES-85~~](https://jira.spring.io/browse/DATAES-85) - Add support to get Elasticsearch mappings.
 * [~~DATAES-86~~](https://jira.spring.io/browse/DATAES-86) - Add dynamic mapping(json) using `@Mapping` annotation.
 
+#### GA
+- Bugfixes.
+
 ### Spring Data Couchbase - 1.1
 
 #### M1
@@ -130,6 +141,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### GA
 - [~~DATACOUCH-89~~](https://jira.springsource.org/browse/DATACOUCH-89) - Upgrade to Couchbase SDK 1.4.1.
+- Stabilizing and further bugfixes.
 
 ### Spring Data Cassandra - 1.0
 #### M1
@@ -154,6 +166,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - #[~~SGF-273~~](https://jira.spring.io/browse/SGF-273) - Support for ORDERED OQL Queries using the Sort parameter.
 - #[~~SGF-277~~](https://jira.spring.io/browse/SGF-277) - Support for OQL JOINS.
 
+#### GA
+- Bugfixes.
+
 ### Spring Data Redis - 1.3
 
 #### M1
@@ -163,6 +178,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 - [~~DATAREDIS-73~~](https://jira.springsource.org/browse/DATAREDIS-73) - Decent support for spring managed transactions.
+
+#### GA
+- Bugfixes.
 
 ### Spring Data REST - 2.1
 
@@ -177,3 +195,4 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### GA
 - [~~DATAREST-300~~](https://jira.springsource.org/browse/DATAREST-300), [~~DATAREST-301~~](https://jira.springsource.org/browse/DATAREST-301) - Gracefully handle requests to URIs containing template fragments.
+- Stabilizing and further bugfixes.
