@@ -11,18 +11,18 @@ This page contains a list of the most significant features and bugfixes implemen
 * Support for Query augmentation.
 
 ### Participating modules
-1. [Spring Data Build 1.5](#Spring Data Build 1.5)
-2. [Spring Data Commons 1.8](#Spring Data Commons 1.8)
-3. [Spring Data JPA 1.7](#Spring Data JPA 1.7)
-4. [Spring Data MongoDB 1.6](#Spring Data MongoDB 1.6)
-5. [Spring Data Neo4j 3.2](#Spring Data Neo4j 3.2)
-6. [Spring Data Solr 1.3](#Spring Data Solr 1.3)
-7. [Spring Data Elasticsearch 1.1](#Spring Data Elasticsearch 1.1)
-8. [Spring Data Couchbase 1.2](#Spring Data Couchbase 1.2)
-9. [Spring Data Cassandra 1.1](#Spring Data Cassandra 1.1)
-10. [Spring Data Gemfire 1.5](#Spring Data Gemfire 1.5)
-11. [Spring Data Redis 1.4](#Spring Data Redis 1.4)
-12. [Spring Data REST 2.2](#Spring Data REST 2.2)
+1. [Spring Data Build 1.5](#spring-data-build---14)
+2. [Spring Data Commons 1.8](#spring-data-commons---18)
+3. [Spring Data JPA 1.7](#spring-data-jpa---17)
+4. [Spring Data MongoDB 1.6](#spring-data-mongodb---16)
+5. [Spring Data Neo4j 3.2](#spring-data-neo4j---32)
+6. [Spring Data Solr 1.3](#spring-data-Solr---13)
+7. [Spring Data Elasticsearch 1.1](#spring-data-elasticsearch---1.1)
+8. [Spring Data Couchbase 1.2](#spring-data-couchbase---12)
+9. [Spring Data Cassandra 1.1](#spring-data-cassandra---11)
+10. [Spring Data Gemfire 1.5](#spring-data-gemfire---15)
+11. [Spring Data Redis 1.4](#spring-data-redis---14)
+12. [Spring Data REST 2.2](#spring-data-rest---22)
 
 ### Spring Data Build - 1.5
 #### M1
