@@ -12,12 +12,12 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Participating modules
 1. [Spring Data Build 1.5](#spring-data-build---15)
-2. [Spring Data Commons 1.8](#spring-data-commons---18)
+2. [Spring Data Commons 1.9](#spring-data-commons---19)
 3. [Spring Data JPA 1.7](#spring-data-jpa---17)
 4. [Spring Data MongoDB 1.6](#spring-data-mongodb---16)
 5. [Spring Data Neo4j 3.2](#spring-data-neo4j---32)
 6. [Spring Data Solr 1.3](#spring-data-Solr---13)
-7. [Spring Data Elasticsearch 1.1](#spring-data-elasticsearch---1.1)
+7. [Spring Data Elasticsearch 1.1](#spring-data-elasticsearch---11)
 8. [Spring Data Couchbase 1.2](#spring-data-couchbase---12)
 9. [Spring Data Cassandra 1.1](#spring-data-cassandra---11)
 10. [Spring Data Gemfire 1.5](#spring-data-gemfire---15)
