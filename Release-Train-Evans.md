@@ -11,7 +11,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * Support for Query augmentation.
 
 ### Participating modules
-1. [Spring Data Build 1.5](#spring-data-build---14)
+1. [Spring Data Build 1.5](#spring-data-build---15)
 2. [Spring Data Commons 1.8](#spring-data-commons---18)
 3. [Spring Data JPA 1.7](#spring-data-jpa---17)
 4. [Spring Data MongoDB 1.6](#spring-data-mongodb---16)
