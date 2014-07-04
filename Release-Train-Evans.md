@@ -32,18 +32,18 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Commons - 1.9
 #### M1
 
-- Support for deriving limiting queries like `findTop10By...`
+- ~~[DATACMNS-516](https://jira.spring.io/browse/DATACMNS-516)~~ - Support for deriving limiting queries like `findTop10By...`
 
 ### Spring Data JPA - 1.7
 #### M1
 
-- Support for SpEL based parameter expressions in repository queries.
+- [DATAJPA-564](https://jira.spring.io/browse/DATAJPA-564) - Support for SpEL based parameter expressions in repository queries.
 
 ### Spring Data Mongodb - 1.6
 #### M1
 
-- Support for full text search.
-- Enhanced support for mongodb 2.6 features in Aggregation Framework.
+- [DATAMONGO-850](https://jira.spring.io/browse/DATAMONGO-850) - Support for `{$text : { $search : "full text search" } }`.
+- [DATAMONGO-???](https://jira.spring.io/browse/DATAMONGO) Enhanced support for mongodb 2.6 features in Aggregation Framework.
 
 ### Spring Data Neo4J - 3.2
 #### M1
@@ -53,8 +53,8 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Solr - 1.3
 #### M1
 
-- Support for automatic schema creation
-- Deep pagination support.
+- ~~[DATASOLR-72](https://jira.spring.io/browse/DATASOLR-72)~~ - Support for automatic schema creation
+- ~~[DATASOLR-162](https://jira.spring.io/browse/DATASOLR-162)~~ - Deep pagination support.
 
 ### Spring Data Elasticsearch - 1.1
 #### M1
@@ -79,7 +79,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Redis - 1.4
 #### M1
 
-- Suport for `SCAN` commands.
+- ~~[DATAREDIS-314](https://jira.spring.io/browse/DATAREDIS-314)~~ - Support for `SCAN` commands.
 
 ### Spring Data Rest - 2.2
 #### M1
