@@ -9,6 +9,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * Upgrade to Spring 4.0 as dependency baseline (previously Spring 3.2)
 * Support for Mongodb 2.6 Features
 * Support for Query augmentation.
+* Upgrade to recent Solr Version (keep source 1.6 compliant!)
 
 ### Participating modules
 1. [Spring Data Build 1.5](#spring-data-build---15)
