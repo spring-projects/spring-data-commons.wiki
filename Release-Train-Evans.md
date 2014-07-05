@@ -33,7 +33,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Commons - 1.9
 #### M1
 
-- ~~[DATACMNS-516](https://jira.spring.io/browse/DATACMNS-516)~~ - Support for deriving limiting queries like `findTop10By...`
+- [~~DATACMNS-516](https://jira.spring.io/browse/DATACMNS-516) - Support for deriving limiting queries like `findTop10By...`
 
 ### Spring Data JPA - 1.7
 #### M1
@@ -44,7 +44,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 - [DATAMONGO-850](https://jira.spring.io/browse/DATAMONGO-850) - Support for `{$text : { $search : "full text search" } }`.
-- [DATAMONGO-???](https://jira.spring.io/browse/DATAMONGO) Enhanced support for mongodb 2.6 features in Aggregation Framework.
+- [DATAMONGO-???](https://jira.spring.io/browse/DATAMONGO) - Enhanced support for mongodb 2.6 features in Aggregation Framework.
 
 ### Spring Data Neo4J - 3.2
 #### M1
@@ -54,8 +54,8 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Solr - 1.3
 #### M1
 
-- ~~[DATASOLR-72](https://jira.spring.io/browse/DATASOLR-72)~~ - Support for automatic schema creation
-- ~~[DATASOLR-162](https://jira.spring.io/browse/DATASOLR-162)~~ - Deep pagination support.
+- [~~DATASOLR-72~~](https://jira.spring.io/browse/DATASOLR-72) - Support for automatic schema creation
+- [~~DATASOLR-162~~](https://jira.spring.io/browse/DATASOLR-162) - Deep pagination support.
 
 ### Spring Data Elasticsearch - 1.1
 #### M1
@@ -80,9 +80,10 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Redis - 1.4
 #### M1
 
-- ~~[DATAREDIS-314](https://jira.spring.io/browse/DATAREDIS-314)~~ - Support for `SCAN` commands.
+- [~~DATAREDIS-314~~](https://jira.spring.io/browse/DATAREDIS-314) - Support for `SCAN` commands.
 
 ### Spring Data Rest - 2.2
 #### M1
 
-- TBD
+- [DATAREST-317](https://jira.springsource.org/browse/DATAREST-317) - Support for excerpt projections.
+- [DATAREST-348](https://jira.springsource.org/browse/DATAREST-348) - Support for dedicated PATCH media types (`application/json-patch+json`, `application/merge-patch+json`).
