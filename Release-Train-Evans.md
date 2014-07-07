@@ -28,17 +28,21 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Build - 1.5
 #### M1
 
-- TBD
+- [~~#77~~](https://github.com/spring-projects/spring-data-build/issues/77) - Upgrade Spring baseline to 4.0.5.
+- [~~#83~~](https://github.com/spring-projects/spring-data-build/issues/83)/[~~#90~~](https://github.com/spring-projects/spring-data-build/issues/90) - Upgrade to latest Querydsl 3.4.x.
 
 ### Spring Data Commons - 1.9
 #### M1
 
-- [~~DATACMNS-516](https://jira.spring.io/browse/DATACMNS-516) - Support for deriving limiting queries like `findTop10By...`
+- [~~DATACMNS-516~~](https://jira.spring.io/browse/DATACMNS-516) - Support for deriving limiting queries like `findTop10By...`
+- [~~DATACMNS-532~~](https://jira.springsource.org/browse/DATACMNS-532) - Support for Java 8 default methods on repository methods.
+- [~~DATACMNS-535~~](https://jira.springsource.org/browse/DATACMNS-535) - Upgraded build to Java 7 (retaining Java 6 compatibility).
 
 ### Spring Data JPA - 1.7
 #### M1
 
 - [DATAJPA-564](https://jira.spring.io/browse/DATAJPA-564) - Support for SpEL based parameter expressions in repository queries.
+- [~~DATAJPA-506~~](https://jira.springsource.org/browse/DATAJPA-506) - Support for `Blob`-to-`byte[]` conversion.
 
 ### Spring Data Mongodb - 1.6
 #### M1
