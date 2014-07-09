@@ -89,5 +89,8 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Rest - 2.2
 #### M1
 
-- [DATAREST-317](https://jira.springsource.org/browse/DATAREST-317) - Support for excerpt projections.
-- [DATAREST-348](https://jira.springsource.org/browse/DATAREST-348) - Support for dedicated PATCH media types (`application/json-patch+json`, `application/merge-patch+json`).
+- [~~DATAREST-317~~](https://jira.springsource.org/browse/DATAREST-317) - Support for excerpt projections.
+- [~~DATAREST-348~~](https://jira.springsource.org/browse/DATAREST-348) - Support for dedicated PATCH media types (`application/json-patch+json`, `application/merge-patch+json`).
+- [~~DATAREST-330~~](https://jira.springsource.org/browse/DATAREST-330) - Support for HEAD requests.
+- [~~DATAREST-333~~](https://jira.springsource.org/browse/DATAREST-333) - Support for OPTIONS requests.
+- [~~DATAREST-230~~](https://jira.springsource.org/browse/DATAREST-230) - Support for serving [ALPS](http://alps.io) documents.
