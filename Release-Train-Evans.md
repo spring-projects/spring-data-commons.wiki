@@ -41,14 +41,14 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data JPA - 1.7
 #### M1
 
-- [DATAJPA-564](https://jira.spring.io/browse/DATAJPA-564) - Support for SpEL based parameter expressions in repository queries.
+- [~~DATAJPA-564~~](https://jira.spring.io/browse/DATAJPA-564) - Support for SpEL based parameter expressions in repository queries.
 - [~~DATAJPA-506~~](https://jira.springsource.org/browse/DATAJPA-506) - Support for `Blob`-to-`byte[]` conversion.
 
 ### Spring Data Mongodb - 1.6
 #### M1
 
-- [DATAMONGO-850](https://jira.spring.io/browse/DATAMONGO-850) - Support for `{$text : { $search : "full text search" } }`.
-- [DATAMONGO-???](https://jira.spring.io/browse/DATAMONGO) - Enhanced support for mongodb 2.6 features in Aggregation Framework.
+- [~~DATAMONGO-850~~](https://jira.spring.io/browse/DATAMONGO-850) - Support for `{$text : { $search : "full text search" } }`.
+- [~~DATAMONGO-975~~](https://jira.spring.io/browse/DATAMONGO-975) - Enhanced support for mongodb 2.6 features in Aggregation Framework.
 
 ### Spring Data Neo4J - 3.2
 #### M1
@@ -64,7 +64,8 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Elasticsearch - 1.1
 #### M1
 
-- TBD
+- [~~DATAES-94~~](https://jira.spring.io/browse/DATASOLR-94) - Support for elasticsearch 1.2.
+- [~~DATAES-96~~](https://jira.spring.io/browse/DATASOLR-96) - Aggregation support in ElasticsearchTemplate.
 
 ### Spring Data Couchbase - 1.2
 #### M1
@@ -79,7 +80,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Gemfire - 1.5
 #### M1
 
-- TBD
+- [~~SGF-294~~](https://jira.spring.io/browse/SGF-294) - Enable GatewayReceivers and GatewaySenders to be started manually.
 
 ### Spring Data Redis - 1.4
 #### M1
