@@ -38,11 +38,15 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-532~~](https://jira.springsource.org/browse/DATACMNS-532) - Support for Java 8 default methods on repository methods.
 - [~~DATACMNS-535~~](https://jira.springsource.org/browse/DATACMNS-535) - Upgraded build to Java 7 (retaining Java 6 compatibility).
 
+#### RC1
+
 ### Spring Data JPA - 1.7
 #### M1
 
 - [~~DATAJPA-564~~](https://jira.spring.io/browse/DATAJPA-564) - Support for SpEL based parameter expressions in repository queries.
 - [~~DATAJPA-506~~](https://jira.springsource.org/browse/DATAJPA-506) - Support for `Blob`-to-`byte[]` conversion.
+
+#### RC1
 
 ### Spring Data Mongodb - 1.6
 #### M1
@@ -50,8 +54,10 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-850~~](https://jira.spring.io/browse/DATAMONGO-850) - Support for `{$text : { $search : "full text search" } }`.
 - [~~DATAMONGO-975~~](https://jira.spring.io/browse/DATAMONGO-975) - Enhanced support for mongodb 2.6 features in Aggregation Framework.
 
+#### RC1
+
 ### Spring Data Neo4J - 3.2
-#### M1
+#### RC1
 
 - TBD
 
@@ -61,31 +67,39 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATASOLR-72~~](https://jira.spring.io/browse/DATASOLR-72) - Support for automatic schema creation
 - [~~DATASOLR-162~~](https://jira.spring.io/browse/DATASOLR-162) - Deep pagination support.
 
+#### RC1
+
 ### Spring Data Elasticsearch - 1.1
 #### M1
 
-- [~~DATAES-94~~](https://jira.spring.io/browse/DATASOLR-94) - Support for elasticsearch 1.2.
-- [~~DATAES-96~~](https://jira.spring.io/browse/DATASOLR-96) - Aggregation support in ElasticsearchTemplate.
+- [~~DATAES-94~~](https://jira.spring.io/browse/DATASOLR-94) - Upgrade to Elasticsearch 1.2 (requires Java 7).
+- [~~DATAES-96~~](https://jira.spring.io/browse/DATASOLR-96) - Aggregation support in `ElasticsearchTemplate`.
+
+#### RC1
 
 ### Spring Data Couchbase - 1.2
-#### M1
+#### RC1
 
 - TBD
 
 ### Spring Data Cassandra - 1.1
-#### M1
+#### RC1
 
 - TBD
 
 ### Spring Data Gemfire - 1.5
 #### M1
 
-- [~~SGF-294~~](https://jira.spring.io/browse/SGF-294) - Enable GatewayReceivers and GatewaySenders to be started manually.
+- [~~SGF-294~~](https://jira.spring.io/browse/SGF-294) - Enable `GatewayReceiver`s and `GatewaySender`s to be started manually.
+
+#### RC1
 
 ### Spring Data Redis - 1.4
 #### M1
 
 - [~~DATAREDIS-314~~](https://jira.spring.io/browse/DATAREDIS-314) - Support for `SCAN` commands.
+
+#### RC1
 
 ### Spring Data Rest - 2.2
 #### M1
@@ -95,3 +109,6 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAREST-330~~](https://jira.springsource.org/browse/DATAREST-330) - Support for HEAD requests.
 - [~~DATAREST-333~~](https://jira.springsource.org/browse/DATAREST-333) - Support for OPTIONS requests.
 - [~~DATAREST-230~~](https://jira.springsource.org/browse/DATAREST-230) - Support for serving [ALPS](http://alps.io) documents.
+
+#### RC1
+- TBD
