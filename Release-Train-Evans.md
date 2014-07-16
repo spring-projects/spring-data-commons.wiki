@@ -31,6 +31,10 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~#77~~](https://github.com/spring-projects/spring-data-build/issues/77) - Upgrade Spring baseline to 4.0.5.
 - [~~#83~~](https://github.com/spring-projects/spring-data-build/issues/83)/[~~#90~~](https://github.com/spring-projects/spring-data-build/issues/90) - Upgrade to latest Querydsl 3.4.x.
 
+#### RC1
+
+- TBD
+
 ### Spring Data Commons - 1.9
 #### M1
 
@@ -40,6 +44,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 
+- TBD
+
 ### Spring Data JPA - 1.7
 #### M1
 
@@ -48,6 +54,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 
+- [~~DATAJPA-574~~](https://jira.springsource.org/browse/DATAJPA-574) - Support for query hints and lock modes on `QueryDslPredicateExecutor` implementation.
+
 ### Spring Data Mongodb - 1.6
 #### M1
 
@@ -55,6 +63,8 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-975~~](https://jira.spring.io/browse/DATAMONGO-975) - Enhanced support for mongodb 2.6 features in Aggregation Framework.
 
 #### RC1
+
+- TBD
 
 ### Spring Data Neo4J - 3.2
 #### RC1
@@ -68,6 +78,8 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATASOLR-162~~](https://jira.spring.io/browse/DATASOLR-162) - Deep pagination support.
 
 #### RC1
+
+- TBD
 
 ### Spring Data Elasticsearch - 1.1
 #### M1
@@ -94,12 +106,16 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 
+- TBD
+
 ### Spring Data Redis - 1.4
 #### M1
 
 - [~~DATAREDIS-314~~](https://jira.spring.io/browse/DATAREDIS-314) - Support for `SCAN` commands.
 
 #### RC1
+
+- TBD
 
 ### Spring Data Rest - 2.2
 #### M1
