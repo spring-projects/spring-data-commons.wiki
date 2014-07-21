@@ -4,8 +4,8 @@ This page contains a list of the most significant features and bugfixes implemen
 * RC1 - May 2nd, 2014
 * GA - May 20th, 2014
 * SR1 - May 30th, 2014
-* SR2 - tba
-* SR3 - tba
+* SR2 - CW 30, 2014
+* SR3 - CW 34, 2014
 
 ### Core themes
 - Adding 5 new (community driven) modules to the release train
