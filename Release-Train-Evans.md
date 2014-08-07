@@ -6,10 +6,11 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
-* Upgrade to Spring 4.0 as dependency baseline (previously Spring 3.2)
-* Support for Mongodb 2.6 Features
-* Support for Query augmentation.
-* Upgrade to recent Solr Version (keep source 1.6 compliant!)
+* Upgrade to Spring 4.0 as dependency baseline (previously Spring 3.2).
+* Support for MongoDB 2.6 features.
+* Support for SpEL support in queries (JPA).
+* Upgrade to recent Solr Version (keep source 1.6 compliant).
+* Moving to Asciidoctor for reference documentation.
 
 ### Participating modules
 1. [Spring Data Build 1.5](#spring-data-build---15)
@@ -30,11 +31,12 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - [~~#94~~](https://github.com/spring-projects/spring-data-build/issues/77) - Upgrade Spring baseline to 4.0.6.
 - [~~#77~~](https://github.com/spring-projects/spring-data-build/issues/77) - Upgrade Spring baseline to 4.0.5.
-- [~~#83~~](https://github.com/spring-projects/spring-data-build/issues/83)/[~~#90~~](https://github.com/spring-projects/spring-data-build/issues/90) - Upgrade to latest Querydsl 3.4.x.
+- [~~#83~~](https://github.com/spring-projects/spring-data-build/issues/83)/[~~#90~~](https://github.com/spring-projects/spring-data-build/issues/90) - Upgrade to Querydsl 3.4.0.
 
 #### RC1
 
-- TBD
+- [~~#97~~](https://github.com/spring-projects/spring-data-build/issues/83) - Infrastructure for building the reference documentation from Asciidoctor.
+- [~~#90~~](https://github.com/spring-projects/spring-data-build/issues/90) - Upgrade to Querydsl 3.4.2.
 
 ### Spring Data Commons - 1.9
 #### M1
@@ -45,17 +47,20 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 
-- TBD
+- [~~DATACMNS-526~~](https://jira.springsource.org/browse/DATACMNS-526) - Improve multi-store behavior.
+- [~~DATACMNS-551~~](https://jira.springsource.org/browse/DATACMNS-551) - Move to ASciidoctor for reference documentation.
 
 ### Spring Data JPA - 1.7
 #### M1
 
 - [~~DATAJPA-564~~](https://jira.spring.io/browse/DATAJPA-564) - Support for SpEL based parameter expressions in repository queries.
-- [~~DATAJPA-506~~](https://jira.springsource.org/browse/DATAJPA-506) - Support for `Blob`-to-`byte[]` conversion.
+- [~~DATAJPA-506~~](https://jira.spring.io/browse/DATAJPA-506) - Support for `Blob`-to-`byte[]` conversion.
 
 #### RC1
 
-- [~~DATAJPA-574~~](https://jira.springsource.org/browse/DATAJPA-574) - Support for query hints and lock modes on `QueryDslPredicateExecutor` implementation.
+- [~~DATAJPA-574~~](https://jira.spring.io/browse/DATAJPA-574) - Support for query hints and lock modes on `QueryDslPredicateExecutor` implementation.
+- [~~DATAJPA-579~~](https://jira.spring.io/browse/DATAJPA-579) - Adapt to new multi-store configuration.
+- [~~DATAJPA-580~~](https://jira.spring.io/browse/DATAJPA-580) - Move to Asciidoctor for reference documentation.
 
 ### Spring Data Mongodb - 1.6
 #### M1
@@ -65,12 +70,15 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 
-- TBD
+- [~~DATAMONGO-973~~](https://jira.spring.io/browse/DATAMONGO-973) - Support for full-text search in derived repository queries.
+- [~~DATAMONGO-993~~](https://jira.spring.io/browse/DATAMONGO-993) - Support for system variables in aggregation framework.
+- [~~DATAMONGO-1009~~](https://jira.spring.io/browse/DATAMONGO-1009) - Adapt to new multi-store configuration.
+- [~~DATAMONGO-1015~~](https://jira.spring.io/browse/DATAMONGO-1015) - Move to Asciidoctor for reference documentation.
 
 ### Spring Data Neo4J - 3.2
 #### RC1
 
-- TBD
+- [~~DATAGRAPH-492~~](https://jira.spring.io/browse/DATAGRAPH-492) - Adapt to deprecations in Spring Data Commons.
 
 ### Spring Data Solr - 1.3
 #### M1
@@ -89,6 +97,8 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAES-96~~](https://jira.spring.io/browse/DATASOLR-96) - Aggregation support in `ElasticsearchTemplate`.
 
 #### RC1
+
+- [~~DATAES-89~~](https://jira.spring.io/browse/DATAES-89) - Support for geo-location queries.
 
 ### Spring Data Couchbase - 1.2
 #### RC1
@@ -121,11 +131,11 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Rest - 2.2
 #### M1
 
-- [~~DATAREST-317~~](https://jira.springsource.org/browse/DATAREST-317) - Support for excerpt projections.
-- [~~DATAREST-348~~](https://jira.springsource.org/browse/DATAREST-348) - Support for dedicated PATCH media types (`application/json-patch+json`, `application/merge-patch+json`).
-- [~~DATAREST-330~~](https://jira.springsource.org/browse/DATAREST-330) - Support for HEAD requests.
-- [~~DATAREST-333~~](https://jira.springsource.org/browse/DATAREST-333) - Support for OPTIONS requests.
-- [~~DATAREST-230~~](https://jira.springsource.org/browse/DATAREST-230) - Support for serving [ALPS](http://alps.io) documents.
+- [~~DATAREST-317~~](https://jira.spring.io/browse/DATAREST-317) - Support for excerpt projections.
+- [~~DATAREST-348~~](https://jira.spring.io/browse/DATAREST-348) - Support for dedicated PATCH media types (`application/json-patch+json`, `application/merge-patch+json`).
+- [~~DATAREST-330~~](https://jira.spring.io/browse/DATAREST-330) - Support for HEAD requests.
+- [~~DATAREST-333~~](https://jira.spring.io/browse/DATAREST-333) - Support for OPTIONS requests.
+- [~~DATAREST-230~~](https://jira.spring.io/browse/DATAREST-230) - Support for serving [ALPS](http://alps.io) documents.
 
 #### RC1
 - TBD
