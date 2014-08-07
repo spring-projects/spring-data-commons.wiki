@@ -42,13 +42,14 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 - [~~DATACMNS-516~~](https://jira.spring.io/browse/DATACMNS-516) - Support for deriving limiting queries like `findTop10By...`
-- [~~DATACMNS-532~~](https://jira.springsource.org/browse/DATACMNS-532) - Support for Java 8 default methods on repository methods.
-- [~~DATACMNS-535~~](https://jira.springsource.org/browse/DATACMNS-535) - Upgraded build to Java 7 (retaining Java 6 compatibility).
+- [~~DATACMNS-532~~](https://jira.spring.io/browse/DATACMNS-532) - Support for Java 8 default methods on repository methods.
+- [~~DATACMNS-535~~](https://jira.spring.io/browse/DATACMNS-535) - Upgraded build to Java 7 (retaining Java 6 compatibility).
 
 #### RC1
 
-- [~~DATACMNS-526~~](https://jira.springsource.org/browse/DATACMNS-526) - Improve multi-store behavior.
-- [~~DATACMNS-551~~](https://jira.springsource.org/browse/DATACMNS-551) - Move to ASciidoctor for reference documentation.
+- [~~DATACMNS-526~~](https://jira.spring.io/browse/DATACMNS-526) - Improve multi-store behavior.
+- [~~DATACMNS-557~~](https://jira.spring.io/browse/DATACMNS-557) - Support for custom implementations in CDI repositories.
+- [~~DATACMNS-551~~](https://jira.spring.io/browse/DATACMNS-551) - Move to Asciidoctor for reference documentation.
 
 ### Spring Data JPA - 1.7
 #### M1
