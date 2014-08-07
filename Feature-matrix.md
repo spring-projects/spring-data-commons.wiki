@@ -104,7 +104,7 @@ The following tables provide a quick overview over the features available in the
             <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
-            <td><code>o</code></td>
+            <td><code>+</code></td>
             <td><code>o</code></td>
         </tr>
     </tbod>
