@@ -63,11 +63,11 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAJPA-579~~](https://jira.spring.io/browse/DATAJPA-579) - Adapt to new multi-store configuration.
 - [~~DATAJPA-580~~](https://jira.spring.io/browse/DATAJPA-580) - Move to Asciidoctor for reference documentation.
 
-### Spring Data Mongodb - 1.6
+### Spring Data MongoDB - 1.6
 #### M1
 
 - [~~DATAMONGO-850~~](https://jira.spring.io/browse/DATAMONGO-850) - Support for `{$text : { $search : "full text search" } }`.
-- [~~DATAMONGO-975~~](https://jira.spring.io/browse/DATAMONGO-975) - Enhanced support for mongodb 2.6 features in Aggregation Framework.
+- [~~DATAMONGO-975~~](https://jira.spring.io/browse/DATAMONGO-975) - Enhanced support for MongoDB 2.6 features in aggregation framework.
 
 #### RC1
 
