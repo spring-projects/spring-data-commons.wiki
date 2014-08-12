@@ -80,7 +80,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1015~~](https://jira.spring.io/browse/DATAMONGO-1015) - Move to Asciidoctor for reference documentation.
 - [~~DATAMONGO-1017~~](https://jira.spring.io/browse/DATAMONGO-1017) - Support for custom implementations in CDI repositories.
 
-### Spring Data Neo4J - 3.2
+### Spring Data Neo4j - 3.2
 #### RC1
 
 - [~~DATAGRAPH-492~~](https://jira.spring.io/browse/DATAGRAPH-492) - Adapt to deprecations in Spring Data Commons.
@@ -135,7 +135,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - TBD
 
-### Spring Data Rest - 2.2
+### Spring Data REST - 2.2
 #### M1
 
 - [~~DATAREST-317~~](https://jira.spring.io/browse/DATAREST-317) - Support for excerpt projections.
