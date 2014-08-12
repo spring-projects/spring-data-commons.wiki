@@ -11,6 +11,8 @@ This page contains a list of the most significant features and bugfixes implemen
 * Support for SpEL support in queries (JPA).
 * Upgrade to recent Solr Version (keep source 1.6 compliant).
 * Moving to Asciidoctor for reference documentation.
+* Improved multi-store setup.
+* Support for custom implementations in CDI extensions.
 
 ### Participating modules
 1. [Spring Data Build 1.5](#spring-data-build---15)
@@ -62,6 +64,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAJPA-574~~](https://jira.spring.io/browse/DATAJPA-574) - Support for query hints and lock modes on `QueryDslPredicateExecutor` implementation.
 - [~~DATAJPA-579~~](https://jira.spring.io/browse/DATAJPA-579) - Adapt to new multi-store configuration.
 - [~~DATAJPA-580~~](https://jira.spring.io/browse/DATAJPA-580) - Move to Asciidoctor for reference documentation.
+- [~~DATAJPA-584~~](https://jira.spring.io/browse/DATAJPA-584) - Support for custom implementations in CDI repositories.
 
 ### Spring Data MongoDB - 1.6
 #### M1
@@ -75,11 +78,13 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-993~~](https://jira.spring.io/browse/DATAMONGO-993) - Support for system variables in aggregation framework.
 - [~~DATAMONGO-1009~~](https://jira.spring.io/browse/DATAMONGO-1009) - Adapt to new multi-store configuration.
 - [~~DATAMONGO-1015~~](https://jira.spring.io/browse/DATAMONGO-1015) - Move to Asciidoctor for reference documentation.
+- [~~DATAMONGO-1017~~](https://jira.spring.io/browse/DATAMONGO-1017) - Support for custom implementations in CDI repositories.
 
 ### Spring Data Neo4J - 3.2
 #### RC1
 
 - [~~DATAGRAPH-492~~](https://jira.spring.io/browse/DATAGRAPH-492) - Adapt to deprecations in Spring Data Commons.
+- [~~DATAGRAPH-500~~](https://jira.spring.io/browse/DATAGRAPH-500) - Support for custom implementations in CDI repositories.
 
 ### Spring Data Solr - 1.3
 #### M1
@@ -89,7 +94,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 
-- TBD
+- [~~DATASOLR-184~~](https://jira.spring.io/browse/DATASOLR-184) - Improve multi-store behavior.
+- [~~DATASOLR-187~~](https://jira.spring.io/browse/DATASOLR-187) - Support for custom implementations in CDI repositories.
 
 ### Spring Data Elasticsearch - 1.1
 #### M1
@@ -100,16 +106,17 @@ This page contains a list of the most significant features and bugfixes implemen
 #### RC1
 
 - [~~DATAES-89~~](https://jira.spring.io/browse/DATAES-89) - Support for geo-location queries.
+- [~~DATAES-114~~](https://jira.spring.io/browse/DATAES-114) - Move to Asciidoctor for reference documentation.
 
 ### Spring Data Couchbase - 1.2
 #### RC1
 
-- TBD
+- [~~DATACOUCH-100~~](https://jira.spring.io/browse/DATACOUCH-100) - Move to Asciidoctor for reference documentation.
 
 ### Spring Data Cassandra - 1.1
 #### RC1
 
-- TBD
+- [~~DATACASS-150~~](https://jira.spring.io/browse/DATACASS-150) - Move to Asciidoctor for reference documentation.
 
 ### Spring Data Gemfire - 1.5
 #### M1
@@ -117,8 +124,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~SGF-294~~](https://jira.spring.io/browse/SGF-294) - Enable `GatewayReceiver`s and `GatewaySender`s to be started manually.
 
 #### RC1
-
-- TBD
+- [~~SGF-305~~](https://jira.spring.io/browse/SGF-305) - Move to Asciidoctor for reference documentation.
 
 ### Spring Data Redis - 1.4
 #### M1
@@ -139,4 +145,4 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAREST-230~~](https://jira.spring.io/browse/DATAREST-230) - Support for serving [ALPS](http://alps.io) documents.
 
 #### RC1
-- TBD
+- [~~DATAREST-346~~](https://jira.spring.io/browse/DATAREST-346) - Move to Asciidoctor for reference documentation.
