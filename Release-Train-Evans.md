@@ -95,6 +95,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### RC1
 
 - [~~DATASOLR-184~~](https://jira.spring.io/browse/DATASOLR-184) - Improve multi-store behavior.
+- [~~DATASOLR-186~~](https://jira.spring.io/browse/DATASOLR-186) - Support for obtaining `Slice`.
 - [~~DATASOLR-187~~](https://jira.spring.io/browse/DATASOLR-187) - Support for custom implementations in CDI repositories.
 
 ### Spring Data Elasticsearch - 1.1
@@ -133,7 +134,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 
-- TBD
+- [~~DATAREDIS-324~~](https://jira.spring.io/browse/DATAREDIS-324) - Add support to configure [Sentinels](http://redis.io/topics/sentinel) for obtaining connection to current master node.
+- [~~DATAREDIS-330~~](https://jira.spring.io/browse/DATAREDIS-330) - Add support for `SENTINEL` commands.
 
 ### Spring Data REST - 2.2
 #### M1
