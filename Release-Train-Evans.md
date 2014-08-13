@@ -1,7 +1,7 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data Evans release train that will *not* be back-ported into Dijkstra service releases.
 
 * M1 - July 10th, 2014
-* RC1 - CW 33, 2014
+* RC1 - August 13th, 2014
 * GA - CW 36, 2014
 
 ### Core themes
@@ -79,6 +79,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1009~~](https://jira.spring.io/browse/DATAMONGO-1009) - Adapt to new multi-store configuration.
 - [~~DATAMONGO-1015~~](https://jira.spring.io/browse/DATAMONGO-1015) - Move to Asciidoctor for reference documentation.
 - [~~DATAMONGO-1017~~](https://jira.spring.io/browse/DATAMONGO-1017) - Support for custom implementations in CDI repositories.
+- [~~DATAMONGO-1024~~](https://jira.spring.io/browse/DATAMONGO-1024) - Upgrade to MongoDB Java driver 2.13.3.
 
 ### Spring Data Neo4j - 3.2
 #### RC1
