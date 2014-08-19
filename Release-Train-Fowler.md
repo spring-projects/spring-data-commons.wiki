@@ -1,8 +1,8 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data Evans release train that will *not* be back-ported into [Evans](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Evans) service releases.
 
-* M1 - July 10th, 2014
-* RC1 - August 13th, 2014
-* GA - CW 36, 2014
+* M1 - CW 43, 2014
+* RC1 - CW 47, 2014
+* GA - CW 51, 2014
 
 ### Core themes
 
