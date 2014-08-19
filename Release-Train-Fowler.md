@@ -1,0 +1,50 @@
+This page contains a list of the most significant features and bugfixes implemented in the Spring Data Evans release train that will *not* be back-ported into [Evans](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Evans) service releases.
+
+* M1 - July 10th, 2014
+* RC1 - August 13th, 2014
+* GA - CW 36, 2014
+
+### Core themes
+
+* `Slice` API on default repository interfaces.
+
+### Participating modules
+1. [Spring Data Build 1.6](#spring-data-build---16)
+2. [Spring Data Commons 1.10](#spring-data-commons---110)
+3. [Spring Data JPA 1.8](#spring-data-jpa---18)
+4. [Spring Data MongoDB 1.7](#spring-data-mongodb---17)
+5. [Spring Data Neo4j 3.3](#spring-data-neo4j---33)
+6. [Spring Data Solr 1.4](#spring-data-solr---14)
+7. [Spring Data Elasticsearch 1.2](#spring-data-elasticsearch---12)
+8. [Spring Data Couchbase 1.3](#spring-data-couchbase---13)
+9. [Spring Data Cassandra 1.2](#spring-data-cassandra---12)
+10. [Spring Data Gemfire 1.6](#spring-data-gemfire---16)
+11. [Spring Data Redis 1.5](#spring-data-redis---15)
+12. [Spring Data REST 2.3](#spring-data-rest---23)
+
+### Spring Data Build - 1.6
+
+### Spring Data Commons - 1.10
+
+#### M1
+- [DATACMNS-541](https://jira.spring.io/browse/DATACMNS-541) - Support for `Slice` in QueryDslPredicateExecutor.
+
+### Spring Data JPA - 1.8
+
+### Spring Data MongoDB - 1.7
+
+### Spring Data Neo4j - 3.3
+
+### Spring Data Solr - 1.4
+
+### Spring Data Elasticsearch - 1.2
+
+### Spring Data Couchbase - 1.3
+
+### Spring Data Cassandra - 1.2
+
+### Spring Data Gemfire - 1.6
+
+### Spring Data Redis - 1.5
+
+### Spring Data REST - 2.3
