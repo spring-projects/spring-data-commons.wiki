@@ -40,6 +40,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~#97~~](https://github.com/spring-projects/spring-data-build/issues/83) - Infrastructure for building the reference documentation from Asciidoctor.
 - [~~#90~~](https://github.com/spring-projects/spring-data-build/issues/90) - Upgrade to Querydsl 3.4.2.
 
+#### GA
+- [~~#104~~](https://github.com/spring-projects/spring-data-build/issues/104) - Upgrade to Querydsl 3.4.3.
+
 ### Spring Data Commons - 1.9
 #### M1
 
@@ -52,6 +55,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-526~~](https://jira.spring.io/browse/DATACMNS-526) - Improve multi-store behavior.
 - [~~DATACMNS-557~~](https://jira.spring.io/browse/DATACMNS-557) - Support for custom implementations in CDI repositories.
 - [~~DATACMNS-551~~](https://jira.spring.io/browse/DATACMNS-551) - Move to Asciidoctor for reference documentation.
+
+#### GA
+- [~~DATACMNS-571~~](https://jira.spring.io/browse/DATACMNS-571) - Move to JDK 8 for building.
 
 ### Spring Data JPA - 1.7
 #### M1
