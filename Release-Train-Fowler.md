@@ -42,6 +42,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 - [DATAES-94](https://jira.spring.io/browse/DATAES-94) - upgrade to latest elasticsearch 1.3.4 driver.
+- [DATAES-76](https://jira.spring.io/browse/DATAES-76) - Add support for mapping generation of inherited fields.
 
 ### Spring Data Couchbase - 1.3
 
