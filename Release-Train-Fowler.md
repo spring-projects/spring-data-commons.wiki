@@ -16,11 +16,6 @@ This page contains a list of the most significant features and bugfixes implemen
 5. [Spring Data Neo4j 3.3](#spring-data-neo4j---33)
 6. [Spring Data Solr 1.4](#spring-data-solr---14)
 7. [Spring Data Elasticsearch 1.2](#spring-data-elasticsearch---12)
-
-#### M1
-
-- [DATAES-94](https://jira.spring.io/browse/DATAES-94) - upgrade to latest elasticsearch 1.3.4 driver.
-
 8. [Spring Data Couchbase 1.3](#spring-data-couchbase---13)
 9. [Spring Data Cassandra 1.2](#spring-data-cassandra---12)
 10. [Spring Data Gemfire 1.6](#spring-data-gemfire---16)
@@ -43,6 +38,10 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Solr - 1.4
 
 ### Spring Data Elasticsearch - 1.2
+
+#### M1
+
+- [DATAES-94](https://jira.spring.io/browse/DATAES-94) - upgrade to latest elasticsearch 1.3.4 driver.
 
 ### Spring Data Couchbase - 1.3
 
