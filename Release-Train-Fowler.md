@@ -28,6 +28,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 - [DATACMNS-541](https://jira.spring.io/browse/DATACMNS-541) - Support for `Slice` in QueryDslPredicateExecutor.
+- [DATACMNS-578](https://jira.spring.io/browse/DATACMNS-578) - Improve entity instantiation using byte-code generation.
 
 ### Spring Data JPA - 1.8
 
@@ -36,6 +37,10 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Neo4j - 3.3
 
 ### Spring Data Solr - 1.4
+
+- [DATASOLR-121](https://jira.spring.io/browse/DATASOLR-121) - Add support for realtime get (kudos @franciscospaeth)
+- [DATASOLR-147](https://jira.spring.io/browse/DATASOLR-147) - Upgrade to Solr 4.10.1 (requires Java 7)
+- [DATASOLR-163](https://jira.spring.io/browse/DATASOLR-163) - Ensure mapping context gets exposed for spring-data-rest.
 
 ### Spring Data Elasticsearch - 1.2
 
@@ -53,3 +58,4 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Redis - 1.5
 
 ### Spring Data REST - 2.3
+- [DATAREST-160](https://jira.spring.io/browse/DATAREST-160) - Direct support for JPA `@Version` or similar alternative.
