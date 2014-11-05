@@ -7,7 +7,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Core themes
 
 * `Slice` API on default repository interfaces.
-* Spring Data GemFire support of GemFire 8.
+* _Spring Data GemFire_ support of GemFire 8.
 
 ### Participating modules
 1. [Spring Data Build 1.6](#spring-data-build---16)
