@@ -55,6 +55,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Gemfire - 1.6
 
+- [SGF-291](https://jira.spring.io/browse/SGF-291) - full support for GemFire 8.
+
 ### Spring Data Redis - 1.5
 
 ### Spring Data REST - 2.3
