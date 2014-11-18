@@ -30,18 +30,25 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [DATACMNS-541](https://jira.spring.io/browse/DATACMNS-541) - Support for `Slice` in QueryDslPredicateExecutor.
 - [DATACMNS-578](https://jira.spring.io/browse/DATACMNS-578) - Improve entity instantiation using byte-code generation.
+- [DATACMNS-525](https://jira.spring.io/browse/DATACMNS-525) - Support for `Map` based Repositories.
 
 ### Spring Data JPA - 1.8
 
 ### Spring Data MongoDB - 1.7
 
+#### M1
+- [DATAMONGO-1075](https://jira.spring.io/browse/DATAMONGO-1075) - Improve support for contains on collection like properties.
+- [DATAMONGO-1092](https://jira.spring.io/browse/DATAMONGO-1092) - Ensure compatibility with MongoDB 2.8.0.rc0 and java driver 2.13.0-rc0.
+
 ### Spring Data Neo4j - 3.3
 
 ### Spring Data Solr - 1.4
 
-- [DATASOLR-121](https://jira.spring.io/browse/DATASOLR-121) - Add support for realtime get (kudos @franciscospaeth)
+- [DATASOLR-95](https://jira.spring.io/browse/DATASOLR-95) - Add support for realtime get (kudos [@franciscospaeth](https://github.com/franciscospaeth))
 - [DATASOLR-147](https://jira.spring.io/browse/DATASOLR-147) - Upgrade to Solr 4.10.1 (requires Java 7)
+- [DATASOLR-160](https://jira.spring.io/browse/DATASOLR-160) - Add Support to Stats for Fields (kudos [@franciscospaeth](https://github.com/franciscospaeth))
 - [DATASOLR-163](https://jira.spring.io/browse/DATASOLR-163) - Ensure mapping context gets exposed for spring-data-rest.
+
 
 ### Spring Data Elasticsearch - 1.2
 
@@ -56,9 +63,12 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Gemfire - 1.6
 
-- [SGF-291](https://jira.spring.io/browse/SGF-291) - full support for GemFire 8.
+#### M1
+- [SGF-291](https://jira.spring.io/browse/SGF-291) - Full support for GemFire 8.
 
 ### Spring Data Redis - 1.5
 
 ### Spring Data REST - 2.3
+
+#### M1
 - [DATAREST-160](https://jira.spring.io/browse/DATAREST-160) - Direct support for JPA `@Version` or similar alternative.
