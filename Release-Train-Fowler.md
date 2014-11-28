@@ -53,7 +53,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1102~~](https://jira.spring.io/browse/DATAMONGO-1102) - Support for JSR-310 date/time types in domain types.
 - [~~DATAMONGO-1075~~](https://jira.spring.io/browse/DATAMONGO-1075) - Improve support for CONTAINS keyword on collection like properties.
 - [~~DATAMONGO-1105~~](https://jira.spring.io/browse/DATAMONGO-1105) - Support for `QueryDslPredicateExcecutor.findAll(OrderSpecifier<?>... orders)`.
-- [~~DATAMONGO-1101~~](https://jira.spring.io/browse/DATAMONGO-1101), [~~DATAMONGO-1097~~](https://jira.spring.io/browse/DATAMONGO-1097) - Support for `$bit` and `$mul` operator in `Update`.
+- [~~DATAMONGO-1101~~](https://jira.spring.io/browse/DATAMONGO-1101), [~~DATAMONGO-1097~~](https://jira.spring.io/browse/DATAMONGO-1097), [~~DATAMONGO-943~~](https://jira.spring.io/browse/DATAMONGO-943) - Support for `$bit`, `$mul` and `$position` operator in `Update`.
 
 
 ### Spring Data Neo4j - 3.3
