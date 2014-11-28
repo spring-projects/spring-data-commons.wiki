@@ -1,13 +1,12 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data Evans release train that will *not* be back-ported into [Evans](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Evans) service releases.
 
-* M1 - CW 43, 2014
-* RC1 - CW 47, 2014
-* GA - CW 51, 2014
+* M1 - Dec 1st 2014
+* RC1 - TBA, 2015
+* GA - TBA, 2015
 
 ### Core themes
 
-* `Slice` API on default repository interfaces.
-* _Spring Data GemFire_ support of GemFire 8.
+* Spring Data GemFire support of GemFire 8.
 
 ### Participating modules
 1. [Spring Data Build 1.6](#spring-data-build---16)
@@ -28,47 +27,65 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Commons - 1.10
 
 #### M1
-- [DATACMNS-541](https://jira.spring.io/browse/DATACMNS-541) - Support for `Slice` in QueryDslPredicateExecutor.
-- [DATACMNS-578](https://jira.spring.io/browse/DATACMNS-578) - Improve entity instantiation using byte-code generation.
-- [DATACMNS-525](https://jira.spring.io/browse/DATACMNS-525) - Support for `Map` based Repositories.
+- [~~DATACMNS-606~~](https://jira.spring.io/browse/DATACMNS-606) - Converters for JSR-310 date/time types to `Date`.
+- [~~DATACMNS-578~~](https://jira.spring.io/browse/DATACMNS-578) - Improve entity instantiation performance using byte-code generation.
+- [~~DATACMNS-587~~](https://jira.spring.io/browse/DATACMNS-587) - New method `findAll(OrderSpecifier<?>... orders)` on `QueryDslPredicateExcecutor`.
+- [~~DATACMNS-596~~](https://jira.spring.io/browse/DATACMNS-596) - Introduced `PersistentPropertyAccessor` API.
+- [~~DATACMNS-599~~](https://jira.spring.io/browse/DATACMNS-599) - Introduced `IdentifierAccessor` API.
+- [~~DATACMNS-589~~](https://jira.spring.io/browse/DATACMNS-589) - Improved `RepositoryInvoker` API (ported from Spring Data REST).
+- [~~DATACMNS-581~~](https://jira.spring.io/browse/DATACMNS-581) - Support for NOT_CONTAINING keyword.
 
 ### Spring Data JPA - 1.8
+
+- [~~DATAJPA-635~~](https://jira.spring.io/browse/DATAJPA-635) - Support for `QueryDslPredicateExcecutor.findAll(OrderSpecifier<?>... orders)`.
+- [~~DATAJPA-523~~](https://jira.spring.io/browse/DATAJPA-523) - `Specifications` is now `Serializable`.
+- [~~DATAJPA-629~~](https://jira.spring.io/browse/DATAJPA-629) - Improvements in SpEL support.
+- [~~DATAJPA-619~~](https://jira.spring.io/browse/DATAJPA-619) - Persistence metadata now considers JPA access type annotations.
+- [~~DATAJPA-617~~](https://jira.spring.io/browse/DATAJPA-617) - Improved named query lookups.
+- [~~DATAJPA-612~~](https://jira.spring.io/browse/DATAJPA-612) - Support for `@EntityGraph` on CRUD methods.
 
 ### Spring Data MongoDB - 1.7
 
 #### M1
-- [DATAMONGO-1075](https://jira.spring.io/browse/DATAMONGO-1075) - Improve support for contains on collection like properties.
-- [DATAMONGO-1092](https://jira.spring.io/browse/DATAMONGO-1092) - Ensure compatibility with MongoDB 2.8.0.rc0 and java driver 2.13.0-rc0.
+- [~~DATAMONGO-1102~~](https://jira.spring.io/browse/DATAMONGO-1102) - Support for JSR-310 date/time types in domain types.
+- [~~DATAMONGO-1075~~](https://jira.spring.io/browse/DATAMONGO-1075) - Improve support for CONTAINS keyword on collection like properties.
+- [~~DATAMONGO-1105~~](https://jira.spring.io/browse/DATAMONGO-1105) - Support for `QueryDslPredicateExcecutor.findAll(OrderSpecifier<?>... orders)`.
+- [~~DATAMONGO-1101~~](https://jira.spring.io/browse/DATAMONGO-1101), [~~DATAMONGO-1097~~](https://jira.spring.io/browse/DATAMONGO-1097) - Support for `$bit` and `$mul` operator in `Update`.
+
 
 ### Spring Data Neo4j - 3.3
 
 ### Spring Data Solr - 1.4
 
-- [DATASOLR-95](https://jira.spring.io/browse/DATASOLR-95) - Add support for realtime get (kudos [@franciscospaeth](https://github.com/franciscospaeth))
-- [DATASOLR-147](https://jira.spring.io/browse/DATASOLR-147) - Upgrade to Solr 4.10.1 (requires Java 7)
-- [DATASOLR-160](https://jira.spring.io/browse/DATASOLR-160) - Add Support to Stats for Fields (kudos [@franciscospaeth](https://github.com/franciscospaeth))
-- [DATASOLR-163](https://jira.spring.io/browse/DATASOLR-163) - Ensure mapping context gets exposed for spring-data-rest.
+- [~~DATASOLR-95~~](https://jira.spring.io/browse/DATASOLR-95) - Add support for realtime get (kudos [@franciscospaeth](https://github.com/franciscospaeth))
+- [~~DATASOLR-147~~](https://jira.spring.io/browse/DATASOLR-147) - Upgrade to Solr 4.10.1 (requires Java 7)
+- [~~DATASOLR-160~~](https://jira.spring.io/browse/DATASOLR-160) - Add Support to Stats for Fields (kudos [@franciscospaeth](https://github.com/franciscospaeth))
+- [~~DATASOLR-163~~](https://jira.spring.io/browse/DATASOLR-163) - Ensure mapping context gets exposed for Spring Data REST.
 
 
 ### Spring Data Elasticsearch - 1.2
 
 #### M1
 
-- [DATAES-94](https://jira.spring.io/browse/DATAES-94) - upgrade to latest elasticsearch 1.3.4 driver.
-- [DATAES-76](https://jira.spring.io/browse/DATAES-76) - Add support for mapping generation of inherited fields.
+- [~~DATAES-94~~](https://jira.spring.io/browse/DATAES-94) - Upgrade to Elasticsearch 1.2 and driver.
+- [~~DATAES-76~~](https://jira.spring.io/browse/DATAES-76) - Add support for mapping generation of inherited fields.
 
 ### Spring Data Couchbase - 1.3
 
 ### Spring Data Cassandra - 1.2
 
+- [~~DATACASS-164~~](https://jira.spring.io/browse/DATACASS-164) - Support for strongly-typed, user-defined promary key interfaces.
+- [~~DATACASS-149~~](https://jira.spring.io/browse/DATACASS-149) - Support for CDI repositories.
+
 ### Spring Data Gemfire - 1.6
 
 #### M1
-- [SGF-291](https://jira.spring.io/browse/SGF-291) - Full support for GemFire 8.
+- [~~SGF-291~~](https://jira.spring.io/browse/SGF-291), [~~SGF-342~~](https://jira.spring.io/browse/SGF-342) - Full support for GemFire 8.
 
 ### Spring Data Redis - 1.5
 
 ### Spring Data REST - 2.3
 
 #### M1
-- [DATAREST-160](https://jira.spring.io/browse/DATAREST-160) - Direct support for JPA `@Version` or similar alternative.
+- [~~DATAREST-160~~](https://jira.spring.io/browse/DATAREST-160) - Direct support for JPA `@Version` or similar alternative.
+- [~~DATAREST-385~~](https://jira.spring.io/browse/DATAREST-385) - Projection definitions propagate into type hierarchy.
