@@ -24,6 +24,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Build - 1.6
 
+- [#115](https://github.com/spring-projects/spring-data-build/issues/115) - Upgrade to Spring 4.0.8.
+- [#119](https://github.com/spring-projects/spring-data-build/issues/119) - Upgrade dependencies (most notably: JodaTime 2.5, Querydsl 3.5.1)
+
 ### Spring Data Commons - 1.10
 
 #### M1
