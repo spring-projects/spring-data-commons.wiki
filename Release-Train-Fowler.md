@@ -54,7 +54,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1075~~](https://jira.spring.io/browse/DATAMONGO-1075) - Improve support for CONTAINS keyword on collection like properties.
 - [~~DATAMONGO-1105~~](https://jira.spring.io/browse/DATAMONGO-1105) - Support for `QueryDslPredicateExcecutor.findAll(OrderSpecifier<?>... orders)`.
 - [~~DATAMONGO-1101~~](https://jira.spring.io/browse/DATAMONGO-1101), [~~DATAMONGO-1097~~](https://jira.spring.io/browse/DATAMONGO-1097), [~~DATAMONGO-943~~](https://jira.spring.io/browse/DATAMONGO-943) - Support for `$bit`, `$mul` and `$position` operator in `Update`.
-
+- [~~DATAMONGO-1092~~](https://jira.spring.io/browse/DATAMONGO-1092) - Compatibility with MongoDB 2.8.0 RC0 and Java driver 2.13.0 RC0.
 
 ### Spring Data Neo4j - 3.3
 
