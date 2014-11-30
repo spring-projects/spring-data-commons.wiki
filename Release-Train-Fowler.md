@@ -83,7 +83,11 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Gemfire - 1.6
 
 #### M1
+- [~~SGF-309~~](https://jira.spring.io/browse/SGF-309) - Enables GemFire 8 Region Data Compression
 - [~~SGF-291~~](https://jira.spring.io/browse/SGF-291), [~~SGF-342~~](https://jira.spring.io/browse/SGF-342) - Full support for GemFire 8.
+- [~~SGF-269~~](https://jira.spring.io/browse/SGF-269), [~~SGF-270~~](https://jira.spring.io/browse/SGF-270) - Allowing concurrent, parallel AsyncEventQueues and GatewaySenders.
+- [~~SGF-227~~](https://jira.spring.io/browse/SGF-227) - Support for 'Auto-reconnect' functionality.
+- [~~SGF-226~~](https://jira.spring.io/browse/SGF-226) - Cluster-based Configuration.
 
 ### Spring Data Redis - 1.5
 
