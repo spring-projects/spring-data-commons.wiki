@@ -91,6 +91,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Redis - 1.5
 
+#### M1
+- [~~DATAREDIS-308~~](https://jira.spring.io/browse/DATAREDIS-308) - Support for `HyperLogLog` (only when using [jedis](https://github.com/xetorthio/jedis)).
+
 ### Spring Data REST - 2.3
 
 #### M1
