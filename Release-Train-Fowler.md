@@ -59,6 +59,15 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Neo4j - 3.3
 
+- [~~DATAGRAPH-483~~](https://jira.spring.io/browse/DATAGRAPH-483) - REST Transaction support 
+- [~~DATAGRAPH-253~~](https://jira.spring.io/browse/DATAGRAPH-253) - Faster HTTP Remoting / Remove java-rest-binding dependency
+- [~~DATAGRAPH-482~~](https://jira.spring.io/browse/DATAGRAPH-482) - Allow to override property-name with @GraphProperty
+- [~~DATAGRAPH-524~~](https://jira.spring.io/browse/DATAGRAPH-524) - Update XSD Schema to 3.0 by default
+- [~~DATAGRAPH-525~~](https://jira.spring.io/browse/DATAGRAPH-525) - Update to Neo4j 2.1.5
+- [~~DATAGRAPH-523~~](https://jira.spring.io/browse/DATAGRAPH-523) - Option to disable REST schema upload
+- [~~DATAGRAPH-257~~](https://jira.spring.io/browse/DATAGRAPH-257) - Fixed QueryResultBuilder for Set target type
+- [~~DATAGRAPH-515~~](https://jira.spring.io/browse/DATAGRAPH-515) - Remove Graph-Collections dependency 
+
 ### Spring Data Solr - 1.4
 
 - [~~DATASOLR-95~~](https://jira.spring.io/browse/DATASOLR-95) - Add support for realtime get (kudos [@franciscospaeth](https://github.com/franciscospaeth))
