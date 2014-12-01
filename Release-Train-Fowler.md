@@ -83,6 +83,10 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Couchbase - 1.3
 
+#### M1
+
+- [~~DATACOUCH-113~~](https://jira.spring.io/browse/DATACOUCH-113) - Improved support with Spring 4.1.
+
 ### Spring Data Cassandra - 1.2
 
 - [~~DATACASS-164~~](https://jira.spring.io/browse/DATACASS-164) - Support for strongly-typed, user-defined promary key interfaces.
