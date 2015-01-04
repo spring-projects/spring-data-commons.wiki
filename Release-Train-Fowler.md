@@ -39,14 +39,25 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-589~~](https://jira.spring.io/browse/DATACMNS-589) - Improved `RepositoryInvoker` API (ported from Spring Data REST).
 - [~~DATACMNS-581~~](https://jira.spring.io/browse/DATACMNS-581) - Support for NOT_CONTAINING keyword.
 
+#### RC1
+- [~~DATACMNS-623~~](https://jira.spring.io/browse/DATACMNS-623) - Support for JSR-310 `Instant`.
+- [~~DATACMNS-628~~](https://jira.spring.io/browse/DATACMNS-628) - Converters for non-time-zoned ThreeTen back port types.
+- [~~DATACMNS-626~~](https://jira.spring.io/browse/DATACMNS-626) - `Formatter` implementations for `Point` and `Distance`.
+
 ### Spring Data JPA - 1.8
 
+#### M1
 - [~~DATAJPA-635~~](https://jira.spring.io/browse/DATAJPA-635) - Support for `QueryDslPredicateExcecutor.findAll(OrderSpecifier<?>... orders)`.
 - [~~DATAJPA-523~~](https://jira.spring.io/browse/DATAJPA-523) - `Specifications` is now `Serializable`.
 - [~~DATAJPA-629~~](https://jira.spring.io/browse/DATAJPA-629) - Improvements in SpEL support.
 - [~~DATAJPA-619~~](https://jira.spring.io/browse/DATAJPA-619) - Persistence metadata now considers JPA access type annotations.
 - [~~DATAJPA-617~~](https://jira.spring.io/browse/DATAJPA-617) - Improved named query lookups.
 - [~~DATAJPA-612~~](https://jira.spring.io/browse/DATAJPA-612) - Support for `@EntityGraph` on CRUD methods.
+
+#### RC1
+
+- [~~DATAJPA-650~~](https://jira.spring.io/browse/DATAJPA-650) - JPA 2.1 `AttributeConverter` for non-time-zoned JSR-310 types.
+- [~~DATAJPA-655~~](https://jira.spring.io/browse/DATAJPA-655) - JPA 2.1 `AttributeConverter` for non-time-zoned ThreeTen back port types.
 
 ### Spring Data MongoDB - 1.7
 
