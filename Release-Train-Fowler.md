@@ -68,6 +68,11 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1101~~](https://jira.spring.io/browse/DATAMONGO-1101), [~~DATAMONGO-1097~~](https://jira.spring.io/browse/DATAMONGO-1097), [~~DATAMONGO-943~~](https://jira.spring.io/browse/DATAMONGO-943) - Support for `$bit`, `$mul` and `$position` operator in `Update`.
 - [~~DATAMONGO-1092~~](https://jira.spring.io/browse/DATAMONGO-1092) - Compatibility with MongoDB 2.8.0 RC0 and Java driver 2.13.0 RC0.
 
+#### RC1
+- [DATAMONGO-479](https://jira.spring.io/browse/DATAMONGO-479) - Add support for calling JavaScript functions.
+- [DATAMONGO-626](https://jira.spring.io/browse/DATAMONGO-626) - Add support for [GeoJson](http://geojson.org).
+- [DATAMONGO-1131](https://jira.spring.io/browse/DATAMONGO-1131) - Add support for SR-310 date/time types.
+
 ### Spring Data Neo4j - 3.3
 
 - [~~DATAGRAPH-483~~](https://jira.spring.io/browse/DATAGRAPH-483) - REST transaction support.
@@ -84,6 +89,8 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATASOLR-160~~](https://jira.spring.io/browse/DATASOLR-160) - Add Support to Stats for Fields (kudos [@franciscospaeth](https://github.com/franciscospaeth))
 - [~~DATASOLR-163~~](https://jira.spring.io/browse/DATASOLR-163) - Ensure mapping context gets exposed for Spring Data REST.
 
+#### RC1
+- [DATASOLR-210](https://jira.spring.io/browse/DATASOLR-210) - Add Support for `@Score` annotation (kudos [@franciscospaeth](https://github.com/franciscospaeth))
 
 ### Spring Data Elasticsearch - 1.2
 
