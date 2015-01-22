@@ -43,6 +43,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-623~~](https://jira.spring.io/browse/DATACMNS-623) - Support for JSR-310 `Instant`.
 - [~~DATACMNS-628~~](https://jira.spring.io/browse/DATACMNS-628) - Converters for non-time-zoned ThreeTen back port types.
 - [~~DATACMNS-626~~](https://jira.spring.io/browse/DATACMNS-626) - `Formatter` implementations for `Point` and `Distance`.
+- [~~DATACMNS-630~~](https://jira.spring.io/browse/DATACMNS-630) - Ported `ProjectionFactory` API from Spring Data REST and added support for `Map`-backed proxies.
+- [~~DATACMNS-630~~](https://jira.spring.io/browse/DATACMNS-630) - Support for `Map`-backed interfaces as Spring MVC controller arguments.
+- [~~DATACMNS-635~~](https://jira.spring.io/browse/DATACMNS-635) - Support to map `Page` and `Slice` instances.
 
 ### Spring Data JPA - 1.8
 
