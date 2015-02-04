@@ -104,6 +104,13 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAES-94~~](https://jira.spring.io/browse/DATAES-94) - Upgrade to Elasticsearch 1.2 and driver.
 - [~~DATAES-76~~](https://jira.spring.io/browse/DATAES-76) - Add support for mapping generation of inherited fields.
 
+#### RC1
+
+[~~DATAES-91~~](https://jira.spring.io/browse/DATAES-91) - Support for 'suggest' operations.
+[~~DATAES-100~~] (https://jira.spring.io/browse/DATAES-100) - Allow configurable searchTimeout.
+[~~DATAES-94~~](https://jira.spring.io/browse/DATAES-94) - Bump to support ES 1.2.0
+[~~DATAES-132~~](https://jira.spring.io/browse/DATAES-132) - support include_in_parent for nested fieldtype
+
 ### Spring Data Couchbase - 1.3
 
 #### M1
