@@ -46,6 +46,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-630~~](https://jira.spring.io/browse/DATACMNS-630) - Ported `ProjectionFactory` API from Spring Data REST and added support for `Map`-backed proxies.
 - [~~DATACMNS-630~~](https://jira.spring.io/browse/DATACMNS-630) - Support for `Map`-backed interfaces as Spring MVC controller arguments.
 - [~~DATACMNS-635~~](https://jira.spring.io/browse/DATACMNS-635) - Support to map `Page` and `Slice` instances.
+- [~~DATACMNS-641~~](https://jira.spring.io/browse/DATACMNS-641) - Sort order direction now defaults to ascending in derived query methods.
 
 ### Spring Data JPA - 1.8
 
