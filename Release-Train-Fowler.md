@@ -57,6 +57,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAJPA-619~~](https://jira.spring.io/browse/DATAJPA-619) - Persistence metadata now considers JPA access type annotations.
 - [~~DATAJPA-617~~](https://jira.spring.io/browse/DATAJPA-617) - Improved named query lookups.
 - [~~DATAJPA-612~~](https://jira.spring.io/browse/DATAJPA-612) - Support for `@EntityGraph` on CRUD methods.
+- [~~DATAJPA-652~~](https://jira.spring.io/browse/DATAJPA-652) - Support for stored procedures `ParameterMode.REF_CURSOR`.
 
 #### RC1
 
