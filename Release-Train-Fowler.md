@@ -168,6 +168,10 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [~~DATAREDIS-308~~](https://jira.spring.io/browse/DATAREDIS-308) - Support for `HyperLogLog` (only when using [jedis](https://github.com/xetorthio/jedis)).
 
+#### RC1
+- [~~DATAREDIS-364~~](https://jira.spring.io/browse/DATAREDIS-364) - Add extension possibility to RedisCacheManager.
+- [~~DATAREDIS-372~~](https://jira.spring.io/browse/DATAREDIS-372) - Allow easier RedisSentinel configuration options.
+
 ### Spring Data REST - 2.3
 
 #### M1
