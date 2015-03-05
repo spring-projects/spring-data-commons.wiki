@@ -163,12 +163,12 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 
+- [~~SGF-289~~](https://jira.spring.io/browse/SGF-289) - Removed all XSD enumeration restrictions allowing property placeholders.
 - [~~SGF-354~~](https://jira.spring.io/browse/SGF-354) - SimpleGemfireTemplate.deleteAll transactional support
 - [~~SGF-358~~](https://jira.spring.io/browse/SGF-358) - Allows Strongly-typed Function Arguments in the context of PDX.
 - [~~SGF-363~~](https://jira.spring.io/browse/SGF-363) - Upgrade to Spring Framework 4.0.9.RELEASE.
 - [~~SGF-366~~](https://jira.spring.io/browse/SGF-366) - Support for local-only, client-based Region Indexes.
 - [~~SGF-374~~](https://jira.spring.io/browse/SGF-374), [~~SGF-375~~](https://jira.spring.io/browse/SGF-375), [~~SGF-376~~](https://jira.spring.io/browse/SGF-376), [~~SGF-378~~](https://jira.spring.io/browse/SGF-378) - GatewayHub alignment with GFE 8.0.
-- [~~SGF-289~~](https://jira.spring.io/browse/SGF-289) - Removed all XSD enumeration restrictions.
 
 ### Spring Data Redis - 1.5
 
