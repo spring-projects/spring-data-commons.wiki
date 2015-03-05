@@ -32,8 +32,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 
-- [#142](https://github.com/spring-projects/spring-data-build/issues/128) - Upgrade to Spring Framwork 4.0.9.
-- [#142](https://github.com/spring-projects/spring-data-build/issues/128) - Upgrade to Querydsl 3.6.1.
+- [#142](https://github.com/spring-projects/spring-data-build/issues/128) - Upgrade to Spring Framework 4.0.9.
+- [#151](https://github.com/spring-projects/spring-data-build/issues/128) - Upgrade to Querydsl 3.6.2.
 - [#142](https://github.com/spring-projects/spring-data-build/issues/128) - Dependency upgrades to JodaTime 2.7, Jackson 2.5.0 and Slf4j 1.7.10.
 
 ### Spring Data Commons - 1.10
@@ -72,6 +72,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - [~~DATAJPA-650~~](https://jira.spring.io/browse/DATAJPA-650) - JPA 2.1 `AttributeConverter` for non-time-zoned JSR-310 types.
 - [~~DATAJPA-655~~](https://jira.spring.io/browse/DATAJPA-655) - JPA 2.1 `AttributeConverter` for non-time-zoned ThreeTen back port types.
+- [~~DATAJPA-677~~](https://jira.spring.io/browse/DATAJPA-677) - Support for `Stream` as query method return type.
+- [~~DATAJPA-652~~](https://jira.spring.io/browse/DATAJPA-652) - Support for cursors in stored procedure execution.
 
 ### Spring Data MongoDB - 1.7
 
@@ -83,19 +85,26 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1092~~](https://jira.spring.io/browse/DATAMONGO-1092) - Compatibility with MongoDB 2.8.0 RC0 and Java driver 2.13.0 RC0.
 
 #### RC1
-- [~~DATAMONGO-479~~](https://jira.spring.io/browse/DATAMONGO-479) - Add support for calling JavaScript functions.
-- [~~DATAMONGO-1131~~](https://jira.spring.io/browse/DATAMONGO-1131) - Add support for SR-310 date/time types.
-- [~~DATAMONGO-1135~~](https://jira.spring.io/browse/DATAMONGO-1135) - Add support for [GeoJson](http://geojson.org).
-- [~~DATAMONGO-1158~~](https://jira.spring.io/browse/DATAMONGO-1158) - Add support for MongoDB 3.0.
+
+- [~~DATAMONGO-1165~~](https://jira.spring.io/browse/DATAMONGO-1165) - Support for `Stream` as query method return type
+- [~~DATAMONGO-479~~](https://jira.spring.io/browse/DATAMONGO-479) - Support for calling JavaScript functions.
+- [~~DATAMONGO-1131~~](https://jira.spring.io/browse/DATAMONGO-1131) - Support for JSR-310 date/time types.
+- [~~DATAMONGO-1131~~](https://jira.spring.io/browse/DATAMONGO-1131) - Support for ThreeTen back-port types.
+- [~~DATAMONGO-1135~~](https://jira.spring.io/browse/DATAMONGO-1135) - Support for [GeoJson](http://geojson.org).
+- [~~DATAMONGO-1158~~](https://jira.spring.io/browse/DATAMONGO-1158) - Support for MongoDB 3.0.
 
 ### Spring Data Neo4j - 3.3
 
+#### M1
 - [~~DATAGRAPH-483~~](https://jira.spring.io/browse/DATAGRAPH-483) - REST transaction support.
 - [~~DATAGRAPH-253~~](https://jira.spring.io/browse/DATAGRAPH-253) - Faster HTTP remoting / Remove java-rest-binding dependency.
 - [~~DATAGRAPH-482~~](https://jira.spring.io/browse/DATAGRAPH-482) - Allow to override property-name with `@GraphProperty`.
 - [~~DATAGRAPH-525~~](https://jira.spring.io/browse/DATAGRAPH-525) - Update to Neo4j 2.1.5
 - [~~DATAGRAPH-523~~](https://jira.spring.io/browse/DATAGRAPH-523) - Added option to disable REST schema upload.
 - [~~DATAGRAPH-515~~](https://jira.spring.io/browse/DATAGRAPH-515) - Remove `graph-collections` dependency.
+
+#### RC1
+- [~~DATAGRAPH-530~~](https://jira.spring.io/browse/DATAGRAPH-530) - Update to Neo4j 2.1.6.
 
 ### Spring Data Solr - 1.4
 
@@ -105,7 +114,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATASOLR-163~~](https://jira.spring.io/browse/DATASOLR-163) - Ensure mapping context gets exposed for Spring Data REST.
 
 #### RC1
-- [~~DATASOLR-210~](https://jira.spring.io/browse/DATASOLR-210) - Add Support for `@Score` annotation (kudos [@franciscospaeth](https://github.com/franciscospaeth))
+- [~~DATASOLR-210~](https://jira.spring.io/browse/DATASOLR-210) - Add Support for `@Score` annotation (kudos [@franciscospaeth](https://github.com/franciscospaeth)).
 
 ### Spring Data Elasticsearch - 1.2
 
@@ -118,8 +127,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - [~~DATAES-91~~](https://jira.spring.io/browse/DATAES-91) - Support for 'suggest' operations.
 - [~~DATAES-100~~] (https://jira.spring.io/browse/DATAES-100) - Allow configurable searchTimeout.
-- [~~DATAES-94~~](https://jira.spring.io/browse/DATAES-94) - Bump to support ES 1.4.2
-- [~~DATAES-132~~](https://jira.spring.io/browse/DATAES-132) - support include_in_parent for nested fieldtype
+- [~~DATAES-94~~](https://jira.spring.io/browse/DATAES-94) - Bump to support Elasticsearch 1.4.2.
+- [~~DATAES-132~~](https://jira.spring.io/browse/DATAES-132) - Support `include_in_parent` for nested field type.
 
 ### Spring Data Couchbase - 1.3
 
@@ -127,10 +136,21 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - [~~DATACOUCH-113~~](https://jira.spring.io/browse/DATACOUCH-113) - Improved support with Spring 4.1.
 
+### RC1
+
+- [~~DATACOUCH-109~~](https://jira.spring.io/browse/DATACOUCH-109) - Support for custom implementations in CDI repositories.
+- [~~DATACOUCH-120~~](https://jira.spring.io/browse/DATACOUCH-120) - Upgrade to Java SDK 1.4.7.
+
 ### Spring Data Cassandra - 1.2
+
+#### M1
 
 - [~~DATACASS-164~~](https://jira.spring.io/browse/DATACASS-164) - Support for strongly-typed, user-defined promary key interfaces.
 - [~~DATACASS-149~~](https://jira.spring.io/browse/DATACASS-149) - Support for CDI repositories.
+
+#### RC1
+
+- [~~DATACASS-198~~](https://jira.spring.io/browse/DATACASS-198) - Support for Cassandra 2.1.
 
 ### Spring Data Gemfire - 1.6
 
@@ -140,6 +160,8 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~SGF-269~~](https://jira.spring.io/browse/SGF-269), [~~SGF-270~~](https://jira.spring.io/browse/SGF-270) - Allowing concurrent, parallel AsyncEventQueues and GatewaySenders.
 - [~~SGF-227~~](https://jira.spring.io/browse/SGF-227) - Support for 'Auto-reconnect' functionality.
 - [~~SGF-226~~](https://jira.spring.io/browse/SGF-226) - Cluster-based Configuration.
+
+#### RC1
 
 ### Spring Data Redis - 1.5
 
@@ -155,3 +177,6 @@ This page contains a list of the most significant features and bugfixes implemen
 #### RC1
 - [~~DATAREST-467~~](https://jira.spring.io/browse/DATAREST-467) - Add support to look up search resource links.
 - [~~DATAREST-471~~](https://jira.spring.io/browse/DATAREST-471) - Auto populate last modified header for audited entities.
+- [~~DATAREST-457~~](https://jira.spring.io/browse/DATAREST-457), [~~DATAREST-452~~](https://jira.spring.io/browse/DATAREST-452), [~~DATAREST-451~~](https://jira.spring.io/browse/DATAREST-451)
+- [~~DATAREST-429~~](https://jira.spring.io/browse/DATAREST-429) - Improved configuration of base path.
+- [~~DATAREST-354~~](https://jira.spring.io/browse/DATAREST-354) - Revamped JSON Schema support.
