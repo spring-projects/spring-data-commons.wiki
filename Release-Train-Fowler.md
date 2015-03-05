@@ -55,6 +55,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-630~~](https://jira.spring.io/browse/DATACMNS-630) - Support for `Map`-backed interfaces as Spring MVC controller arguments.
 - [~~DATACMNS-635~~](https://jira.spring.io/browse/DATACMNS-635) - Support to map `Page` and `Slice` instances.
 - [~~DATACMNS-641~~](https://jira.spring.io/browse/DATACMNS-641) - Sort order direction now defaults to ascending in derived query methods.
+- [~~DATACMNS-650~~](https://jira.spring.io/browse/DATACMNS-650) - Add support for stream like result fetching.
 
 ### Spring Data JPA - 1.8
 
@@ -82,9 +83,10 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1092~~](https://jira.spring.io/browse/DATAMONGO-1092) - Compatibility with MongoDB 2.8.0 RC0 and Java driver 2.13.0 RC0.
 
 #### RC1
-- [DATAMONGO-479](https://jira.spring.io/browse/DATAMONGO-479) - Add support for calling JavaScript functions.
-- [DATAMONGO-626](https://jira.spring.io/browse/DATAMONGO-626) - Add support for [GeoJson](http://geojson.org).
-- [DATAMONGO-1131](https://jira.spring.io/browse/DATAMONGO-1131) - Add support for SR-310 date/time types.
+- [~~DATAMONGO-479~~](https://jira.spring.io/browse/DATAMONGO-479) - Add support for calling JavaScript functions.
+- [~~DATAMONGO-1131~~](https://jira.spring.io/browse/DATAMONGO-1131) - Add support for SR-310 date/time types.
+- [~~DATAMONGO-1135~~](https://jira.spring.io/browse/DATAMONGO-1135) - Add support for [GeoJson](http://geojson.org).
+- [~~DATAMONGO-1158~~](https://jira.spring.io/browse/DATAMONGO-1158) - Add support for MongoDB 3.0.
 
 ### Spring Data Neo4j - 3.3
 
@@ -103,7 +105,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATASOLR-163~~](https://jira.spring.io/browse/DATASOLR-163) - Ensure mapping context gets exposed for Spring Data REST.
 
 #### RC1
-- [DATASOLR-210](https://jira.spring.io/browse/DATASOLR-210) - Add Support for `@Score` annotation (kudos [@franciscospaeth](https://github.com/franciscospaeth))
+- [~~DATASOLR-210~](https://jira.spring.io/browse/DATASOLR-210) - Add Support for `@Score` annotation (kudos [@franciscospaeth](https://github.com/franciscospaeth))
 
 ### Spring Data Elasticsearch - 1.2
 
@@ -149,3 +151,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [~~DATAREST-160~~](https://jira.spring.io/browse/DATAREST-160) - Direct support for JPA `@Version` or similar alternative.
 - [~~DATAREST-385~~](https://jira.spring.io/browse/DATAREST-385) - Projection definitions propagate into type hierarchy.
+
+#### RC1
+- [~~DATAREST-467~~](https://jira.spring.io/browse/DATAREST-467) - Add support to look up search resource links.
+- [~~DATAREST-471~~](https://jira.spring.io/browse/DATAREST-471) - Auto populate last modified header for audited entities.
