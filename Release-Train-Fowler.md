@@ -6,6 +6,10 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
+* Support for `Stream` as return type for repository methods.
+* Advanced support for JSR-310 types.
+* Support for ThreeTen back-port types (JSR-310 on Java 7).
+* MongoDB 3.0 compatibility.
 * Spring Data GemFire support of GemFire 8.
 
 ### Participating modules
