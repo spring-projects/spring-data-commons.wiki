@@ -11,6 +11,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * Support for ThreeTen back-port types (JSR-310 on Java 7).
 * MongoDB 3.0 compatibility.
 * Spring Data GemFire support of GemFire 8.
+* Binding request data to interfaces for Spring MVC model objects.
 
 ### Participating modules
 1. [Spring Data Build 1.6](#spring-data-build---16)
