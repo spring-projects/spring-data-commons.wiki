@@ -2,7 +2,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 * M1 - Dec 1st 2014
 * RC1 - March 5th, 2015
-* GA - TBA, 2015
+* GA - March, 2015
 
 ### Core themes
 
@@ -79,6 +79,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAJPA-655~~](https://jira.spring.io/browse/DATAJPA-655) - JPA 2.1 `AttributeConverter` for non-time-zoned ThreeTen back port types.
 - [~~DATAJPA-677~~](https://jira.spring.io/browse/DATAJPA-677) - Support for `Stream` as query method return type.
 - [~~DATAJPA-652~~](https://jira.spring.io/browse/DATAJPA-652) - Support for cursors in stored procedure execution.
+
+#### GA
+- [~~DATAJPA-685~~](https://jira.spring.io/browse/DATAJPA-685) - Support for disabling default transactions on repositories.
 
 ### Spring Data MongoDB - 1.7
 
