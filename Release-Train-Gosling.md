@@ -7,6 +7,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Core themes
 
 * Upgrade Spring Framework baseline to 4.1
+* Support for Querydsl 4.0
 
 ### Participating modules
 1. [Spring Data Build 1.7](#spring-data-build---17)
@@ -23,6 +24,11 @@ This page contains a list of the most significant features and bugfixes implemen
 12. [Spring Data REST 2.4](#spring-data-rest---24)
 
 ### Spring Data Build - 1.7
+
+#### M1
+
+- [#159](https://github.com/spring-projects/spring-data-build/issues/159) - Upgrade to Spring 4.1.6.
+
 ### Spring Data Commons - 1.11
 ### Spring Data JPA - 1.9
 ### Spring Data MongoDB - 1.8
