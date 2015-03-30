@@ -6,8 +6,13 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
-* Upgrade Spring Framework baseline to 4.1
-* Support for Querydsl 4.0
+* Upgrade Spring Framework baseline to 4.1.
+* Support for Querydsl 4.0.
+* Ease implementability of custom repository code (per repo, for all repositories).
+* Query augmentation (e.g. for soft-deletes in JPA).
+* SpEl support for `@Query` methods for (non-JPA modules, basis for security integration).
+* Dynamic projections on repository query method level (return type, fetch-graph-like).
+* Advanced MongoDB 3.0 support (BSON types).
 
 ### Participating modules
 1. [Spring Data Build 1.7](#spring-data-build---17)
