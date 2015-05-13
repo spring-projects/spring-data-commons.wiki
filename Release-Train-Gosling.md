@@ -43,5 +43,8 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Couchbase - 1.4
 ### Spring Data Cassandra - 1.3
 ### Spring Data Gemfire - 1.7
+
+- [SGF-353](https://jira.spring.io/browse/SGF-353) - Upgrade to Pivotal GemFire 8.1.0 GA.
+
 ### Spring Data Redis - 1.6
 ### Spring Data REST - 2.4
