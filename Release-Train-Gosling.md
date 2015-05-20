@@ -44,7 +44,13 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Cassandra - 1.3
 ### Spring Data Gemfire - 1.7
 
+
+- [SGF-400](https://jira.spring.io/browse/SGF-400) - SpringContextBootstrappingInitializer Configurable ClassLoader support.
+- [SGF-396](https://jira.spring.io/browse/SGF-396) - PropertyPlaceholder support for Locator/Servers in <gfe:pool>.
+- [SGF-395](https://jira.spring.io/browse/SGF-395) - JavaConfig support with SpringContextBootstrappingInitializer.
 - [SGF-353](https://jira.spring.io/browse/SGF-353) - Upgrade to Pivotal GemFire 8.1.0 GA.
+- [SGF-370](https://jira.spring.io/browse/SGF-370) - Multi-Index definition and creation support.
+- [SGF-196](https://jira.spring.io/browse/SGF-196) - Support to mutate existing Region using <gfe:lookup-region>.
 
 ### Spring Data Redis - 1.6
 ### Spring Data REST - 2.4
