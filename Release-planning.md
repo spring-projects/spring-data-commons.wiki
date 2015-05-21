@@ -1,15 +1,16 @@
 ## Upcoming
-* TBA - Gosling GA
-* TBA - Fowler SR2
-* TBA - Gosling RC1
-* TBA - Evans SR4
-* TBA - Gosling M1
-* TBA - Fowler SR1
-* Apr 2015 - Evans SR3
-* Mar 2015 - [Fowler GA](Release-Train-Fowler)
+* KW 36, 2015 - [Gosling GA](Release-Train-Gosling)
+* KW 31, 2015 - Fowler SR2
+* KW 31, 2015 - Gosling RC1
+* KW 30, 2015 - Dijkstra SR6
+* KW 27, 2015 - Gosling M2
+* KW 25, 2015 - Evans SR3
+* KW 25, 2015 - Fowler SR1
+* KW 23, 2015 - Gosling M1
 
 ## Released
 
+* Mar 2015 - [Fowler GA](Release-Train-Fowler)
 * Mar 2015 - Fowler RC1
 * Jan 2015 - Evans SR2
 * Dec 2014 - Fowler M1
