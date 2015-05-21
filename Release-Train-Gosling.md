@@ -35,15 +35,58 @@ This page contains a list of the most significant features and bugfixes implemen
 - [#159](https://github.com/spring-projects/spring-data-build/issues/159) - Upgrade to Spring 4.1.6.
 
 ### Spring Data Commons - 1.11
+
+#### M1
+
+- [~~DATACMNS-542~~](https://jira.spring.io/browse/DATACMNS-542) - Simplify the process of adding custom methods to all repositories.
+- [~~DATAJPA-701~~](https://jira.spring.io/browse/DATAJPA-701) - `PagedResourcesAssembler` now exposes `first` and `last` links.
+- [~~DATACMNS-515~~](https://jira.spring.io/browse/DATACMNS-515) - `self`-links created by `PagedResourcesAssembler` are now canonical (i.e. not templated).
+- #[~~DATACMNS-684~~](https://jira.spring.io/browse/DATACMNS-684) - `ProxyProjectionFactory` allows access to the proxy target for created proxies.
+
 ### Spring Data JPA - 1.9
+
+#### M1
+
+- [~~DATAJPA-674~~](https://jira.spring.io/browse/DATAJPA-674), [~~DATAJPA-710~~](https://jira.spring.io/browse/DATAJPA-710) - Simplify the process of adding custom methods to all repositories.
+- [~~DATAJPA-696~~](https://jira.spring.io/browse/DATAJPA-696) - Support for ad-hoc fetch graph declarations.
+- [~~DATAJPA-698~~](https://jira.spring.io/browse/DATAJPA-698) - Upgrade to EclipseLink 2.6.0.
+
 ### Spring Data MongoDB - 1.8
+
+#### M1
+
+- [~~DATAMONGO-1211~~](https://jira.spring.io/browse/DATAMONGO-1211) - Simplify the process of adding custom methods to all repositories.
+
 ### Spring Data Neo4j - 3.4
+
+#### M1
+
+- [~~DATAGRAPH-617~~](https://jira.spring.io/browse/DATAGRAPH-617) - Simplify the process of adding custom methods to all repositories.
+
 ### Spring Data Solr - 1.5
+
+#### M1
+
+- [~~DATASOLR-238~~](https://jira.spring.io/browse/DATASOLR-238) - Simplify the process of adding custom methods to all repositories.
+
 ### Spring Data Elasticsearch - 1.3
+
+#### M1
+
+- [~~DATAES-162~~](https://jira.spring.io/browse/DATAES-162) - Simplify the process of adding custom methods to all repositories.
+- [~~DATAES-157~~](https://jira.spring.io/browse/DATAES-157) - Support for `deleteBy…` in repositories.
+- [~~DATAES-159~~](https://jira.spring.io/browse/DATAES-159) - Support for bulk updates in `ElasticsearchTemplate`.
+
 ### Spring Data Couchbase - 1.4
+
+#### M1
+
+- [~~DATACOUCH-126~~](https://jira.spring.io/browse/DATACOUCH-126) - Simplify the process of adding custom methods to all repositories.
+
 ### Spring Data Cassandra - 1.3
 ### Spring Data Gemfire - 1.7
 
+#### M1
 
 - [SGF-400](https://jira.spring.io/browse/SGF-400) - SpringContextBootstrappingInitializer Configurable ClassLoader support.
 - [SGF-396](https://jira.spring.io/browse/SGF-396) - PropertyPlaceholder support for Locator/Servers in `<gfe:pool>`.
@@ -53,4 +96,18 @@ This page contains a list of the most significant features and bugfixes implemen
 - [SGF-196](https://jira.spring.io/browse/SGF-196) - Support to mutate existing Region using `<gfe:lookup-region>`.
 
 ### Spring Data Redis - 1.6
+
+#### M1
+
+- [~~DATAREDIS-396~~](https://jira.spring.io/browse/DATAREDIS-396), [~~DATAREDIS-388~~](https://jira.spring.io/browse/DATAREDIS-388) - Update to Jedis driver 2.7.2.
+- [~~DATAREDIS-378~~](https://jira.spring.io/browse/DATAREDIS-378) - Support for ZRANGEBYLEX.
+
 ### Spring Data REST - 2.4
+
+#### M1
+
+- [~~DATAREST-293~~](https://jira.spring.io/browse/DATAREST-293) - Spring Data REST module containing the HAL browser.
+- [~~DATAREST-521~~](https://jira.spring.io/browse/DATAREST-521) - Projections contain links to managed entities backing the projection.
+- [~~DATAREST-507~~](https://jira.spring.io/browse/DATAREST-507) - `RepositoryEntityLinks` exoses API to create links pointing to search resources.
+- [DATAREST-540](https://jira.spring.io/browse/DATAREST-540) - Renamed factory method (and thus the bean name) for `RepositoryRestConfiguration` from `config()` to `repositoryRestConfiguration()`.
+- [DATAREST-553](https://jira.spring.io/browse/DATAREST-553) - Remove deprecated `RepositoryRestConfiguration.setBaseUri(…)`.
