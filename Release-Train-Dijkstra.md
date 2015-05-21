@@ -8,6 +8,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * SR3 - not released
 * SR4 - Aug 27th, 2014
 * SR5 - Jan 27th, 2015
+* SR6 - KW 30, 2015
 
 ### Core themes
 - Adding 5 new (community driven) modules to the release train
