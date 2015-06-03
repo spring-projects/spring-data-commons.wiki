@@ -28,6 +28,7 @@ This page contains a list of the most significant features and bugfixes implemen
 10. [Spring Data Gemfire 1.7](#spring-data-gemfire---17)
 11. [Spring Data Redis 1.6](#spring-data-redis---16)
 12. [Spring Data REST 2.4](#spring-data-rest---24)
+13. [Spring Data KeyValue 1.0](#spring-data-keyvalue---10)
 
 ### Spring Data Build - 1.7
 
@@ -69,6 +70,11 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 - [~~DATASOLR-238~~](https://jira.spring.io/browse/DATASOLR-238) - Simplify the process of adding custom methods to all repositories.
+
+### M2
+
+- [~~DATASOLR-202~~](https://jira.spring.io/browse/DATASOLR-202) - Auto pre/suffix keys in `Maps` with wildcard using - (kudos [@franciscospaeth](https://github.com/franciscospaeth)).
+- [DATASOLR-232](https://jira.spring.io/browse/DATASOLR-222) - Upgrade to Solr 5 (breaking change).
 
 ### Spring Data Elasticsearch - 1.3
 
@@ -112,3 +118,10 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAREST-507~~](https://jira.spring.io/browse/DATAREST-507) - `RepositoryEntityLinks` exoses API to create links pointing to search resources.
 - [DATAREST-540](https://jira.spring.io/browse/DATAREST-540) - Renamed factory method (and thus the bean name) for `RepositoryRestConfiguration` from `config()` to `repositoryRestConfiguration()`.
 - [DATAREST-553](https://jira.spring.io/browse/DATAREST-553) - Remove deprecated `RepositoryRestConfiguration.setBaseUri(…)`.
+
+### Spring Data KeyValue - 1.0
+
+#### M1
+
+- [~~DATAKV-85~~](https://jira.spring.io/browse/DATAKV-85) - Add support for `Map` based repositories.
+
