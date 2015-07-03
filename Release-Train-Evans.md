@@ -5,7 +5,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * GA - September 5th, 2014
 * SR1 - October 30th, 2014
 * SR2 - January 28th, 2015
-* SR3 - KW 25, 2015
+* SR3 - July 1st, 2015
 
 ### Core themes
 
