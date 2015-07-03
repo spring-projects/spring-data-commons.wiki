@@ -1,17 +1,21 @@
 [Calendar](https://www.google.com/calendar/ical/pivotal.io_sq9g8olb883j075fug3runjttc%40group.calendar.google.com/public/basic.ics) - Probably most up to date.
 
 ## Upcoming
+
+* TBA - [Hopper GA](Release-Train-Gosling)
+* TBA - Hopper RC1
+* TBA - Hopper M1
 * KW 36, 2015 - [Gosling GA](Release-Train-Gosling)
 * KW 31, 2015 - Fowler SR2
 * KW 31, 2015 - Gosling RC1
-* KW 30, 2015 - Dijkstra SR6
 * KW 27, 2015 - Gosling M2
-* KW 25, 2015 - Evans SR3
-* KW 25, 2015 - Fowler SR1
-* KW 23, 2015 - Gosling M1
 
 ## Released
 
+* Jul, 2015 - Evans SR3
+* Jul, 2015 - Dijkstra SR6
+* Jun, 2015 - Fowler SR1
+* Jun, 2015 - Gosling M1
 * Mar 2015 - [Fowler GA](Release-Train-Fowler)
 * Mar 2015 - Fowler RC1
 * Jan 2015 - Evans SR2
