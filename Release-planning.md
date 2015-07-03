@@ -2,7 +2,7 @@
 
 ## Upcoming
 
-* TBA - [Hopper GA](Release-Train-Gosling)
+* TBA - [Hopper GA](Release-Train-Hopper)
 * TBA - Hopper RC1
 * TBA - Hopper M1
 * KW 36, 2015 - [Gosling GA](Release-Train-Gosling)
