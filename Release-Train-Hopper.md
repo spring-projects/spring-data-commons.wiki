@@ -6,7 +6,10 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
-* [DATACMNS-293](https://jira.spring.io/browse/DATACMNS-293) - Query augmentation (e.g. for soft-deletes in JPA, [DATAJPA-307](https://jira.spring.io/browse/DATAJPA-307)).
+- [DATACMNS-293](https://jira.spring.io/browse/DATACMNS-293) - Query augmentation (e.g. for soft-deletes in JPA, [DATAJPA-307](https://jira.spring.io/browse/DATAJPA-307)).
+- [DATASOLR-232](https://jira.spring.io/browse/DATASOLR-222) - Upgrade to Solr 5 (breaking change).
+- Upgrade to Spring Data Neo4j 4.0
+- Upgrade to Couchbase 2.0
 
 ### Participating modules
 1. [Spring Data Build 1.8](#spring-data-build---18)
