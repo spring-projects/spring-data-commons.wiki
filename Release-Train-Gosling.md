@@ -35,6 +35,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 - [#159](https://github.com/spring-projects/spring-data-build/issues/159) - Upgrade to Spring 4.1.6.
+- [#183](https://github.com/spring-projects/spring-data-build/issues/183) - Upgrade to Spring 4.1.7.
 
 ### Spring Data Commons - 1.11
 
