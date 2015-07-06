@@ -6,6 +6,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
+* [DATACMNS-293](https://jira.spring.io/browse/DATACMNS-293) - Query augmentation (e.g. for soft-deletes in JPA, [DATAJPA-307](https://jira.spring.io/browse/DATAJPA-307)).
+
 ### Participating modules
 1. [Spring Data Build 1.8](#spring-data-build---18)
 2. [Spring Data Commons 1.12](#spring-data-commons---112)
