@@ -1,19 +1,17 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data Gosling release train that will *not* be back-ported into [Fowler](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Fowler) service releases.
 
 * M1 - June 1st, 2015
-* M2 - KW 27, 2015
 * RC1 - KW 31, 2015
 * GA - KW 36, 2015
 
 ### Core themes
 
-* Upgrade Spring Framework baseline to 4.1.
-* Support for Querydsl 4.0.
-* Ease implementability of custom repository code (per repo, for all repositories).
-* Query augmentation (e.g. for soft-deletes in JPA).
-* SpEl support for `@Query` methods for (non-JPA modules, basis for security integration).
-* Dynamic projections on repository query method level (return type, fetch-graph-like).
-* Advanced MongoDB 3.0 support (BSON types).
+* [#159](https://github.com/spring-projects/spring-data-build/issues/159), [#183](https://github.com/spring-projects/spring-data-build/issues/183) - Upgrade Spring Framework baseline to 4.1.
+* [DATACMNS-89](https://jira.spring.io/browse/DATACMNS-89) - Dynamic projections on repository query method level (return type, fetch-graph-like).
+* [~~DATACMNS-542~~](https://jira.spring.io/browse/DATACMNS-542) - Ease implementability of custom repository code (per repo).
+* [DATAMONGO-1244](https://jira.spring.io/browse/DATAMONGO-1244) - SpEl support for `@Query` methods for MongoDB.
+* [DATAREDIS-315](https://jira.spring.io/browse/DATAREDIS-315) - Cluster support for Redis (on Lettuce / Jedis).
+* [DATACMNS-669](https://jira.spring.io/browse/DATACMNS-669) - Support to create Querydsl `Predicates` from web requests.
 
 ### Participating modules
 1. [Spring Data Build 1.7](#spring-data-build---17)
@@ -35,6 +33,8 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 - [#159](https://github.com/spring-projects/spring-data-build/issues/159) - Upgrade to Spring 4.1.6.
+
+#### RC1
 - [#183](https://github.com/spring-projects/spring-data-build/issues/183) - Upgrade to Spring 4.1.7.
 
 ### Spring Data Commons - 1.11
@@ -44,7 +44,11 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-542~~](https://jira.spring.io/browse/DATACMNS-542) - Simplify the process of adding custom methods to all repositories.
 - [~~DATAJPA-701~~](https://jira.spring.io/browse/DATAJPA-701) - `PagedResourcesAssembler` now exposes `first` and `last` links.
 - [~~DATACMNS-515~~](https://jira.spring.io/browse/DATACMNS-515) - `self`-links created by `PagedResourcesAssembler` are now canonical (i.e. not templated).
-- #[~~DATACMNS-684~~](https://jira.spring.io/browse/DATACMNS-684) - `ProxyProjectionFactory` allows access to the proxy target for created proxies.
+- [~~DATACMNS-684~~](https://jira.spring.io/browse/DATACMNS-684) - `ProxyProjectionFactory` allows access to the proxy target for created proxies.
+
+#### RC1
+
+- [DATACMNS-89](https://jira.spring.io/browse/DATACMNS-89) - Dynamic projections on repository query method level (return type, fetch-graph-like).
 
 ### Spring Data JPA - 1.9
 
@@ -59,6 +63,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 - [~~DATAMONGO-1211~~](https://jira.spring.io/browse/DATAMONGO-1211) - Simplify the process of adding custom methods to all repositories.
+- [~~DATAMONGO-1244~~](https://jira.spring.io/browse/DATAMONGO-1244) - SpEl support for `@Query` methods for MongoDB.
 
 ### Spring Data Neo4j - 3.4
 
@@ -72,10 +77,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - [~~DATASOLR-238~~](https://jira.spring.io/browse/DATASOLR-238) - Simplify the process of adding custom methods to all repositories.
 
-### M2
+### RC1
 
 - [~~DATASOLR-202~~](https://jira.spring.io/browse/DATASOLR-202) - Auto pre/suffix keys in `Maps` with wildcard using - (kudos [@franciscospaeth](https://github.com/franciscospaeth)).
-- [DATASOLR-232](https://jira.spring.io/browse/DATASOLR-222) - Upgrade to Solr 5 (breaking change).
 
 ### Spring Data Elasticsearch - 1.3
 
@@ -110,6 +114,10 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAREDIS-396~~](https://jira.spring.io/browse/DATAREDIS-396), [~~DATAREDIS-388~~](https://jira.spring.io/browse/DATAREDIS-388) - Update to Jedis driver 2.7.2.
 - [~~DATAREDIS-378~~](https://jira.spring.io/browse/DATAREDIS-378) - Support for ZRANGEBYLEX.
 
+#### RC1
+
+- [~~DATAREDIS-315~~](https://jira.spring.io/browse/DATAREDIS-315) - Cluster support for Redis (on Lettuce / Jedis).
+
 ### Spring Data REST - 2.4
 
 #### M1
@@ -125,4 +133,3 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 - [~~DATAKV-85~~](https://jira.spring.io/browse/DATAKV-85) - Add support for `Map` based repositories.
-
