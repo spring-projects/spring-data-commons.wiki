@@ -6,12 +6,13 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
-* [#159](https://github.com/spring-projects/spring-data-build/issues/159), [#183](https://github.com/spring-projects/spring-data-build/issues/183) - Upgrade Spring Framework baseline to 4.1.
-* [DATACMNS-89](https://jira.spring.io/browse/DATACMNS-89) - Dynamic projections on repository query method level (return type, fetch-graph-like).
-* [~~DATACMNS-542~~](https://jira.spring.io/browse/DATACMNS-542) - Ease implementability of custom repository code (per repo).
-* [DATAMONGO-1244](https://jira.spring.io/browse/DATAMONGO-1244) - SpEl support for `@Query` methods for MongoDB.
-* [DATAREDIS-315](https://jira.spring.io/browse/DATAREDIS-315) - Cluster support for Redis (on Lettuce / Jedis).
-* [DATACMNS-669](https://jira.spring.io/browse/DATACMNS-669) - Support to create Querydsl `Predicates` from web requests.
+- Upgrade Spring Framework baseline to 4.1.
+- Dynamic projections on repository query method level (return type, fetch-graph-like).
+- Ease implementability of custom repository code (per repo).
+- Assert compatibility with Hibernate 5.
+- SpEl support for `@Query` methods for MongoDB.
+- Cluster support for Redis (on Lettuce / Jedis).
+- Support to create Querydsl `Predicates` from web requests.
 
 ### Participating modules
 1. [Spring Data Build 1.7](#spring-data-build---17)
