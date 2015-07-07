@@ -58,6 +58,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAJPA-674~~](https://jira.spring.io/browse/DATAJPA-674), [~~DATAJPA-710~~](https://jira.spring.io/browse/DATAJPA-710) - Simplify the process of adding custom methods to all repositories.
 - [~~DATAJPA-696~~](https://jira.spring.io/browse/DATAJPA-696) - Support for ad-hoc fetch graph declarations.
 - [~~DATAJPA-698~~](https://jira.spring.io/browse/DATAJPA-698) - Upgrade to EclipseLink 2.6.0.
+- [~~DATAJPA-703~~](https://jira.spring.io/browse/DATAJPA-703) - Assert Hibernate 5 compatibilities.
 
 ### Spring Data MongoDB - 1.8
 
