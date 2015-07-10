@@ -40,7 +40,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Elasticsearch - 1.4
 
-### Spring Data Couchbase - 1.5
+### Spring Data Couchbase - 2.0
 
 ### Spring Data Cassandra - 1.4
 
