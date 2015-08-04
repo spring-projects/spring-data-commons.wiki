@@ -7,7 +7,6 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Core themes
 
 - Upgrade Spring Framework baseline to 4.1.
-- Dynamic projections on repository query method level (return type, fetch-graph-like).
 - Ease implementability of custom repository code (per repo).
 - Assert compatibility with Hibernate 5.
 - SpEl support for `@Query` methods for MongoDB.
@@ -32,10 +31,11 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
-- [#159](https://github.com/spring-projects/spring-data-build/issues/159) - Upgrade to Spring 4.1.6.
+- [~~#159~~](https://github.com/spring-projects/spring-data-build/issues/159) - Upgrade to Spring 4.1.6.
 
 #### RC1
-- [#183](https://github.com/spring-projects/spring-data-build/issues/183) - Upgrade to Spring 4.1.7.
+- [~~#183~~](https://github.com/spring-projects/spring-data-build/issues/183) - Upgrade to Spring 4.1.7.
+- [~~#191~~](https://github.com/spring-projects/spring-data-build/issues/191) - Dependency upgrades: Guava 18, Jackson 1.6.
 
 ### Spring Data Commons - 1.11
 
@@ -48,7 +48,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 
-- [~~DATACMNS-89~~](https://jira.spring.io/browse/DATACMNS-89) - Dynamic projections on repository query method level (return type, fetch-graph-like).
+- [~~DATACMNS-718~~](https://jira.spring.io/browse/DATACMNS-718), [~~DATACMNS-717~~](https://jira.spring.io/browse/DATACMNS-717), [~~DATACMNS-718~~](https://jira.spring.io/browse/DATACMNS-718) - Improved compatibility with Spring Boot dev-tools
+- [~~DATACMNS-703~~](https://jira.spring.io/browse/DATACMNS-703) - Invalid property references now report potentially intended matches on Spring 4.2.
+- [~~DATACMNS-669~~](https://jira.spring.io/browse/DATACMNS-669) - Added support to bind Querydsl Predicates to Spring MVC controllers.
 
 
 ### Spring Data JPA - 1.9
@@ -62,6 +64,10 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 
+- [~~DATAJPA-736~~](https://jira.spring.io/browse/DATAJPA-736) - Support for non-ASCII characters in entity names.
+- [~~DATAJPA-669~~](https://jira.spring.io/browse/DATAJPA-669) - Introduced `JpaContext` to expose JPA setup to the application.
+- [~~DATAJPA-763~~](https://jira.spring.io/browse/DATAJPA-763) - Improved joins if fetch clauses are involved.
+
 ### Spring Data MongoDB - 1.8
 
 #### M1
@@ -70,6 +76,8 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1244~~](https://jira.spring.io/browse/DATAMONGO-1244) - SpEl support for `@Query` methods for MongoDB.
 
 #### RC1
+
+- [~~DATAMONGO-1166~~](https://jira.spring.io/browse/DATAMONGO-1166) - Support for `ReadPreference` in aggregations.
 
 ### Spring Data Neo4j - 3.4
 
