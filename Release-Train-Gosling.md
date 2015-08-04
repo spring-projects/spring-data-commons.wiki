@@ -11,7 +11,6 @@ This page contains a list of the most significant features and bugfixes implemen
 - Ease implementability of custom repository code (per repo).
 - Assert compatibility with Hibernate 5.
 - SpEl support for `@Query` methods for MongoDB.
-- Cluster support for Redis (on Lettuce / Jedis).
 - Support to create Querydsl `Predicates` from web requests.
 
 ### Participating modules
@@ -49,7 +48,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 
-- [DATACMNS-89](https://jira.spring.io/browse/DATACMNS-89) - Dynamic projections on repository query method level (return type, fetch-graph-like).
+- [~~DATACMNS-89~~](https://jira.spring.io/browse/DATACMNS-89) - Dynamic projections on repository query method level (return type, fetch-graph-like).
+
 
 ### Spring Data JPA - 1.9
 
@@ -60,12 +60,16 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAJPA-698~~](https://jira.spring.io/browse/DATAJPA-698) - Upgrade to EclipseLink 2.6.0.
 - [~~DATAJPA-703~~](https://jira.spring.io/browse/DATAJPA-703) - Assert Hibernate 5 compatibilities.
 
+#### RC1
+
 ### Spring Data MongoDB - 1.8
 
 #### M1
 
 - [~~DATAMONGO-1211~~](https://jira.spring.io/browse/DATAMONGO-1211) - Simplify the process of adding custom methods to all repositories.
 - [~~DATAMONGO-1244~~](https://jira.spring.io/browse/DATAMONGO-1244) - SpEl support for `@Query` methods for MongoDB.
+
+#### RC1
 
 ### Spring Data Neo4j - 3.4
 
@@ -82,6 +86,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### RC1
 
 - [~~DATASOLR-202~~](https://jira.spring.io/browse/DATASOLR-202) - Auto pre/suffix keys in `Maps` with wildcard using - (kudos [@franciscospaeth](https://github.com/franciscospaeth)).
+- [~~DATASOLR-86~~](https://jira.spring.io/browse/DATASOLR-86) - Support for range facets - (kudos [@franciscospaeth](https://github.com/franciscospaeth)).
 
 ### Spring Data Elasticsearch - 1.3
 
@@ -118,7 +123,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 
-- [~~DATAREDIS-315~~](https://jira.spring.io/browse/DATAREDIS-315) - Cluster support for Redis (on Lettuce / Jedis).
+- [~~DATAREDIS-348~~](https://jira.spring.io/browse/DATAREDIS-315) - Switch to mp911de/lettuce.
+- [~~DATAREDIS-414~~](https://jira.spring.io/browse/DATAREDIS-414) - Improve resource usage of `RedisCache`.
 
 ### Spring Data REST - 2.4
 
