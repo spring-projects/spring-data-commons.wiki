@@ -1,7 +1,7 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data Gosling release train that will *not* be back-ported into [Fowler](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Fowler) service releases.
 
 * M1 - June 1st, 2015
-* RC1 - KW 31, 2015
+* RC1 - August 8th, 2015
 * GA - KW 36, 2015
 
 ### Core themes
