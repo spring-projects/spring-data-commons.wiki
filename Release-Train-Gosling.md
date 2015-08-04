@@ -144,6 +144,12 @@ This page contains a list of the most significant features and bugfixes implemen
 - [DATAREST-540](https://jira.spring.io/browse/DATAREST-540) - Renamed factory method (and thus the bean name) for `RepositoryRestConfiguration` from `config()` to `repositoryRestConfiguration()`.
 - [DATAREST-553](https://jira.spring.io/browse/DATAREST-553) - Remove deprecated `RepositoryRestConfiguration.setBaseUri(…)`.
 
+#### RC1
+
+- [~~DATAREST-621~~](https://jira.spring.io/browse/DATAREST-621) - Introduced `RepositoryRestConfigurer` for less invasive customization of Spring Data REST.
+- [~~DATAREST-577~~](https://jira.spring.io/browse/DATAREST-577) - Excerpt projections are now configured automatically.
+- Improved reference documentation on projections and the HAL browser.
+
 ### Spring Data KeyValue - 1.0
 
 #### M1
