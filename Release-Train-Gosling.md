@@ -149,6 +149,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAREST-621~~](https://jira.spring.io/browse/DATAREST-621) - Introduced `RepositoryRestConfigurer` for less invasive customization of Spring Data REST.
 - [~~DATAREST-577~~](https://jira.spring.io/browse/DATAREST-577) - Excerpt projections are now configured automatically.
 - Improved reference documentation on projections and the HAL browser.
+- [~~DATAREST-654~~](https://jira.spring.io/browse/DATAREST-654) - Support for translation of enum values and HAL link titles (through Spring HATEOAS).
 
 ### Spring Data KeyValue - 1.0
 
