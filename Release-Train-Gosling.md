@@ -115,12 +115,12 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
-- [SGF-400](https://jira.spring.io/browse/SGF-400) - SpringContextBootstrappingInitializer Configurable ClassLoader support.
-- [SGF-396](https://jira.spring.io/browse/SGF-396) - PropertyPlaceholder support for Locator/Servers in `<gfe:pool>`.
-- [SGF-395](https://jira.spring.io/browse/SGF-395) - JavaConfig support with SpringContextBootstrappingInitializer.
-- [SGF-353](https://jira.spring.io/browse/SGF-353) - Upgrade to Pivotal GemFire 8.1.0 GA.
-- [SGF-370](https://jira.spring.io/browse/SGF-370) - Multi-Index definition and creation support.
-- [SGF-196](https://jira.spring.io/browse/SGF-196) - Support to mutate existing Region using `<gfe:lookup-region>`.
+- [~~SGF-400~~](https://jira.spring.io/browse/SGF-400) - SpringContextBootstrappingInitializer Configurable ClassLoader support.
+- [~~SGF-396~~](https://jira.spring.io/browse/SGF-396) - PropertyPlaceholder support for Locator/Servers in `<gfe:pool>`.
+- [~~SGF-395~~](https://jira.spring.io/browse/SGF-395) - JavaConfig support with SpringContextBootstrappingInitializer.
+- [~~SGF-353~~](https://jira.spring.io/browse/SGF-353) - Upgrade to Pivotal GemFire 8.1.0 GA.
+- [~~SGF-370~~](https://jira.spring.io/browse/SGF-370) - Multi-Index definition and creation support.
+- [~~SGF-196~~](https://jira.spring.io/browse/SGF-196) - Support to mutate existing Region using `<gfe:lookup-region>`.
 
 ### Spring Data Redis - 1.6
 
@@ -141,15 +141,17 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAREST-293~~](https://jira.spring.io/browse/DATAREST-293) - Spring Data REST module containing the HAL browser.
 - [~~DATAREST-521~~](https://jira.spring.io/browse/DATAREST-521) - Projections contain links to managed entities backing the projection.
 - [~~DATAREST-507~~](https://jira.spring.io/browse/DATAREST-507) - `RepositoryEntityLinks` exoses API to create links pointing to search resources.
-- [DATAREST-540](https://jira.spring.io/browse/DATAREST-540) - Renamed factory method (and thus the bean name) for `RepositoryRestConfiguration` from `config()` to `repositoryRestConfiguration()`.
-- [DATAREST-553](https://jira.spring.io/browse/DATAREST-553) - Remove deprecated `RepositoryRestConfiguration.setBaseUri(…)`.
+- [~~DATAREST-553~~](https://jira.spring.io/browse/DATAREST-553) - Remove deprecated `RepositoryRestConfiguration.setBaseUri(…)`.
 
 #### RC1
 
 - [~~DATAREST-621~~](https://jira.spring.io/browse/DATAREST-621) - Introduced `RepositoryRestConfigurer` for less invasive customization of Spring Data REST.
 - [~~DATAREST-577~~](https://jira.spring.io/browse/DATAREST-577) - Excerpt projections are now configured automatically.
-- Improved reference documentation on projections and the HAL browser.
 - [~~DATAREST-654~~](https://jira.spring.io/browse/DATAREST-654) - Support for translation of enum values and HAL link titles (through Spring HATEOAS).
+- Improved reference documentation on projections and the HAL browser.
+
+#### GA
+- [~~DATAREST-627~~](https://jira.spring.io/browse/DATAREST-627) - JSON Editor based POST forms based on resource metadata in HAL Browser.
 
 ### Spring Data KeyValue - 1.0
 
