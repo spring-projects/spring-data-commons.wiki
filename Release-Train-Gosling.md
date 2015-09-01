@@ -2,7 +2,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 * M1 - June 1st, 2015
 * RC1 - August 8th, 2015
-* GA - KW 36, 2015
+* GA - September 1st, 2015
+* SR1 - TBA
+* SR2 - TBA
 
 ### Core themes
 
@@ -140,7 +142,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - [~~DATAREST-293~~](https://jira.spring.io/browse/DATAREST-293) - Spring Data REST module containing the HAL browser.
 - [~~DATAREST-521~~](https://jira.spring.io/browse/DATAREST-521) - Projections contain links to managed entities backing the projection.
-- [~~DATAREST-507~~](https://jira.spring.io/browse/DATAREST-507) - `RepositoryEntityLinks` exoses API to create links pointing to search resources.
+- [~~DATAREST-507~~](https://jira.spring.io/browse/DATAREST-507) - `RepositoryEntityLinks` exposes API to create links pointing to search resources.
 - [~~DATAREST-553~~](https://jira.spring.io/browse/DATAREST-553) - Remove deprecated `RepositoryRestConfiguration.setBaseUri(…)`.
 
 #### RC1
