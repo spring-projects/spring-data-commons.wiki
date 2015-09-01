@@ -113,7 +113,8 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACOUCH-126~~](https://jira.spring.io/browse/DATACOUCH-126) - Simplify the process of adding custom methods to all repositories.
 
 ### Spring Data Cassandra - 1.3
-### Spring Data Gemfire - 1.7
+
+### Spring Data GemFire - 1.7
 
 #### M1
 
@@ -121,8 +122,23 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~SGF-396~~](https://jira.spring.io/browse/SGF-396) - PropertyPlaceholder support for Locator/Servers in `<gfe:pool>`.
 - [~~SGF-395~~](https://jira.spring.io/browse/SGF-395) - JavaConfig support with SpringContextBootstrappingInitializer.
 - [~~SGF-353~~](https://jira.spring.io/browse/SGF-353) - Upgrade to Pivotal GemFire 8.1.0 GA.
-- [~~SGF-370~~](https://jira.spring.io/browse/SGF-370) - Multi-Index definition and creation support.
 - [~~SGF-196~~](https://jira.spring.io/browse/SGF-196) - Support to mutate existing Region using `<gfe:lookup-region>`.
+
+#### RC1
+
+- [~~SGF-414~~](https://jira.spring.io/browse/SGF-414) - Fixes client/server SSL issue when using GemFire cluster-* config properties.
+- [~~SGF-409~~](https://jira.spring.io/browse/SGF-409) - SDG DataSource support for non-Spring configured GemFire Servers.
+- [~~SGF-404~~](https://jira.spring.io/browse/SGF-404) - Annotation support for Expiration policy configuration.
+- [~~SGF-398~~](https://jira.spring.io/browse/SGF-398) - Early Access support for `Apache Geode`.
+- [~~SGF-370~~](https://jira.spring.io/browse/SGF-370) - Multi-Index definition and creation support.
+
+#### GA
+
+- [~~SGF-425~~](https://jira.spring.io/browse/SGF-425) - Enables LazyWiringDeclarableSupport to be re-initialized, which is useful for extending GemFire Functions during hot deployment that also need to be autowired.
+- [~~SGF-423~~](https://jira.spring.io/browse/SGF-423) - Fixes SDG's Function Annotation support on execution of pure GemFire-defined Functions with proper Exception handling.
+- [~~SGF-408~~](https://jira.spring.io/browse/SGF-370) - Import/export Cache/Region data snapshots.
+- [~~SGF-392~~](https://jira.spring.io/browse/SGF-392) - OQL Query specific extensions (.e.g. Query Tracing) applied to Repository Query methods via Annotations.
+
 
 ### Spring Data Redis - 1.6
 
