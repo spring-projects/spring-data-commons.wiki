@@ -1,3 +1,21 @@
+
+# Release Ticket Format
+
+Type | Pattern | Sample
+--- | --- | ---
+(**GA**) Final Release | Release `x.x` GA (`${releaseTrain}`) | Release 1.11 GA (Gosling) |
+(**SR**) Service Release | Release `x.x.x` (`${releaseTrain}`) | Release 1.11.1 (Gosling) |
+(**RC**) Release Candidate | Release `x.x` RC`x` (`${releaseTrain}`) | Release 1.11 RC1 (Gosling) |
+(**M**) Milestone | Release `x.x` M`x` (`${releaseTrain}`) | Release 1.11 M1 (Gosling) |
+
+# Commit Message Format
+
+Type | Pattern | Sample
+--- | --- | ---
+GA, SR, RC, M | `${issue}` - Release version `${version}` (`${train}` `${type}`). | DATACMNS-759 - Release version 1.11.0.RELEASE (Gosling GA). |
+
+# Checklist
+
 + Close/move remaining tickets in JIRA
 + Create release ticket in JIRA
 + Changelog updated? (`readme.md`, `readme.txt`, `notice.txt`)
