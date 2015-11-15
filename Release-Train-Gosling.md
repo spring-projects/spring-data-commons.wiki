@@ -3,7 +3,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * M1 - June 1st, 2015
 * RC1 - August 8th, 2015
 * GA - September 1st, 2015
-* SR1 - TBA
+* SR1 - November 15th, 2015
 * SR2 - TBA
 
 ### Core themes
