@@ -11,6 +11,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - Upgrade to Spring Data Neo4j 4.1
 - Upgrade to Couchbase 2.1
 - [DATAREDIS-425](https://jira.spring.io/browse/DATAREDIS-425) - Object mapping in Redis
+- Include Spring Data Envers into the release train.
 
 ### Participating modules
 1. [Spring Data Build 1.8](#spring-data-build---18)
@@ -26,6 +27,7 @@ This page contains a list of the most significant features and bugfixes implemen
 11. [Spring Data Redis 1.7](#spring-data-redis---17)
 12. [Spring Data REST 2.5](#spring-data-rest---25)
 13. [Spring Data KeyValue 1.1](#spring-data-keyvalue---11)
+14. [Spring Data Envers 1.0](#spring-data-envers---10)
 
 ### Spring Data Build - 1.8
 
@@ -52,3 +54,5 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data REST - 2.5
 
 ### Spring Data KeyValue - 1.1
+
+### Spring Data Envers - 1.0
