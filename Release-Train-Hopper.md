@@ -1,8 +1,8 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data [Hopper](https://en.wikipedia.org/wiki/Grace_Hopper) release train that will *not* be back-ported into [Gosling](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Gosling) service releases.
 
-* M1 - TBA
-* RC1 - TBA
-* GA - TBA
+* M1 - February 12th, 2016
+* RC1 - March 4th, 2016
+* GA - March 18th, 2016
 
 ### Core themes
 
