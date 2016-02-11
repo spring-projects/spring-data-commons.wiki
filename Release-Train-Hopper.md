@@ -104,6 +104,7 @@ Allow @Document to be used as meta-annotation.
 - [~~DATAREDIS-315~~](https://jira.spring.io/browse/DATAREDIS-315) - Support for Redis Cluster.
 - [~~DATAREDIS-437~~](https://jira.spring.io/browse/DATAREDIS-437) - Upgrade to Jedis 2.8.
 - [~~DATAREDIS-405~~](https://jira.spring.io/browse/DATAREDIS-405) - Deprecate jredis and srp.
+- [~~DATAREDIS-458~~](https://jira.spring.io/browse/DATAREDIS-458) - Upgrade to lettuce 3.4.1.Final.
 
 
 ### Spring Data REST - 2.5
