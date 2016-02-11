@@ -6,10 +6,10 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
-- [DATACMNS-293](https://jira.spring.io/browse/DATACMNS-293) - Query augmentation (e.g. for soft-deletes in JPA, [DATAJPA-307](https://jira.spring.io/browse/DATAJPA-307)).
 - [DATASOLR-232](https://jira.spring.io/browse/DATASOLR-222) - Upgrade to Solr 5 (breaking change).
 - Upgrade to Spring Data Neo4j 4.1
 - Upgrade to Couchbase 2.1
+- [DATACMNS-](https://jira.spring.io/browse/DATACMNS-???), [DATAJPA-804](https://jira.spring.io/browse/DATAJPA-804), [DATAMONGO-1345](https://jira.spring.io/browse/DATAMONGO-1345) - Support for projections in repository query methods.
 - [DATAREDIS-425](https://jira.spring.io/browse/DATAREDIS-425) - Object mapping in Redis
 - Include Spring Data Envers into the release train.
 
@@ -31,28 +31,95 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Build - 1.8
 
+
 ### Spring Data Commons - 1.12
+
+#### M1
+- [~~DATACMNS-670~~](https://jira.spring.io/browse/DATACMNS-670) - Upgrade to Querydsl 4.
+- [~~DATACMNS-802~~](https://jira.spring.io/browse/DATACMNS-802) - Allow customizing the `PagedResource` instance created in `PagedResourcesAssembler`.
+- [~~DATACMNS-795~~](https://jira.spring.io/browse/DATACMNS-795) - Support for Scala `Option` in repositories.
+- [~~DATACMNS-787~~](https://jira.spring.io/browse/DATACMNS-787) - 	
+Allow aliasing of Querydsl web bindings.
+- [~~DATACMNS-785~~](https://jira.spring.io/browse/DATACMNS-785) - Add `RevisionRepository.findRevision(ID, N)` from Spring Data Envers.
+- [~~DATACMNS-768~~](https://jira.spring.io/browse/DATACMNS-768) - Support JDK 8 and Guava `Optional` on repository query parameters.
+- [~~DATACMNS-773~~](https://jira.spring.io/browse/DATACMNS-773) - Converter support for JSR-310's `ZoneId`.
 
 ### Spring Data JPA - 1.10
 
+#### M1
+- [~~DATAJPA-804~~](https://jira.spring.io/browse/DATAJPA-804) - Support for projections in repository query methods.
+- [~~DATAJPA-821~~](https://jira.spring.io/browse/DATAJPA-821) - Upgrade to OpenJPA 2.4.
+- [~~DATAJPA-765~~](https://jira.spring.io/browse/DATAJPA-765) - Upgrade to Querydsl 4.
+- [~~DATAJPA-808~~](https://jira.spring.io/browse/DATAJPA-808) - JPA 2.1 `AttributeConverter` implementation for `ZoneId`.
+
+
 ### Spring Data MongoDB - 1.9
+
+#### M1
+- [~~DATAMONGO-1345~~](https://jira.spring.io/browse/DATAMONGO-1345) - Support for projections in repository query methods.
+- [~~DATAMONGO-1372~~](https://jira.spring.io/browse/DATAMONGO-1372) - Out-of-the-box support for `java.util.Currency` in object mapping.
+- [~~DATAMONGO-1163~~](https://jira.spring.io/browse/DATAMONGO-1163) - Allow @Indexed to be used as meta-annotation.
+- [~~DATAMONGO-934~~](https://jira.spring.io/browse/DATAMONGO-934) - Add support for the bulk operations introduced in MongoDB 2.6.
+- [~~DATAMONGO-1238~~](https://jira.spring.io/browse/DATAMONGO-1238) - Upgrade to Querydsl 4.
+- [~~DATAMONGO-1291~~](https://jira.spring.io/browse/DATAMONGO-1291) - 	
+Allow @Document to be used as meta-annotation.
+
 
 ### Spring Data Neo4j - 4.1
 
-### Spring Data Solr - 1.6
+#### M1
+- Re-integrate Spring Data Neo4j 4.x into the release train.
+
+
+### Spring Data Solr - 2.0
+
+#### M1
+- [~~DATASOLR-232~~](https://jira.spring.io/browse/DATASOLR-232), [~~DATASOLR-228~~](https://jira.spring.io/browse/DATASOLR-228) - Upgrade to Solr 5.
 
 ### Spring Data Elasticsearch - 1.4
 
-### Spring Data Couchbase - 2.0
+#### M1
+- [~~DATAES-216~~](https://jira.spring.io/browse/DATAES-216) - Support for indices boost.
+
+
+### Spring Data Couchbase - 2.1
+
+#### M1
+- Re-integrate Spring Data Couchbase 2.x into the release train.
+
 
 ### Spring Data Cassandra - 1.4
 
+
 ### Spring Data Gemfire - 1.8
+
+#### M1
+- [~~SGF-469~~](https://jira.spring.io/browse/SGF-469) - CDI support for Spring Data Gemfire.
+
 
 ### Spring Data Redis - 1.7
 
+#### M1
+- [~~DATAREDIS-315~~](https://jira.spring.io/browse/DATAREDIS-315) - Support for Redis Cluster.
+- [~~DATAREDIS-437~~](https://jira.spring.io/browse/DATAREDIS-437) - Upgrade to Jedis 2.8.
+- [~~DATAREDIS-405~~](https://jira.spring.io/browse/DATAREDIS-405) - Deprecate jredis and srp.
+
+
 ### Spring Data REST - 2.5
+
+#### M1
+- [~~DATAREST-724~~](https://jira.spring.io/browse/DATAREST-724) - Add SPI to allow customizing which property should uniquely identify an item resource.
+- [~~DATAREST-473~~](https://jira.spring.io/browse/DATAREST-473) - Add option to disable default exposure of public repository interfaces.
+- [~~DATAREST-708~~](https://jira.spring.io/browse/DATAREST-708) - Upgrade to Querydsl 4.
+
 
 ### Spring Data KeyValue - 1.1
 
+#### M1
+- [~~DATAKV-119~~](https://jira.spring.io/browse/DATAKV-119) - Upgrade to Querydsl 4.
+
+
 ### Spring Data Envers - 1.0
+
+#### M1
+- Integrate project into release train.
