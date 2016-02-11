@@ -9,7 +9,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [DATASOLR-232](https://jira.spring.io/browse/DATASOLR-222) - Upgrade to Solr 5 (breaking change).
 - Upgrade to Spring Data Neo4j 4.1
 - Upgrade to Couchbase 2.1
-- [DATACMNS-](https://jira.spring.io/browse/DATACMNS-???), [DATAJPA-804](https://jira.spring.io/browse/DATAJPA-804), [DATAMONGO-1345](https://jira.spring.io/browse/DATAMONGO-1345) - Support for projections in repository query methods.
+- [DATACMNS-89](https://jira.spring.io/browse/DATACMNS-89), [DATAJPA-804](https://jira.spring.io/browse/DATAJPA-804), [DATAMONGO-1345](https://jira.spring.io/browse/DATAMONGO-1345) - Support for projections in repository query methods.
 - [DATAREDIS-425](https://jira.spring.io/browse/DATAREDIS-425) - Object mapping in Redis
 - Include Spring Data Envers into the release train.
 
@@ -36,6 +36,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 - [~~DATACMNS-670~~](https://jira.spring.io/browse/DATACMNS-670) - Upgrade to Querydsl 4.
+- [~~DATACMNS-89~~](https://jira.spring.io/browse/DATACMNS-89) - Support for projections in repository query methods.
 - [~~DATACMNS-802~~](https://jira.spring.io/browse/DATACMNS-802) - Allow customizing the `PagedResource` instance created in `PagedResourcesAssembler`.
 - [~~DATACMNS-795~~](https://jira.spring.io/browse/DATACMNS-795) - Support for Scala `Option` in repositories.
 - [~~DATACMNS-787~~](https://jira.spring.io/browse/DATACMNS-787) - 	
