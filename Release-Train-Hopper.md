@@ -6,11 +6,11 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
-- [DATASOLR-232](https://jira.spring.io/browse/DATASOLR-222) - Upgrade to Solr 5 (breaking change).
+- Upgrade to Solr 5 (breaking change).
 - Upgrade to Spring Data Neo4j 4.1
 - Upgrade to Couchbase 2.1
-- [DATACMNS-89](https://jira.spring.io/browse/DATACMNS-89), [DATAJPA-804](https://jira.spring.io/browse/DATAJPA-804), [DATAMONGO-1345](https://jira.spring.io/browse/DATAMONGO-1345) - Support for projections in repository query methods.
-- [DATAREDIS-425](https://jira.spring.io/browse/DATAREDIS-425) - Object mapping in Redis
+- Support for projections in repository query methods.
+- Object mapping and repositories for Redis
 - Include Spring Data Envers into the release train.
 
 ### Participating modules
