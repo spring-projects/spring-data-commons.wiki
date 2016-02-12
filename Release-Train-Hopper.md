@@ -70,6 +70,16 @@ Allow @Document to be used as meta-annotation.
 
 #### M1
 - Re-integrate Spring Data Neo4j 4.x into the release train.
+- DATAGRAPH-824 - Upgrade to Neo4j OGM 2.0 M2.
+  - Infrastructure for multiple transport implementations, currently HTTP, Bolt and embedded.
+  - Performance improvements through more reflection caching.
+  - Performance improvements through transactional batching of bulk updates.
+  - Performance improvements through new query generation approach, caching generated queries.
+
+- [~~DATAGRAPH-787~~](https://jira.spring.io/browse/DATAGRAPH-787) - Derived finders use an incorrect return type and target entity when the finder is defined in a hierarchy.
+- [~~DATAGRAPH-765~~](https://jira.spring.io/browse/DATAGRAPH-765) - Full support of rich relationship entities
+- [~~DATAGRAPH-700~~](https://jira.spring.io/browse/DATAGRAPH-700) - Support mapping of domain entities, maps and collections in @QueryResults.
+- [~~DATAGRAPH-810~~](https://jira.spring.io/browse/DATAGRAPH-810) - Upgrade Neo4j to 2.3.2.
 
 
 ### Spring Data Solr - 2.0
@@ -97,7 +107,7 @@ Allow @Document to be used as meta-annotation.
 #### M1
 
 #### RC1
-- [~~SGF-469~~](https://jira.spring.io/browse/SGF-469) - CDI support for Spring Data Gemfire.
+- [SGF-469](https://jira.spring.io/browse/SGF-469) - CDI support for Spring Data Gemfire.
 
 
 ### Spring Data Redis - 1.7
@@ -108,6 +118,8 @@ Allow @Document to be used as meta-annotation.
 - [~~DATAREDIS-405~~](https://jira.spring.io/browse/DATAREDIS-405) - Deprecate jredis and srp.
 - [~~DATAREDIS-458~~](https://jira.spring.io/browse/DATAREDIS-458) - Upgrade to lettuce 3.4.1.Final.
 
+#### RC1
+- [DATAREDIS-425](https://jira.spring.io/browse/DATAREDIS-425) - Support for object mapping and repositories.
 
 ### Spring Data REST - 2.5
 
