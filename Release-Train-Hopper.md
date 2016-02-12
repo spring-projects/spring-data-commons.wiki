@@ -95,6 +95,8 @@ Allow @Document to be used as meta-annotation.
 ### Spring Data Gemfire - 1.8
 
 #### M1
+
+#### RC1
 - [~~SGF-469~~](https://jira.spring.io/browse/SGF-469) - CDI support for Spring Data Gemfire.
 
 
