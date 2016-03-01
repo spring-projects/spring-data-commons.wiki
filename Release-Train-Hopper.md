@@ -9,6 +9,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - Upgrade to Solr 5 (breaking change).
 - Upgrade to Spring Data Neo4j 4.1
 - Upgrade to Couchbase 2.1
+- Upgrade to elasticsearch 2.2.0
 - Support for projections in repository query methods.
 - Object mapping and repositories for Redis
 - Include Spring Data Envers into the release train.
@@ -91,7 +92,12 @@ Allow @Document to be used as meta-annotation.
 
 #### M1
 - [~~DATAES-216~~](https://jira.spring.io/browse/DATAES-216) - Support for indices boost.
+- [~~DATAES-209~~](https://jira.spring.io/browse/DATAES-209) - Handle dynamic mapping annotation at field level
 
+#### RC1
+- [~~DATAES-237~~](https://jira.spring.io/browse/DATAES-237) - Upgrade to Elasticsearch 2.0
+- [~~DATAES-211~~](https://jira.spring.io/browse/DATAES-211) - path-configuration fails to load configs from inside jars
+- [~~DATAES-236~~](https://jira.spring.io/browse/DATAES-236) - Clear the search contexts associated with specified scroll id
 
 ### Spring Data Couchbase - 2.1
 
