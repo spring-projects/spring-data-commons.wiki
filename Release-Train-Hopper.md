@@ -6,12 +6,13 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
+- Upgrade Spring Framework baseline to 4.2.
+- Upgrade to Spring Data Neo4j 4.1.
+- Upgrade to Spring Data Couchbase 2.1.
 - Upgrade to Solr 5 (breaking change).
-- Upgrade to Spring Data Neo4j 4.1
-- Upgrade to Couchbase 2.1
-- Upgrade to elasticsearch 2.2.0
+- Upgrade to Elasticsearch 2.2.
 - Support for projections in repository query methods.
-- Object mapping and repositories for Redis
+- Object mapping and repositories for Redis.
 - Include Spring Data Envers into the release train.
 
 ### Participating modules
