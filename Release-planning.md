@@ -2,9 +2,9 @@
 
 ## Upcoming
 
-* TBA - [Hopper GA](Release-Train-Hopper)
-* Oct - Hopper RC1
-* Oct - Hopper M1
+* Mar, 18 2016 - [Hopper GA](Release-Train-Hopper)
+* Mar, 4  2016 - Hopper RC1
+* Feb, 12 2016 - Hopper M1
 * Sept, 2015 - [Gosling GA](Release-Train-Gosling)
 * Aug, 2015 - Gosling RC1
 * Jul, 2015 - Fowler SR2
