@@ -99,6 +99,7 @@ Allow @Document to be used as meta-annotation.
 - [~~DATAES-237~~](https://jira.spring.io/browse/DATAES-237) - Upgrade to Elasticsearch 2.0
 - [~~DATAES-211~~](https://jira.spring.io/browse/DATAES-211) - path-configuration fails to load configs from inside jars
 - [~~DATAES-236~~](https://jira.spring.io/browse/DATAES-236) - Clear the search contexts associated with specified scroll id
+- [~~DATAES-188~~](https://jira.spring.io/browse/DATAES-188) - Source filtering feature Implementation
 
 ### Spring Data Couchbase - 2.1
 
