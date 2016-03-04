@@ -118,7 +118,7 @@ Allow @Document to be used as meta-annotation.
 - [SGF-387](https://jira.spring.io/browse/SGF-387) Support for GemFire 8.2.0 GA.
 - [SGF-429](https://jira.spring.io/browse/SGF-429) SDG Repository support cleanup.
 - [SGF-432](https://jira.spring.io/browse/SGF-432) Fixes for proper Index (error) handling.
-- [SGF-439)(https://jira.spring.io/browse/SGF-439) + related JIRAs; Additional support for Durable Clients.
+- [SGF-439](https://jira.spring.io/browse/SGF-439) + related JIRAs; Additional support for Durable Clients.
 
 #### RC1
 - [SGF-469](https://jira.spring.io/browse/SGF-469) - CDI support for Spring Data Gemfire.
