@@ -2,7 +2,7 @@
 
 ## Upcoming
 
-* Apr, 1 2016 - [Hopper GA](Release-Train-Hopper)
+* Apr, 4 2016 - [Hopper GA](Release-Train-Hopper)
 * Mar, 18  2016 - Hopper RC1
 * Feb, 12 2016 - Hopper M1
 * Sept, 2015 - [Gosling GA](Release-Train-Gosling)
