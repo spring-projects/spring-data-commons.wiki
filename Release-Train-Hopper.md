@@ -2,7 +2,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 * M1 - February 12th, 2016
 * RC1 - March 18th, 2016
-* GA - April 1st, 2016
+* GA - April 4th, 2016
 
 ### Core themes
 
