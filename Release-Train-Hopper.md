@@ -22,7 +22,7 @@ This page contains a list of the most significant features and bugfixes implemen
 4. [Spring Data MongoDB 1.9](#spring-data-mongodb---19)
 5. [Spring Data Neo4j 4.1](#spring-data-neo4j---41)
 6. [Spring Data Solr 2.0](#spring-data-solr---20)
-7. [Spring Data Elasticsearch 1.4](#spring-data-elasticsearch---14)
+7. [Spring Data Elasticsearch 2.0](#spring-data-elasticsearch---20)
 8. [Spring Data Couchbase 2.0](#spring-data-couchbase---20)
 9. [Spring Data Cassandra 1.4](#spring-data-cassandra---14)
 10. [Spring Data Gemfire 1.8](#spring-data-gemfire---18)
@@ -89,17 +89,17 @@ Allow @Document to be used as meta-annotation.
 #### M1
 - [~~DATASOLR-232~~](https://jira.spring.io/browse/DATASOLR-232), [~~DATASOLR-228~~](https://jira.spring.io/browse/DATASOLR-228) - Upgrade to Solr 5.
 
-### Spring Data Elasticsearch - 1.4
+### Spring Data Elasticsearch - 2.0
 
-#### M1
+#### M1 (1.4)
 - [~~DATAES-216~~](https://jira.spring.io/browse/DATAES-216) - Support for indices boost.
 - [~~DATAES-209~~](https://jira.spring.io/browse/DATAES-209) - Handle dynamic mapping annotation at field level
 
 #### RC1
-- [~~DATAES-237~~](https://jira.spring.io/browse/DATAES-237) - Upgrade to Elasticsearch 2.0
-- [~~DATAES-211~~](https://jira.spring.io/browse/DATAES-211) - path-configuration fails to load configs from inside jars
-- [~~DATAES-236~~](https://jira.spring.io/browse/DATAES-236) - Clear the search contexts associated with specified scroll id
-- [~~DATAES-188~~](https://jira.spring.io/browse/DATAES-188) - Source filtering feature Implementation
+- [~~DATAES-237~~](https://jira.spring.io/browse/DATAES-237) - Upgrade to Elasticsearch 2.0.
+- [~~DATAES-211~~](https://jira.spring.io/browse/DATAES-211) - Path-configuration fails to load configs from inside jars.
+- [~~DATAES-236~~](https://jira.spring.io/browse/DATAES-236) - Clear the search contexts associated with specified scroll id.
+- [~~DATAES-188~~](https://jira.spring.io/browse/DATAES-188) - Source filtering feature implementation.
 
 ### Spring Data Couchbase - 2.1
 
@@ -114,7 +114,7 @@ Allow @Document to be used as meta-annotation.
 
 #### M1
 
-- [SGF-373](https://jira.spring.io/browse/SGF-373) - Included support for GemFire in Spring Session.
+- [~~SGF-373~~](https://jira.spring.io/browse/SGF-373) - Included support for GemFire in Spring Session.
 - [SGF-387](https://jira.spring.io/browse/SGF-387) - Support for GemFire 8.2.0 GA.
 - [SGF-429](https://jira.spring.io/browse/SGF-429) - SDG Repository support cleanup.
 - [SGF-432](https://jira.spring.io/browse/SGF-432) - Fixes for proper Index (error) handling.
