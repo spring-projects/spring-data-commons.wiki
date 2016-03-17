@@ -23,7 +23,7 @@ This page contains a list of the most significant features and bugfixes implemen
 5. [Spring Data Neo4j 4.1](#spring-data-neo4j---41)
 6. [Spring Data Solr 2.0](#spring-data-solr---20)
 7. [Spring Data Elasticsearch 2.0](#spring-data-elasticsearch---20)
-8. [Spring Data Couchbase 2.0](#spring-data-couchbase---20)
+8. [Spring Data Couchbase 2.1](#spring-data-couchbase---21)
 9. [Spring Data Cassandra 1.4](#spring-data-cassandra---14)
 10. [Spring Data Gemfire 1.8](#spring-data-gemfire---18)
 11. [Spring Data Redis 1.7](#spring-data-redis---17)
