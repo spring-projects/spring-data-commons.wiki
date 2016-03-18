@@ -1,8 +1,11 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data [Hopper](https://en.wikipedia.org/wiki/Grace_Hopper) release train that will *not* be back-ported into [Gosling](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Gosling) service releases.
 
 * M1 - February 12th, 2016
-* RC1 - March 18th, 2016
+* RC1 - March 17th, 2016
 * GA - April 4th, 2016
+* SR1 - tba
+* SR2 - tba
+* SR3 - tba
 
 ### Core themes
 
@@ -12,6 +15,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - Upgrade to Solr 5 (breaking change).
 - Upgrade to Elasticsearch 2.2.
 - Support for projections in repository query methods.
+- Support for Query by Example (JPA & MongoDB).
 - Object mapping and repositories for Redis.
 - Include Spring Data Envers into the release train.
 
@@ -33,6 +37,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Build - 1.8
 
+#### RC1
+- [~~#230––](https://github.com/spring-projects/spring-data-build/issues/230) - Upgrade Spring Framework baseline to 4.2.
 
 ### Spring Data Commons - 1.12
 
@@ -47,6 +53,11 @@ Allow aliasing of Querydsl web bindings.
 - [~~DATACMNS-768~~](https://jira.spring.io/browse/DATACMNS-768) - Support JDK 8 and Guava `Optional` on repository query parameters.
 - [~~DATACMNS-773~~](https://jira.spring.io/browse/DATACMNS-773) - Converter support for JSR-310's `ZoneId`.
 
+#### RC1
+
+- [~~DATACMNS-810~~](https://jira.spring.io/browse/DATACMNS-810) - Support for Query by Example.
+- [~~DATACMNS-825~~](https://jira.spring.io/browse/DATACMNS-825) - Improved support for composed annotations.
+
 ### Spring Data JPA - 1.10
 
 #### M1
@@ -55,6 +66,10 @@ Allow aliasing of Querydsl web bindings.
 - [~~DATAJPA-765~~](https://jira.spring.io/browse/DATAJPA-765) - Upgrade to Querydsl 4.
 - [~~DATAJPA-808~~](https://jira.spring.io/browse/DATAJPA-808) - JPA 2.1 `AttributeConverter` implementation for `ZoneId`.
 
+#### RC1
+- [~~DATAJPA-218~~](https://jira.spring.io/browse/DATAJPA-218) - Support for Query by Example.
+- [~~DATAJPA-871~~](https://jira.spring.io/browse/DATAJPA-871) - Improved support for composed annotations.
+- [~~DATAJPA-867~~](https://jira.spring.io/browse/DATAJPA-867) - Upgrades to latest persistence providers (OpenJPA 2.4.1, Hibernate 4.2.21)
 
 ### Spring Data MongoDB - 1.9
 
@@ -66,6 +81,11 @@ Allow aliasing of Querydsl web bindings.
 - [~~DATAMONGO-1238~~](https://jira.spring.io/browse/DATAMONGO-1238) - Upgrade to Querydsl 4.
 - [~~DATAMONGO-1291~~](https://jira.spring.io/browse/DATAMONGO-1291) - 	
 Allow @Document to be used as meta-annotation.
+
+#### RC1
+- [~~DATAMONGO-1245~~](https://jira.spring.io/browse/DATAMONGO-1245) - Support for Query by Example.
+- [~~DATAMONGO-1373~~](https://jira.spring.io/browse/DATAMONGO-1373) - Improved support for composed annotations.
+- [~~DATAMONGO-1326~~](https://jira.spring.io/browse/DATAMONGO-1326) - Support for `$lookup` in aggregations.
 
 
 ### Spring Data Neo4j - 4.1
@@ -83,11 +103,17 @@ Allow @Document to be used as meta-annotation.
 - [~~DATAGRAPH-700~~](https://jira.spring.io/browse/DATAGRAPH-700) - Support mapping of domain entities, maps and collections in @QueryResults.
 - [~~DATAGRAPH-810~~](https://jira.spring.io/browse/DATAGRAPH-810) - Upgrade Neo4j to 2.3.2.
 
+#### RC1
+- [~~DATAGRAPH-835~~](https://jira.spring.io/browse/DATAGRAPH-835) - Upgrade to Neo4j OGM 2.0 M3.
+
 
 ### Spring Data Solr - 2.0
 
 #### M1
 - [~~DATASOLR-232~~](https://jira.spring.io/browse/DATASOLR-232), [~~DATASOLR-228~~](https://jira.spring.io/browse/DATASOLR-228) - Upgrade to Solr 5.
+
+#### RC1
+- [~~DATASOLR-280~~](https://jira.spring.io/browse/DATASOLR-280) - Maintain sort order of facet fields.
 
 ### Spring Data Elasticsearch - 2.0
 
@@ -100,12 +126,15 @@ Allow @Document to be used as meta-annotation.
 - [~~DATAES-211~~](https://jira.spring.io/browse/DATAES-211) - Path-configuration fails to load configs from inside jars.
 - [~~DATAES-236~~](https://jira.spring.io/browse/DATAES-236) - Clear the search contexts associated with specified scroll id.
 - [~~DATAES-188~~](https://jira.spring.io/browse/DATAES-188) - Source filtering feature implementation.
+- [~~DATAES-241~~](https://jira.spring.io/browse/DATAES-241) - Remove dependency to commons-collections.
 
 ### Spring Data Couchbase - 2.1
 
 #### M1
 - Re-integrate Spring Data Couchbase 2.x into the release train.
 
+#### RC1
+- [~~DATACOUCH-215~~](https://jira.spring.io/browse/DATACOUCH-215) - Separate configuration for core SDK components and repositories.
 
 ### Spring Data Cassandra - 1.4
 
@@ -115,13 +144,13 @@ Allow @Document to be used as meta-annotation.
 #### M1
 
 - [~~SGF-373~~](https://jira.spring.io/browse/SGF-373) - Included support for GemFire in Spring Session.
-- [SGF-387](https://jira.spring.io/browse/SGF-387) - Support for GemFire 8.2.0 GA.
-- [SGF-429](https://jira.spring.io/browse/SGF-429) - SDG Repository support cleanup.
-- [SGF-432](https://jira.spring.io/browse/SGF-432) - Fixes for proper Index (error) handling.
-- [SGF-439](https://jira.spring.io/browse/SGF-439) - + related JIRAs; Additional support for Durable Clients.
+- [~~SGF-387~~](https://jira.spring.io/browse/SGF-387) - Support for GemFire 8.2.0 GA.
+- [~~SGF-429~~](https://jira.spring.io/browse/SGF-429) - SDG Repository support cleanup.
+- [~~SGF-432~~](https://jira.spring.io/browse/SGF-432) - Fixes for proper Index (error) handling.
+- [~~SGF-439~~](https://jira.spring.io/browse/SGF-439) - + related JIRAs; Additional support for Durable Clients.
 
 #### RC1
-- [SGF-469](https://jira.spring.io/browse/SGF-469) - CDI support for Spring Data Gemfire.
+- [~~SGF-469~~](https://jira.spring.io/browse/SGF-469) - CDI support for Spring Data Gemfire.
 
 
 ### Spring Data Redis - 1.7
@@ -130,10 +159,13 @@ Allow @Document to be used as meta-annotation.
 - [~~DATAREDIS-315~~](https://jira.spring.io/browse/DATAREDIS-315) - Support for Redis Cluster.
 - [~~DATAREDIS-437~~](https://jira.spring.io/browse/DATAREDIS-437) - Upgrade to Jedis 2.8.
 - [~~DATAREDIS-405~~](https://jira.spring.io/browse/DATAREDIS-405) - Deprecate jredis and srp.
-- [~~DATAREDIS-458~~](https://jira.spring.io/browse/DATAREDIS-458) - Upgrade to lettuce 3.4.1.Final.
+- [~~DATAREDIS-458~~](https://jira.spring.io/browse/DATAREDIS-458) - Upgrade to lettuce 3.4.1.
 
 #### RC1
-- [DATAREDIS-425](https://jira.spring.io/browse/DATAREDIS-425) - Support for object mapping and repositories.
+- [~~DATAREDIS-425~~](https://jira.spring.io/browse/DATAREDIS-425) - Support for object mapping and repositories.
+- [~~DATAREDIS-479~~](https://jira.spring.io/browse/DATAREDIS-479) - Upgrade to Jedis 2.8.1.
+- [~~DATAREDIS-476~~](https://jira.spring.io/browse/DATAREDIS-476) - SSL support for LettuceConnectionFactory.
+- [~~DATAREDIS-478~~](https://jira.spring.io/browse/DATAREDIS-478) - Upgrade to lettuce 3.4.2.
 
 ### Spring Data REST - 2.5
 
@@ -142,6 +174,9 @@ Allow @Document to be used as meta-annotation.
 - [~~DATAREST-473~~](https://jira.spring.io/browse/DATAREST-473) - Add option to disable default exposure of public repository interfaces.
 - [~~DATAREST-708~~](https://jira.spring.io/browse/DATAREST-708) - Upgrade to Querydsl 4.
 
+#### RC1
+- [~~DATAREST-775~~](https://jira.spring.io/browse/DATAREST-775) - Support for nested associations.
+- [~~DATAREST-776~~](https://jira.spring.io/browse/DATAREST-776) - Support for lookup types.
 
 ### Spring Data KeyValue - 1.1
 
