@@ -38,7 +38,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Build - 1.8
 
 #### RC1
-- [~~#230––](https://github.com/spring-projects/spring-data-build/issues/230) - Upgrade Spring Framework baseline to 4.2.
+- [~~#230~~](https://github.com/spring-projects/spring-data-build/issues/230) - Upgrade Spring Framework baseline to 4.2.
 
 ### Spring Data Commons - 1.12
 
