@@ -3,7 +3,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * M1 - February 12th, 2016
 * RC1 - March 17th, 2016
 * GA - April 6th, 2016
-* SR1 - tba
+* SR1 - April 6th, 2016
 * SR2 - tba
 * SR3 - tba
 
