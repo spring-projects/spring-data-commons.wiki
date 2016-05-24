@@ -65,10 +65,11 @@ The following tables provide a quick overview over the features available in the
             <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
-            <td rowspan="6"><code>o</code></td>
+            <td><code>+</code></td>
         </tr>
         <tr>
             <th>CRUD implementation</th>
+            <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
@@ -82,6 +83,7 @@ The following tables provide a quick overview over the features available in the
             <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
+            <td><code>+</code></td>
         </tr>
         <tr>
             <th>Pagination support</th>
@@ -90,9 +92,11 @@ The following tables provide a quick overview over the features available in the
             <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>o</code></td>
+            <td><code>o</code></td>
         </tr>
         <tr>
             <th>JavaConfig support</th>
+            <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>+</code></td>
@@ -106,6 +110,7 @@ The following tables provide a quick overview over the features available in the
             <td><code>+</code></td>
             <td><code>+</code></td>
             <td><code>o</code></td>
+            <td><code>+</code></td>
         </tr>
     </tbod>
 </table>
