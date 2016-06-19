@@ -11,6 +11,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - Upgrade to Cassandra 3.0
 - Support Java 8 types (`Optional`, `Stream`), JSR-310 and ThreeTen back-port types for Cassandra.
+- Support Redis Geo commands.
 
 ### Participating modules
 1. [Spring Data Build 1.9](#spring-data-build---19)
@@ -68,11 +69,11 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Cassandra - 1.5
 
 #### M1
-- [~~DATACASS-271~~](https://jira.spring.io/browse/DATACASS-271) - Upgrade to Cassandra 3.0.0.
 - [~~DATACASS-141~~](https://jira.spring.io/browse/DATACASS-141) - Support for enumeration mapping.
-- [~~DATACASS-247~~](https://jira.spring.io/browse/DATACASS-141) - `Optional<T>` return type for Repositories.
-- [~~DATACASS-297~~](https://jira.spring.io/browse/DATACASS-141) - Add support for streaming queries to select entities.
 - [~~DATACASS-219~~](https://jira.spring.io/browse/DATACASS-219) - On startup CREATE TABLE from entities should only add 'if not exists'.
+- [~~DATACASS-247~~](https://jira.spring.io/browse/DATACASS-141) - `Optional<T>` return type for Repositories.
+- [~~DATACASS-271~~](https://jira.spring.io/browse/DATACASS-271) - Upgrade to Cassandra 3.0.0.
+- [~~DATACASS-297~~](https://jira.spring.io/browse/DATACASS-141) - Add support for streaming queries to select entities.
 
 
 
@@ -85,6 +86,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Redis - 1.8
 
 #### M1
+- [~~DATAREDIS-438~~](https://jira.spring.io/browse/DATAREDIS-438) - Add support for geo commands.
 
 ### Spring Data REST - 2.6
 
