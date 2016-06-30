@@ -81,6 +81,10 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
+- [~~SGF-492~~](https://jira.spring.io/browse/SGF-492) - Enhanced Java-based configuration support.
+- [~~SGF-496~~](https://jira.spring.io/browse/SGF-499) - Upgrade to GemFire 8.2.1.
+- [~~SGF-499~~](https://jira.spring.io/browse/SGF-499) - Destroy Pools before Client Regions.
+- [~~SGF-504~~](https://jira.spring.io/browse/SGF-504) - Support for multiple SD modules on classpath.
 
 
 ### Spring Data Redis - 1.8
