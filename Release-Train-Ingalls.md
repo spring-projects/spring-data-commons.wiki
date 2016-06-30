@@ -9,7 +9,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
+- Use of Method Handles for property access
 - Upgrade to Cassandra 3.0
+- Support for declarative query methods for Cassandra repositories.
 - Support Java 8 types (`Optional`, `Stream`), JSR-310 and ThreeTen back-port types for Cassandra.
 - Support Redis Geo commands.
 
@@ -36,6 +38,8 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Commons - 1.13
 
 #### M1
+- [~~DATACMNS-743~~](https://jira.spring.io/browse/DATACMNS-743) - Optimizations in TypeDiscoverer getProperty(…) in case if invalid property names
+- [~~DATACMNS-809~~](https://jira.spring.io/browse/DATACMNS-809) - Investigate use of method handles for property access.
 
 ### Spring Data JPA - 1.11
 
@@ -69,10 +73,12 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Cassandra - 1.5
 
 #### M1
+- [~~DATACASS-7~~](https://jira.spring.io/browse/DATACASS-7) - Support for declarative query methods.
 - [~~DATACASS-141~~](https://jira.spring.io/browse/DATACASS-141) - Support for enumeration mapping.
 - [~~DATACASS-219~~](https://jira.spring.io/browse/DATACASS-219) - On startup CREATE TABLE from entities should only add 'if not exists'.
 - [~~DATACASS-247~~](https://jira.spring.io/browse/DATACASS-141) - `Optional<T>` return type for Repositories.
 - [~~DATACASS-271~~](https://jira.spring.io/browse/DATACASS-271) - Upgrade to Cassandra 3.0.0.
+- [~~DATACASS-296~~](https://jira.spring.io/browse/DATACASS-296) - Use CustomConversions for JSR-310, Joda and ThreeTen Backport types.
 - [~~DATACASS-297~~](https://jira.spring.io/browse/DATACASS-141) - Add support for streaming queries to select entities.
 
 
@@ -91,6 +97,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 - [~~DATAREDIS-438~~](https://jira.spring.io/browse/DATAREDIS-438) - Add support for geo commands.
+- [~~DATAREDIS-471~~](https://jira.spring.io/browse/DATAREDIS-471) - Incremental updates for Redis KeyValue Template.
 
 ### Spring Data REST - 2.6
 
