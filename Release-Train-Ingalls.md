@@ -38,8 +38,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Commons - 1.13
 
 #### M1
-- [~~DATACMNS-743~~](https://jira.spring.io/browse/DATACMNS-743) - Optimizations in TypeDiscoverer getProperty(…) in case if invalid property names
-- [~~DATACMNS-809~~](https://jira.spring.io/browse/DATACMNS-809) - Investigate use of method handles for property access.
+- [~~DATACMNS-809~~](https://jira.spring.io/browse/DATACMNS-809) - `PropertyAccessor` implementation based on method handles.
 
 ### Spring Data JPA - 1.11
 
