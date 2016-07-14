@@ -1,6 +1,6 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data [Ingalls](https://en.wikipedia.org/wiki/Daniel_Henry_Holmes_Ingalls,_Jr.) release train that will *not* be back-ported into [Hopper](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Hopper) service releases.
 
-* M1 - tba
+* M1 - CW 30, tbc
 * RC1 - tba
 * GA - tba
 * SR1 - tba
@@ -14,6 +14,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - Support for declarative query methods for Cassandra repositories.
 - Support Java 8 types (`Optional`, `Stream`), JSR-310 and ThreeTen back-port types for Cassandra.
 - Support Redis Geo commands.
+- Any-match mode for query-by-example.
 
 ### Participating modules
 1. [Spring Data Build 1.9](#spring-data-build---19)
@@ -39,10 +40,13 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 - [~~DATACMNS-809~~](https://jira.spring.io/browse/DATACMNS-809) - `PropertyAccessor` implementation based on method handles.
+- [~~DATACMNS-879~~](https://jira.spring.io/browse/DATACMNS-879) - Any-match mode for query-by-example.
 
 ### Spring Data JPA - 1.11
 
 #### M1
+
+- [~~DATAJPA-923~~](https://jira.spring.io/browse/DATAJPA-923) - Any-match mode for query-by-example.
 
 ### Spring Data MongoDB - 1.10
 
