@@ -9,12 +9,13 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
-- Use of Method Handles for property access
-- Upgrade to Cassandra 3.0
+- Use of method handles for property access in conversion subsystem (Commons, MongoDB).
+- Upgrade to Cassandra 3.0.
 - Support for declarative query methods for Cassandra repositories.
 - Support Java 8 types (`Optional`, `Stream`), JSR-310 and ThreeTen back-port types for Cassandra.
-- Support Redis Geo commands.
+- Support for Redis geo commands.
 - Any-match mode for query-by-example.
+- Support for XML and JSON based projections for REST payloads (Commons)
 
 ### Participating modules
 1. [Spring Data Build 1.9](#spring-data-build---19)
@@ -41,6 +42,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [~~DATACMNS-809~~](https://jira.spring.io/browse/DATACMNS-809) - `PropertyAccessor` implementation based on method handles.
 - [~~DATACMNS-879~~](https://jira.spring.io/browse/DATACMNS-879) - Any-match mode for query-by-example.
+- [~~DATACMNS-885~~](https://jira.spring.io/browse/DATACMNS-885) - Support for XML and JSON based projections for REST requests.
 
 ### Spring Data JPA - 1.11
 
@@ -51,7 +53,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data MongoDB - 1.10
 
 #### M1
-
+- [~~DATAMONGO-1459~~](https://jira.spring.io/browse/DATAMONGO-1459) - Any-match mode for query-by-example.
 
 ### Spring Data Neo4j - 4.2
 
@@ -78,18 +80,16 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [~~DATACASS-7~~](https://jira.spring.io/browse/DATACASS-7) - Support for declarative query methods.
 - [~~DATACASS-141~~](https://jira.spring.io/browse/DATACASS-141) - Support for enumeration mapping.
-- [~~DATACASS-219~~](https://jira.spring.io/browse/DATACASS-219) - On startup CREATE TABLE from entities should only add 'if not exists'.
-- [~~DATACASS-247~~](https://jira.spring.io/browse/DATACASS-141) - `Optional<T>` return type for Repositories.
+- [~~DATACASS-219~~](https://jira.spring.io/browse/DATACASS-219) - On startup `CREATE TABLE` from entities should only add `if not exists`.
+- [~~DATACASS-247~~](https://jira.spring.io/browse/DATACASS-141) - `Optional<T>` return type for repositories.
 - [~~DATACASS-271~~](https://jira.spring.io/browse/DATACASS-271) - Upgrade to Cassandra 3.0.0.
-- [~~DATACASS-296~~](https://jira.spring.io/browse/DATACASS-296) - Use CustomConversions for JSR-310, Joda and ThreeTen Backport types.
+- [~~DATACASS-296~~](https://jira.spring.io/browse/DATACASS-296) - Use CustomConversions for JSR-310, JodaTime and ThreeTen Backport types.
 - [~~DATACASS-297~~](https://jira.spring.io/browse/DATACASS-141) - Add support for streaming queries to select entities.
-
 
 
 ### Spring Data Gemfire - 1.9
 
 #### M1
-
 - [~~SGF-492~~](https://jira.spring.io/browse/SGF-492) - Enhanced Java-based configuration support.
 - [~~SGF-496~~](https://jira.spring.io/browse/SGF-499) - Upgrade to GemFire 8.2.1.
 - [~~SGF-499~~](https://jira.spring.io/browse/SGF-499) - Destroy Pools before Client Regions.
