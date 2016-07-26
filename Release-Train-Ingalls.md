@@ -63,6 +63,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1271~~](https://jira.spring.io/browse/DATAMONGO-1271) - Support for lifecycle events when loading DBRefs.
 - [~~DATAMONGO-1424~~](https://jira.spring.io/browse/DATAMONGO-1424) - Support for "notLike" keyword in derived queries.
 - [~~DATAMONGO-1391~~](https://jira.spring.io/browse/DATAMONGO-1391) - Support for MongoDB 3.2 `$unwind` in aggregations.
+- [~~DATAMONGO-1194~~](https://jira.spring.io/browse/DATAMONGO-1194) - Improved resolution of `DBRef`s in `List`s and `Map`s.
 
 ### Spring Data Neo4j - 4.2
 
