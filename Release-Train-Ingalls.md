@@ -78,6 +78,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 - [~~DATASOLR-173~~](https://jira.spring.io/browse/DATASOLR-173) - Allow registration of custom converters with multicore support enabled.
+- [~~DATASOLR-313~~](https://jira.spring.io/browse/DATASOLR-313) - Use native Solr Schema API.
 
 
 ### Spring Data Elasticsearch - 2.1
@@ -89,7 +90,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Couchbase - 2.2
 
 #### M1
-
+- [~~DATACOUCH-228~~](https://jira.spring.io/browse/DATACOUCH-228) - Improve performance using asynchronous API for view querying.
 
 ### Spring Data Cassandra - 1.5
 
@@ -117,6 +118,9 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [~~DATAREDIS-438~~](https://jira.spring.io/browse/DATAREDIS-438) - Add support for geo commands.
 - [~~DATAREDIS-471~~](https://jira.spring.io/browse/DATAREDIS-471) - Incremental updates for Redis KeyValue Template.
+- [~~DATAREDIS-503~~](https://jira.spring.io/browse/DATAREDIS-503) - Add HashMapper implementation based on MappingRedisConverter.
+- [~~DATAREDIS-523~~](https://jira.spring.io/browse/DATAREDIS-523) - Read back TTL into property.
+
 
 ### Spring Data REST - 2.6
 
