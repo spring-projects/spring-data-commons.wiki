@@ -73,6 +73,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAGRAPH-887~~](https://jira.spring.io/browse/DATAGRAPH-887) - Support sorting in derived query methods.
 - [~~DATAGRAPH-744~~](https://jira.spring.io/browse/DATAGRAPH-744) - Support a depth param on derived query methods.
 - [~~DATAGRAPH-653~~](https://jira.spring.io/browse/DATAGRAPH-653) - Support paging and sorting for custom queries.
+- [~~DATAGRAPH-872~~](https://jira.spring.io/browse/DATAGRAPH-872) - Better compliance with Spring's Transaction Manager.
 
 
 ### Spring Data Solr - 2.1
