@@ -54,20 +54,36 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 - [~~DATAMONGO-1459~~](https://jira.spring.io/browse/DATAMONGO-1459) - Any-match mode for query-by-example.
+- [~~DATAMONGO-1431~~](https://jira.spring.io/browse/DATAMONGO-1431) - Added `MongoOperations.stream(…)` with explicit collection name.
+- [~~DATAMONGO-1463~~](https://jira.spring.io/browse/DATAMONGO-1463) - Upgraded to MongoDB Java driver 2.14.3.
+- [~~DATAMONGO-1455~~](https://jira.spring.io/browse/DATAMONGO-1455), [~~DATAMONGO-1456~~](https://jira.spring.io/browse/DATAMONGO-1456) - Support for `$caseSensitive` and `$diacriticInsensivity` in text search.
+- [~~DATAMONGO-832~~](https://jira.spring.io/browse/DATAMONGO-832) - Support for `$slice` in `Update.push(…)`.
+- [~~DATAMONGO-1457~~](https://jira.spring.io/browse/DATAMONGO-1457) - Add support for `$slice` in projection stage of aggregation.
+- [~~DATAMONGO-1418~~](https://jira.spring.io/browse/DATAMONGO-1418) - Add support for `$out` operand for aggregations.
+- [~~DATAMONGO-1271~~](https://jira.spring.io/browse/DATAMONGO-1271) - Support for lifecycle events when loading DBRefs.
+- [~~DATAMONGO-1424~~](https://jira.spring.io/browse/DATAMONGO-1424) - Support for "notLike" keyword in derived queries.
+- [~~DATAMONGO-1391~~](https://jira.spring.io/browse/DATAMONGO-1391) - Support for MongoDB 3.2 `$unwind` in aggregations.
 
 ### Spring Data Neo4j - 4.2
 
 #### M1
+- [~~DATAGRAPH-882~~](https://jira.spring.io/browse/DATAGRAPH-882) - Upgrade Neo4j to 2.3.5.
+- [~~DATAGRAPH-889~~](https://jira.spring.io/browse/DATAGRAPH-889) - Upgrade to Neo4j OGM 2.0.4.
+- [~~DATAGRAPH-887~~](https://jira.spring.io/browse/DATAGRAPH-887) - Support sorting in derived query methods.
+- [~~DATAGRAPH-744~~](https://jira.spring.io/browse/DATAGRAPH-744) - Support a depth param on derived query methods.
+- [~~DATAGRAPH-653~~](https://jira.spring.io/browse/DATAGRAPH-653) - Support paging and sorting for custom queries.
 
 
 ### Spring Data Solr - 2.1
 
 #### M1
+- [~~DATASOLR-173~~](https://jira.spring.io/browse/DATASOLR-173) - Allow registration of custom converters with multicore support enabled.
 
 
 ### Spring Data Elasticsearch - 2.1
 
 #### M1
+- [~~DATAES-262~~](https://jira.spring.io/browse/DATAES-262) - Upgrade Elasticsearch to 2.3.3.
 
 
 ### Spring Data Couchbase - 2.2
@@ -105,7 +121,9 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data REST - 2.6
 
 #### M1
-
+- [~~DATAREST-848~~](https://jira.spring.io/browse/DATAREST-848) - Upgrade to the latest HAL browser.
+- [~~DATAREST-837~~](https://jira.spring.io/browse/DATAREST-837) - Move `ResourceProcessor` invoking infrastructure to Spring HATEOAS.
+- [~~DATAREST-840~~](https://jira.spring.io/browse/DATAREST-840) - Make sure Jackson HandlerInstantiator can use Spring dependency injection
 ### Spring Data KeyValue - 1.2
 
 #### M1
