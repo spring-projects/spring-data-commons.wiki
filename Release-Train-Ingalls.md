@@ -1,6 +1,6 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data [Ingalls](https://en.wikipedia.org/wiki/Daniel_Henry_Holmes_Ingalls,_Jr.) release train that will *not* be back-ported into [Hopper](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Hopper) service releases.
 
-* M1 - CW 30, tbc
+* M1 - July, 27th 2016
 * RC1 - tba
 * GA - tba
 * SR1 - tba
@@ -130,7 +130,8 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [~~DATAREST-848~~](https://jira.spring.io/browse/DATAREST-848) - Upgrade to the latest HAL browser.
 - [~~DATAREST-837~~](https://jira.spring.io/browse/DATAREST-837) - Move `ResourceProcessor` invoking infrastructure to Spring HATEOAS.
-- [~~DATAREST-840~~](https://jira.spring.io/browse/DATAREST-840) - Make sure Jackson HandlerInstantiator can use Spring dependency injection
+- [~~DATAREST-840~~](https://jira.spring.io/browse/DATAREST-840) - Make sure Jackson `HandlerInstantiator` can use Spring dependency injection.
+
 ### Spring Data KeyValue - 1.2
 
 #### M1
