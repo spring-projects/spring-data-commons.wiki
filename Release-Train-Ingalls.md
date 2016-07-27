@@ -11,7 +11,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - Use of method handles for property access in conversion subsystem (Commons, MongoDB).
 - Upgrade to Cassandra 3.0.
-- Support for declarative query methods for Cassandra repositories.
+- Support for query derivation on Cassandra repository query methods.
 - Support Java 8 types (`Optional`, `Stream`), JSR-310 and ThreeTen back-port types for Cassandra.
 - Support for Redis geo commands.
 - Any-match mode for query-by-example.
@@ -97,11 +97,12 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Cassandra - 1.5
 
 #### M1
-- [~~DATACASS-7~~](https://jira.spring.io/browse/DATACASS-7) - Support for declarative query methods.
+- [~~DATACASS-7~~](https://jira.spring.io/browse/DATACASS-7) - Support for query derivation on Cassandra repository query methods.
 - [~~DATACASS-141~~](https://jira.spring.io/browse/DATACASS-141) - Support for enumeration mapping.
 - [~~DATACASS-219~~](https://jira.spring.io/browse/DATACASS-219) - On startup `CREATE TABLE` from entities should only add `if not exists`.
 - [~~DATACASS-247~~](https://jira.spring.io/browse/DATACASS-141) - `Optional<T>` return type for repositories.
-- [~~DATACASS-271~~](https://jira.spring.io/browse/DATACASS-271) - Upgrade to Cassandra 3.0.0.
+- [~~DATACASS-271~~](https://jira.spring.io/browse/DATACASS-271) - Upgrade Cassandra Java driver to 3.0.
+- [~~DATACASS-288~~](https://jira.spring.io/browse/DATACASS-288) - Add support for Cassandra batch operations.
 - [~~DATACASS-296~~](https://jira.spring.io/browse/DATACASS-296) - Use CustomConversions for JSR-310, JodaTime and ThreeTen Backport types.
 - [~~DATACASS-297~~](https://jira.spring.io/browse/DATACASS-141) - Add support for streaming queries to select entities.
 
