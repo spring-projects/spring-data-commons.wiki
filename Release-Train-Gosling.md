@@ -6,7 +6,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * SR1 - November 15th, 2015
 * SR2 - December 18th, 2015
 * SR4 - February 15th, 2016
-* SR5 - TBA (prior to Spring Boot 1.3.8)
+* SR5 - September 20th, 2016 (final SR)
 
 ### Core themes
 
