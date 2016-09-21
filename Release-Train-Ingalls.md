@@ -1,8 +1,8 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data [Ingalls](https://en.wikipedia.org/wiki/Daniel_Henry_Holmes_Ingalls,_Jr.) release train that will *not* be back-ported into [Hopper](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Hopper) service releases.
 
 * M1 - July, 27th 2016
-* RC1 - tba
-* GA - tba
+* RC1 - November, 28th 2016
+* GA - December, 12th 2016
 * SR1 - tba
 * SR2 - tba
 * SR3 - tba
