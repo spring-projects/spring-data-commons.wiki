@@ -26,7 +26,7 @@ This page contains a list of the most significant features and bugfixes implemen
 6. [Spring Data Solr 2.1](#spring-data-solr---21)
 7. [Spring Data Elasticsearch 2.1](#spring-data-elasticsearch---21)
 8. [Spring Data Couchbase 2.2](#spring-data-couchbase---22)
-9. [Spring Data Cassandra 1.5](#spring-data-cassandra---15)
+9. [Spring Data for Apache Cassandra 1.5](#spring-data-cassandra---15)
 10. [Spring Data Gemfire 1.9](#spring-data-gemfire---19)
 11. [Spring Data Redis 1.8](#spring-data-redis---18)
 12. [Spring Data REST 2.6](#spring-data-rest---26)
@@ -94,7 +94,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [~~DATACOUCH-228~~](https://jira.spring.io/browse/DATACOUCH-228) - Improve performance using asynchronous API for view querying.
 
-### Spring Data Cassandra - 1.5
+### Spring Data for Apache Cassandra - 1.5
 
 #### M1
 - [~~DATACASS-7~~](https://jira.spring.io/browse/DATACASS-7) - Support for query derivation on Cassandra repository query methods.
