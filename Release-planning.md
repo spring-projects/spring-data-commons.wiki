@@ -1,18 +1,29 @@
-[Calendar](https://www.google.com/calendar/ical/pivotal.io_sq9g8olb883j075fug3runjttc%40group.calendar.google.com/public/basic.ics) - Probably most up to date.
+[Calendar](https://spring-calendar.cfapps.io) - Probably most up to date.
 
 ## Upcoming
-* Dec, 12 2016 - [Ingalls GA](Release-Train-Ingalls)
-* Nov, 28 2016 - Ingalls RC1 
-* Jul, 27th 2016 - Ingalls M1
-* Apr, 4 2016 - [Hopper GA](Release-Train-Hopper)
-* Mar, 18  2016 - Hopper RC1
-* Feb, 12 2016 - Hopper M1
-* Sep, 2015 - [Gosling GA](Release-Train-Gosling)
-* Aug, 2015 - Gosling RC1
-* Jul, 2015 - Fowler SR2
+
+* Mar, 20th 2017 - Kay RC1
+* Jan, 4th 2017 - Kay M2
+* Dec, 12th 2016 - [Ingalls GA](Release-Train-Ingalls)
+* Nov, 28th 2016 - Ingalls RC1 
+* Nov, 11th 2016 - Kay M1
+* Nov, 2nd 2016 - Hopper SR5
 
 ## Released
 
+* Sep, 2016 - Hopper SR4
+* Sep, 2016 - Gosling SR6
+* Sep, 2016 - Gosling SR5
+* Jul, 2016 - Ingalls M1
+* Apr, 4 2016 - [Hopper GA](Release-Train-Hopper)
+* Mar, 18  2016 - Hopper RC1
+* Feb, 2016 - Gosling SR4
+* Feb, 2016 - Hopper M1
+* Dec, 2015 - Gosling SR2
+* Nov, 2015 - Gosling SR1
+* Sep, 2015 - [Gosling GA](Release-Train-Gosling)
+* Aug, 2015 - Gosling RC1
+* Jul, 2015 - Fowler SR2
 * Jul, 2015 - Evans SR3
 * Jul, 2015 - Dijkstra SR6
 * Jun, 2015 - Fowler SR1
