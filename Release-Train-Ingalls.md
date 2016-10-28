@@ -16,6 +16,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - Support for Redis geo commands.
 - Any-match mode for query-by-example.
 - Support for XML and JSON based projections for REST payloads (Commons)
+- CORS support for Spring Data REST
 
 ### Participating modules
 1. [Spring Data Build 1.9](#spring-data-build---19)
@@ -131,6 +132,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAREST-848~~](https://jira.spring.io/browse/DATAREST-848) - Upgrade to the latest HAL browser.
 - [~~DATAREST-837~~](https://jira.spring.io/browse/DATAREST-837) - Move `ResourceProcessor` invoking infrastructure to Spring HATEOAS.
 - [~~DATAREST-840~~](https://jira.spring.io/browse/DATAREST-840) - Make sure Jackson `HandlerInstantiator` can use Spring dependency injection.
+
+#### RC1
+- [~~DATAREST-573~~](https://jira.spring.io/browse/DATAREST-573) - Support for CORS configuration.
 
 ### Spring Data KeyValue - 1.2
 
