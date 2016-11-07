@@ -25,7 +25,7 @@ This page contains a list of the most significant features and bugfixes implemen
 6. [Spring Data Solr 3.0](#spring-data-solr---30)
 7. [Spring Data Elasticsearch 3.0](#spring-data-elasticsearch---30)
 8. [Spring Data Couchbase 3.0](#spring-data-couchbase---30)
-9. [Spring Data for Apache Cassandra 2.0](#spring-data-cassandra---20)
+9. [Spring Data for Apache Cassandra 2.0](#spring-data-for-apache-cassandra---20)
 10. [Spring Data Gemfire 2.0](#spring-data-gemfire---20)
 11. [Spring Data Redis 2.0](#spring-data-redis---20)
 12. [Spring Data REST 3.0](#spring-data-rest---30)
