@@ -13,7 +13,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - Reactive support for MongoDB, Redis and Apache Cassandra.
 - Upgrade to Java 8 API.
 - Migrate to MongoDB Document API.
-- Remove spr and JRedis drivers in Spring Data Redis.
+- Remove Support for SRP and JRedis drivers in Spring Data Redis.
 - Revised blocking and asynchronous Template API for Apache Cassandra.
 
 ### Participating modules
