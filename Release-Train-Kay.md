@@ -41,7 +41,6 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 - [~~DATACMNS-836~~](https://jira.spring.io/browse/DATACMNS-836) - Add components to support reactive repositories.
-requests.
 
 
 ### Spring Data JPA - 2.0
@@ -52,7 +51,7 @@ requests.
 ### Spring Data MongoDB - 2.0
 
 #### M1
-- [~~DATAMONGO-1176~~](https://jira.spring.io/browse/DATAMONGO-1176) - Use org.bson types instead of com.mongodb. 
+- [~~DATAMONGO-1176~~](https://jira.spring.io/browse/DATAMONGO-1176) - Use `org.bson` types instead of `com.mongodb`. 
 - [~~DATAMONGO-1444~~](https://jira.spring.io/browse/DATAMONGO-1444) - Reactive support in Spring Data MongoDB.
 
 
@@ -92,7 +91,7 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 ### Spring Data Redis - 2.0
 
 #### M1
-- [~~DATAREDIS-525~~](https://jira.spring.io/browse/DATAREDIS-525) - Add support for reactive RedisConnection and RedisOperations.
+- [~~DATAREDIS-525~~](https://jira.spring.io/browse/DATAREDIS-525) - Add support for reactive `RedisConnection` and `RedisOperations`.
 - [~~DATAREDIS-567~~](https://jira.spring.io/browse/DATAREDIS-???) - Remove Support for SRP and JRedis.
 
 
