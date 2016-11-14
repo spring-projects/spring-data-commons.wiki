@@ -1,6 +1,6 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data [Kay](https://en.wikipedia.org/wiki/Alan_Kay) release train that will *not* be back-ported into [Ingalls](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ingalls) service releases.
 
-* M1 - November, 11th 2016
+* M1 - November, 18th 2016
 * M2 - January, 4th 2017
 * RC1 - March, 20th 2017
 * GA - tba
