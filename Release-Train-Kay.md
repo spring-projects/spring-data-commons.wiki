@@ -53,6 +53,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [~~DATAMONGO-1176~~](https://jira.spring.io/browse/DATAMONGO-1176) - Use `org.bson` types instead of `com.mongodb`. 
 - [~~DATAMONGO-1444~~](https://jira.spring.io/browse/DATAMONGO-1444) - Reactive support in Spring Data MongoDB.
+- [~~DATAMONGO-1509~~](https://jira.spring.io/browse/DATAMONGO-1509) - Write type hint as last element of a Document.
 
 
 ### Spring Data Neo4j - 5.0
