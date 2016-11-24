@@ -6,7 +6,9 @@ This page contains a list of the most significant features and bugfixes implemen
 * SR1 - April 6th, 2016
 * SR2 - June 15th, 2016
 * SR3 - September 20th, 2016
-* SR4 - TBA
+* SR4 - September 29th, 2016
+* SR5 - November 03th, 2016
+* SR6 - tba.
 
 ### Core themes
 
