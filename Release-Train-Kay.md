@@ -11,7 +11,8 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Core themes
 
 - Reactive support for MongoDB, Redis and Apache Cassandra.
-- Upgrade to Java 8 API.
+- Upgrade to Java 8.
+- Upgrade to Spring Framework 5.
 - Migrate to MongoDB Document API.
 - Remove Support for SRP and JRedis drivers in Spring Data Redis.
 - Revised blocking and asynchronous Template API for Apache Cassandra.
