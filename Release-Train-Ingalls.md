@@ -125,6 +125,10 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAREDIS-503~~](https://jira.spring.io/browse/DATAREDIS-503) - Add HashMapper implementation based on MappingRedisConverter.
 - [~~DATAREDIS-523~~](https://jira.spring.io/browse/DATAREDIS-523) - Read back TTL into property.
 
+#### RC1
+
+- [~~DATAREDIS-528~~](https://jira.spring.io/browse/DATAREDIS-528) - Upgrade to Lettuce 4.2.
+- [~~DATAREDIS-533~~](https://jira.spring.io/browse/DATAREDIS-533) - Add support for geoindex query methods.
 
 ### Spring Data REST - 2.6
 
