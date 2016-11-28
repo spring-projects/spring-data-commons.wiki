@@ -120,8 +120,8 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~SGF-528~~](https://jira.spring.io/browse/SGF-528) - Enables specific, named Regions to be used in Spring's Cache Abstraction.
 - [~~SGF-534~~](https://jira.spring.io/browse/SGF-534) - Fixes GemfireRepository.findAll(:Sort) queries to be unique.
 - [~~SGF-535~~](https://jira.spring.io/browse/SGF-535) - Support SpEL and property placeholders in Pool 'locators/servers' attributes.
-- [~~SGF-539~~](https://jira.spring.io/browse/SGF-539) - GemfireCache.evict(key) calls Region.remove(key) to avoid EntryNotFoundException.
-- [~~SGF-555~~](https://jira.spring.io/browse/SGF-555) - Fixes RegionNotFoundException with Repository queries on client Regions associated with a Pool targeting server groups.
+- [~~SGF-539~~](https://jira.spring.io/browse/SGF-539) - Cache.evict(key) calls Region.remove(key) to avoid EntryNotFoundException.
+- [~~SGF-555~~](https://jira.spring.io/browse/SGF-555) - Fixes RegionNotFoundException with Repository queries on client Regions associated with a Pool targeting a specific server group.
 - [~~SGF-570~~](https://jira.spring.io/browse/SGF-570) - Decouples the GatewaySenders/Receivers lifecycle from the Spring container.
 
 
