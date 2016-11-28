@@ -116,6 +116,14 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~SGF-499~~](https://jira.spring.io/browse/SGF-499) - Destroy Pools before Client Regions.
 - [~~SGF-504~~](https://jira.spring.io/browse/SGF-504) - Support for multiple SD modules on classpath.
 
+#### RC1
+- [~~SGF-528~~](https://jira.spring.io/browse/SGF-528) - Enables specific, named Regions to be used in Spring's Cache Abstraction.
+- [~~SGF-534~~](https://jira.spring.io/browse/SGF-534) - Fixes GemfireRepository.findAll(:Sort) queries to be unique.
+- [~~SGF-535~~](https://jira.spring.io/browse/SGF-535) - Supports both SpEL and property placeholders in Pool 'locators/servers' attributes.
+- [~~SGF-539~~](https://jira.spring.io/browse/SGF-539) - Changes GemfireCache.evict(key) to call Region.remove(key) in order to avoid EntryNotFoundException.
+- [~~SGF-555~~](https://jira.spring.io/browse/SGF-555) - Fixes Repository queries on client Regions associated with a Pool targeting server groups.
+- [~~SGF-570~~](https://jira.spring.io/browse/SGF-570) - Decouples the GatewaySenders/Receivers lifecycle from the Spring container.
+
 
 ### Spring Data Redis - 1.8
 
