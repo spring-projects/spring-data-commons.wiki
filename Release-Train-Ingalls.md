@@ -45,11 +45,20 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-879~~](https://jira.spring.io/browse/DATACMNS-879) - Any-match mode for query-by-example.
 - [~~DATACMNS-885~~](https://jira.spring.io/browse/DATACMNS-885) - Support for XML and JSON based projections for REST requests.
 
+#### RC1
+
+- [~~DATACMNS-928~~](https://jira.spring.io/browse/DATACMNS-928) - Support to easily expose domain events as Spring application events from aggregate roots.
+- [~~DATACMNS-875~~](https://jira.spring.io/browse/DATACMNS-875) - Support for exists projection from derived query methods.
+
 ### Spring Data JPA - 1.11
 
 #### M1
 
 - [~~DATAJPA-923~~](https://jira.spring.io/browse/DATAJPA-923) - Any-match mode for query-by-example.
+
+#### RC1
+
+- [~~DATAJPA-920~~](https://jira.spring.io/browse/DATAJPA-920) - Add support for exists projection on query methods.
 
 ### Spring Data MongoDB - 1.10
 
@@ -65,6 +74,11 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1424~~](https://jira.spring.io/browse/DATAMONGO-1424) - Support for "notLike" keyword in derived queries.
 - [~~DATAMONGO-1391~~](https://jira.spring.io/browse/DATAMONGO-1391) - Support for MongoDB 3.2 `$unwind` in aggregations.
 - [~~DATAMONGO-1194~~](https://jira.spring.io/browse/DATAMONGO-1194) - Improved resolution of `DBRef`s in `List`s and `Map`s.
+
+#### RC1
+
+- [~~DATAMONGO-1454~~](https://jira.spring.io/browse/DATAMONGO-1454) - Support for exists projection on query methods.
+- [~~DATAMONGO-1539~~](https://jira.spring.io/browse/DATAMONGO-1539) - Add `@CountQuery` and `@DeleteQuery` to ease manual declaration of count and delete queries.
 
 ### Spring Data Neo4j - 4.2
 
@@ -107,6 +121,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACASS-296~~](https://jira.spring.io/browse/DATACASS-296) - Use CustomConversions for JSR-310, JodaTime and ThreeTen Backport types.
 - [~~DATACASS-297~~](https://jira.spring.io/browse/DATACASS-141) - Add support for streaming queries to select entities.
 
+#### RC1
+
+- [~~DATACASS-359~~](https://jira.spring.io/browse/DATACASS-359) - Support for DTO projections on repository query methods.
 
 ### Spring Data Gemfire - 1.9
 
