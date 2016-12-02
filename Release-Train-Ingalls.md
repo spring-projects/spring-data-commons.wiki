@@ -17,6 +17,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - Any-match mode for query-by-example.
 - Support for XML and JSON based projections for REST payloads (Commons)
 - CORS support for Spring Data REST
+- Add MongoDB Aggregation Framework operators for array, arithmetic, date and set operations.
 
 ### Participating modules
 1. [Spring Data Build 1.9](#spring-data-build---19)
@@ -78,6 +79,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### RC1
 
 - [~~DATAMONGO-1454~~](https://jira.spring.io/browse/DATAMONGO-1454) - Support for exists projection on query methods.
+- [~~DATAMONGO-1536~~](https://jira.spring.io/browse/DATAMONGO-1539) - Add aggregation operators for array, arithmetic, date and set operations.
 - [~~DATAMONGO-1539~~](https://jira.spring.io/browse/DATAMONGO-1539) - Add `@CountQuery` and `@DeleteQuery` to ease manual declaration of count and delete queries.
 
 ### Spring Data Neo4j - 4.2
