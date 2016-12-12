@@ -10,14 +10,14 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Core themes
 
 - Use of method handles for property access in conversion subsystem (Commons, MongoDB).
-- Upgrade to Cassandra 3.0.
-- Support for query derivation on Cassandra repository query methods.
-- Support Java 8 types (`Optional`, `Stream`), JSR-310 and ThreeTen back-port types for Cassandra.
-- Support for Redis geo commands.
 - Any-match mode for query-by-example.
 - Support for XML and JSON based projections for REST payloads (Commons)
 - CORS support for Spring Data REST
 - Add MongoDB Aggregation Framework operators for array, arithmetic, date and set operations.
+- Upgrade to Cassandra 3.0.
+- Support for query derivation on Cassandra repository query methods.
+- Support Java 8 types (`Optional`, `Stream`), JSR-310 and ThreeTen back-port types for Cassandra.
+- Support for Redis geo commands.
 
 ### Participating modules
 1. [Spring Data Build 1.9](#spring-data-build---19)
@@ -50,6 +50,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - [~~DATACMNS-928~~](https://jira.spring.io/browse/DATACMNS-928) - Support to easily expose domain events as Spring application events from aggregate roots.
 - [~~DATACMNS-875~~](https://jira.spring.io/browse/DATACMNS-875) - Support for exists projection from derived query methods.
+- [~~DATACMNS-937~~](https://jira.spring.io/browse/DATACMNS-937), [~~DATACMNS-940~~](https://jira.spring.io/browse/DATACMNS-940) - Support for Javaslang's `Option`, collection and map types on repository query methods.
 
 ### Spring Data JPA - 1.11
 
