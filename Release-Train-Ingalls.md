@@ -10,6 +10,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Core themes
 
 - Use of method handles for property access in conversion subsystem (Commons, MongoDB).
+- Support for Javaslang's `Option`, collection and map types for repository query methods.
 - Any-match mode for query-by-example.
 - Support for XML and JSON based projections for REST payloads (Commons)
 - CORS support for Spring Data REST
