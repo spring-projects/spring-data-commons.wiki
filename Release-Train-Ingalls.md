@@ -62,6 +62,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### RC1
 
 - [~~DATAJPA-920~~](https://jira.spring.io/browse/DATAJPA-920) - Add support for exists projection on query methods.
+- [~~DATAJPA-1023~~](https://jira.spring.io/browse/DATAJPA-1023) - Stream execution now rejects invocation without surrounding transaction.
 
 ### Spring Data MongoDB - 1.10
 
