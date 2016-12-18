@@ -19,6 +19,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - Support for query derivation on Cassandra repository query methods.
 - Support Java 8 types (`Optional`, `Stream`), JSR-310 and ThreeTen back-port types for Cassandra.
 - Support for Redis geo commands.
+- Migration of LDAP Repository support from Spring LDAP into Spring Data LDAP.
 
 ### Participating modules
 1. [Spring Data Build 1.9](#spring-data-build---19)
@@ -35,6 +36,7 @@ This page contains a list of the most significant features and bugfixes implemen
 12. [Spring Data REST 2.6](#spring-data-rest---26)
 13. [Spring Data KeyValue 1.2](#spring-data-keyvalue---12)
 14. [Spring Data Envers 1.1](#spring-data-envers---11)
+15. [Spring Data LDAP 1.0](#spring-data-ldap---10)
 
 ### Spring Data Build - 1.9
 
@@ -179,3 +181,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Envers - 1.1
 
 #### M1
+
+### Spring Data LDAP - 1.0
+
+#### RC1
