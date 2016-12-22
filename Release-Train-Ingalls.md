@@ -9,6 +9,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
+- Upgrade to Spring Framework 4.3 baseline.
 - Use of method handles for property access in conversion subsystem (Commons, MongoDB).
 - Support for Javaslang's `Option`, collection and map types for repository query methods.
 - Any-match mode for query-by-example.
@@ -40,7 +41,10 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Build - 1.9
 
-#### M1
+#### RC1
+- [~~294~~](https://github.com/spring-projects/spring-data-build/issues/294) - Upgrade to Spring 4.3(.5).
+- [~~268~~](https://github.com/spring-projects/spring-data-build/issues/268) - Upgrade to Jackson 2.8.
+- [~~271~~](https://github.com/spring-projects/spring-data-build/issues/271) - Upgrade to Spring HATEOAS 0.22.
 
 ### Spring Data Commons - 1.13
 
