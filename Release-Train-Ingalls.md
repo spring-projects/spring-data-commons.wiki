@@ -1,7 +1,7 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data [Ingalls](https://en.wikipedia.org/wiki/Daniel_Henry_Holmes_Ingalls,_Jr.) release train that will *not* be back-ported into [Hopper](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Hopper) service releases.
 
 * M1 - July, 27th 2016
-* RC1 - December, 20th 2016
+* RC1 - December, 21th 2016
 * GA - January, 16th 2016
 * SR1 - tba
 * SR2 - tba
@@ -155,8 +155,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - [~~DATACASS-359~~](https://jira.spring.io/browse/DATACASS-359) - Support for DTO projections on repository query methods.
 - [~~DATACASS-217~~](https://jira.spring.io/browse/DATACASS-217) - Support for LZ4 compression.
-- [~~DATACASS-172~~](https://jira.spring.io/browse/DATACASS-172) - 	
-Support for User-defined types.
+- [~~DATACASS-172~~](https://jira.spring.io/browse/DATACASS-172) - Support for User-defined types.
 
 ### Spring Data Gemfire - 1.9
 
