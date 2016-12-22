@@ -54,6 +54,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-928~~](https://jira.spring.io/browse/DATACMNS-928) - Support to easily expose domain events as Spring application events from aggregate roots.
 - [~~DATACMNS-875~~](https://jira.spring.io/browse/DATACMNS-875) - Support for exists projection from derived query methods.
 - [~~DATACMNS-937~~](https://jira.spring.io/browse/DATACMNS-937), [~~DATACMNS-940~~](https://jira.spring.io/browse/DATACMNS-940) - Support for Javaslang's `Option`, collection and map types on repository query methods.
+- [~~DATACMNS-951~~](https://jira.spring.io/browse/DATACMNS-951) - Add Converters for JSR-310 `Duration` and `Period`.
+- [~~DATACMNS-959~~](https://jira.spring.io/browse/DATACMNS-959) - Register repository interceptor to allow detecting a surrounding transaction.
+- [~~DATACMNS-941~~](https://jira.spring.io/browse/DATACMNS-941) - Support for downcasts in Querydsl web bindings.
 
 ### Spring Data JPA - 1.11
 
@@ -63,8 +66,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 
-- [~~DATAJPA-920~~](https://jira.spring.io/browse/DATAJPA-920) - Add support for exists projection on query methods.
+- [~~DATAJPA-920~~](https://jira.spring.io/browse/DATAJPA-920) - Support for exists projection on query methods.
 - [~~DATAJPA-1023~~](https://jira.spring.io/browse/DATAJPA-1023) - Stream execution now rejects invocation without surrounding transaction.
+- [~~DATAJPA-1023~~](https://jira.spring.io/browse/DATAJPA-1023) - Reject stream executions if not executed within transaction.
 
 ### Spring Data MongoDB - 1.10
 
@@ -86,6 +90,11 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1454~~](https://jira.spring.io/browse/DATAMONGO-1454) - Support for exists projection on query methods.
 - [~~DATAMONGO-1536~~](https://jira.spring.io/browse/DATAMONGO-1539) - Add aggregation operators for array, arithmetic, date and set operations.
 - [~~DATAMONGO-1539~~](https://jira.spring.io/browse/DATAMONGO-1539) - Add `@CountQuery` and `@DeleteQuery` to ease manual declaration of count and delete queries.
+- [~~DATAMONGO-1467~~](https://jira.spring.io/browse/DATAMONGO-1467) - Support for partial filter expressions on indexes.
+- [~~DATAMONGO-1539~~](https://jira.spring.io/browse/DATAMONGO-1539) - Dedicated annotations for manually declared count and delete queries.
+- [~~DATAMONGO-1470~~](https://jira.spring.io/browse/DATAMONGO-1470) - `AbstractMongoConfiguration` now allows  multiple base package for `@Document` scanning.
+- [~~DATAMONGO-442~~](https://jira.spring.io/browse/DATAMONGO-442) - Username / password authentication support for `MongoLog4jAppender`.
+- [~~DATAMONGO-1141~~](https://jira.spring.io/browse/DATAMONGO-1141) - Add support for `$push`and `$sort` in `Update`.
 
 ### Spring Data Neo4j - 4.2
 
@@ -97,12 +106,18 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAGRAPH-653~~](https://jira.spring.io/browse/DATAGRAPH-653) - Support paging and sorting for custom queries.
 - [~~DATAGRAPH-872~~](https://jira.spring.io/browse/DATAGRAPH-872) - Better compliance with Spring's Transaction Manager.
 
+#### RC1
+- [~~DATAGRAPH-879~~](https://jira.spring.io/browse/DATAGRAPH-879) - Re-add CDI support for repositories.
+- [~~DATAGRAPH-936~~](https://jira.spring.io/browse/DATAGRAPH-936) - Upgrade Neo4j OGM to 2.1.0.
 
 ### Spring Data Solr - 2.1
 
 #### M1
 - [~~DATASOLR-173~~](https://jira.spring.io/browse/DATASOLR-173) - Allow registration of custom converters with multicore support enabled.
 - [~~DATASOLR-313~~](https://jira.spring.io/browse/DATASOLR-313) - Use native Solr Schema API.
+
+#### RC1
+-[~~DATASOLR-137~~](https://jira.spring.io/browse/DATASOLR-137) - Support for spellcheck.
 
 
 ### Spring Data Elasticsearch - 2.1
@@ -116,6 +131,10 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [~~DATACOUCH-228~~](https://jira.spring.io/browse/DATACOUCH-228) - Improve performance using asynchronous API for view querying.
 
+#### RC1
+- [~~DATACOUCH-246~~](https://jira.spring.io/browse/DATACOUCH-246) - Support for projections on repository query methods.
+- [~~DATACOUCH-239~~](https://jira.spring.io/browse/DATACOUCH-239) - Allow configurable expiry in `@Document`.
+
 ### Spring Data for Apache Cassandra - 1.5
 
 #### M1
@@ -124,13 +143,16 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACASS-219~~](https://jira.spring.io/browse/DATACASS-219) - On startup `CREATE TABLE` from entities should only add `if not exists`.
 - [~~DATACASS-247~~](https://jira.spring.io/browse/DATACASS-141) - `Optional<T>` return type for repositories.
 - [~~DATACASS-271~~](https://jira.spring.io/browse/DATACASS-271) - Upgrade Cassandra Java driver to 3.0.
-- [~~DATACASS-288~~](https://jira.spring.io/browse/DATACASS-288) - Add support for Cassandra batch operations.
+- [~~DATACASS-288~~](https://jira.spring.io/browse/DATACASS-288) - Support for Cassandra batch operations.
 - [~~DATACASS-296~~](https://jira.spring.io/browse/DATACASS-296) - Use CustomConversions for JSR-310, JodaTime and ThreeTen Backport types.
-- [~~DATACASS-297~~](https://jira.spring.io/browse/DATACASS-141) - Add support for streaming queries to select entities.
+- [~~DATACASS-297~~](https://jira.spring.io/browse/DATACASS-141) - Support for streaming queries to select entities.
 
 #### RC1
 
 - [~~DATACASS-359~~](https://jira.spring.io/browse/DATACASS-359) - Support for DTO projections on repository query methods.
+- [~~DATACASS-217~~](https://jira.spring.io/browse/DATACASS-217) - Support for LZ4 compression.
+- [~~DATACASS-172~~](https://jira.spring.io/browse/DATACASS-172) - 	
+Support for User-defined types.
 
 ### Spring Data Gemfire - 1.9
 
@@ -147,7 +169,8 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~SGF-539~~](https://jira.spring.io/browse/SGF-539) - Cache.evict(key) calls Region.remove(key) to avoid EntryNotFoundException.
 - [~~SGF-555~~](https://jira.spring.io/browse/SGF-555) - Fixes RegionNotFoundException with Repository queries on client Regions associated with a Pool targeting a specific server group.
 - [~~SGF-570~~](https://jira.spring.io/browse/SGF-570) - Decouples the GatewaySenders/Receivers lifecycle from the Spring container.
-
+- [~~SGF-106~~](https://jira.spring.io/browse/SGF-106) - Support for creating indexes via annotations.
+- [~~SGF-516~~](https://jira.spring.io/browse/SGF-516) - Support for configuring expiration via annotations.
 
 ### Spring Data Redis - 1.8
 
@@ -161,6 +184,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - [~~DATAREDIS-528~~](https://jira.spring.io/browse/DATAREDIS-528) - Upgrade to Lettuce 4.2.
 - [~~DATAREDIS-533~~](https://jira.spring.io/browse/DATAREDIS-533) - Add support for geoindex query methods.
+- [~~DATAREDIS-553~~](https://jira.spring.io/browse/DATAREDIS-553) - Support caching null values via `RedisCache`.
 
 ### Spring Data REST - 2.6
 
@@ -171,11 +195,15 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 - [~~DATAREST-573~~](https://jira.spring.io/browse/DATAREST-573) - Support for CORS configuration.
+- [~~DATAREST-925~~](https://jira.spring.io/browse/DATAREST-925) - `ResourceProcessor` instances invoked for nested projections.
+- [~~DATAREST-835~~](https://jira.spring.io/browse/DATAREST-835) - Item resource headers added to query resource results returning a single item.
+- [~~DATAREST-941~~](https://jira.spring.io/browse/DATAREST-941) - Upgrade to HAL browser version that supports nested `_embedded` declarations.
 
 ### Spring Data KeyValue - 1.2
 
 #### M1
-
+#### RC1
+- [~~DATAKV-142~~](https://jira.spring.io/browse/DATAKV-142) - Consider `PartTree.isLimiting()` and `PartTree.getMaxResults()` when creating queries.
 
 
 ### Spring Data Envers - 1.1
@@ -185,3 +213,4 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data LDAP - 1.0
 
 #### RC1
+- Added module to release train.
