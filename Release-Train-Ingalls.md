@@ -2,7 +2,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 * M1 - July, 27th 2016
 * RC1 - December, 21th 2016
-* GA - January, 16th 2016
+* GA - January, 26th 2016
 * SR1 - tba
 * SR2 - tba
 * SR3 - tba
@@ -13,12 +13,13 @@ This page contains a list of the most significant features and bugfixes implemen
 - Use of method handles for property access in conversion subsystem (Commons, MongoDB).
 - Support for Javaslang's `Option`, collection and map types for repository query methods.
 - Any-match mode for query-by-example.
-- Support for XML and JSON based projections for REST payloads (Commons)
-- CORS support for Spring Data REST
+- Support for XML and JSON based projections for REST payloads (Commons).
+- CORS support for Spring Data REST.
 - Add MongoDB Aggregation Framework operators for array, arithmetic, date and set operations.
-- Upgrade to Cassandra 3.0.
+- Upgrade to Apache Cassandra 3.0.
 - Support for query derivation on Cassandra repository query methods.
-- Support Java 8 types (`Optional`, `Stream`), JSR-310 and ThreeTen back-port types for Cassandra.
+- Support Java 8 types (`Optional`, `Stream`), JSR-310 and ThreeTen back-port types for Apache Cassandra.
+- Support for Apache Cassandra User-defined types. 
 - Support for Redis geo commands.
 - Migration of LDAP Repository support from Spring LDAP into Spring Data LDAP.
 
