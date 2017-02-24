@@ -13,7 +13,7 @@ The absence of that value actually has a meaning: unsorted.
 Using that concept explicitly leads to way better code as we can expose methods like `sort.isSorted()` rather than having to use `sort.isPresent()`.
 Daniel Westheide actually goes into much more detail about that concept in his http://danielwestheide.com/blog/2016/04/26/when-option-is-not-good-enough.html[blog post here].
 
-== Avoid `Optional<ConcreteType>` in method parameters.
+== Avoid Optional<ConcreteType> in method parameters.
 
 Whenever a method is supposed to be designed to use optional parameters, prefer overloads without the `Optional` wrapper instead of a single method taking ``Optional``s.
 So prefer:
@@ -33,7 +33,7 @@ someMethod(SomeType type, Optional<SomeOtherType> other);
 
 There's one exception to this rule that's driven by two main issues: the type system (see 3) and the values handed around (see 4).
 
-== Use `Optional` if the type of the optional parameter is `Object`.
+== Use Optional if the type of the optional parameter is of type Object.
 
 The one exception to rule 2 is the case when the optional parameter is of type `Object`. 
 Assume we got some `Optional<Object>` as source for this value and a method like this:
