@@ -1,5 +1,30 @@
 ## Introduction
 
+This guide targets developers that want to understand the internal workings of Spring Data, especially those that want to write their own modules or implement new features in existing modules.
+
+### How does Spring Data work?
+
+As a user of a Spring Data module you do NOT implement interfaces as one is used to with most frameworks, but you at least start by specifying an interface and Spring Data will create the implementation internally for you.
+
+This implementation is based on three sources:
+
+1. A basic implementation of standard interfaces provided by Spring Data. For example for the Mongo module there is [SimpleMongoRepository](https://github.com/spring-projects/spring-data-mongodb/blob/master/spring-data-mongodb/src/main/java/org/springframework/data/mongodb/repository/support/SimpleMongoRepository.java) implementing [MongoRepository](https://github.com/spring-projects/spring-data-mongodb/blob/master/spring-data-mongodb/src/main/java/org/springframework/data/mongodb/repository/MongoRepository.java)
+
+2. Analysis of the interface that is to be implemented. Spring Data analyses names of methods, their arguments and return value types and annotations on those methods and creates implementation strategies based on that information.
+
+3. Information about the Java classes to be persisted. This includes information that can be obtained through reflection, like class names, property names and types, and annotations on properties. It also includes store specific information. For example many stores provides some kind of metadata, which Spring Data will use.
+
+For each module there is a `*RepositoryFactory` which creates repositories implementing the passed in interface, by creating a proxy which contains a chain of strategies for implementing methods. These strategies differ for each module, but often include
+* implementation based on some annotation on the method, so one can provide literal queries in a store dependent query language to use.
+* implementation based on the name of the method (so called query methods)
+* implementation by the basic repository implementation mentioned above. This strategy is the bare minimum and is available in all stores.
+
+### What is the role of Spring Data Commons?
+
+The process outlined above has large parts that are independent of a specific store. For example most if not all stores need to access properties (i.e. getting and setting values) and meta data about properties (e.g. what annotations are present) abstracting over the exact implementation (i.e. is there a setter or do we access a potential private field directly; is an annotation on the field, the getter or the setter, or in a super class or interface). Also the structure of a repository and a repository factory is always the same, with surprisingly few pieces that are store dependent. 
+
+For all this there are implementations in Spring Data Commons and interfaces or abstract classes to fill in the store dependent blanks.
+
 ### Mapping and conversion system
 
 The Spring Data Commons module provides a sophisticated system to gather and use entity mapping and conversion functionality. The core model abstractions are `PersistentEntity`, `PersistentProperty`. These abstractions can be created and used through a `MappingContext`. In top of that we provide an `EntityConverter` abstraction consisting of `EntityReader` and `EntityWriter`. 
@@ -137,18 +162,48 @@ TODO
 
 ### Repository abstraction
 
-#### Basic support
+#### Create a `*RepositoryFactory` extending from `RepositoryFactorySupport`
 
 The very core of the repository abstraction is the factory to create repository instances. `RepositoryFactorySupport` requires the following methods to be implemented:
 
-* `getEntityInformation(…)` - return the `EntityInformation` which encapsulates ways to determine whether an entity is new, lookup the identifier of the entity as well as the type of the id. `AbstractEntityInformation` is the class you'll probably want to extend.
+* `getEntityInformation(…)` - returns the `EntityInformation` which encapsulates ways to determine whether an entity is new, lookup the identifier of the entity as well as the type of the id. `PersistentEntityInformation` is the class you'll probably want to extend. In order to do so you need a `PersistentEntity`. You get that by requesting it from a `MappingContext`. The mapping context will ensure that the `PersistentEntity` is properly initialized (e.g. all `PersistentProperty`s are found) and that the information gets memoized and not created over and over again. You can simply instantiate a `MappingContext` in your repository factory.
 * `getRepositoryBaseClass(…)` - returns the type of the backing instance of the repositories which usually implements CRUD methods etc. Needed to inspect the user's repository interface for query methods before actually creating the instance.
 *  `getTargetRepository(…)` - returns an instance of the type returned by `getRepositoryBaseClass(…)`. This instance will usually return one of the Spring Data Repository interfaces.
+
+> **`PersistentEntityInformation` vs `PersistentEntity`**
+> The original idea was to have a separate interface for some use cases that need only very little information about an entity, so those could use the simpler `PersistentEntityInformation`. But currently it looks like this doesn't really work. So go ahead use mainly `PersistentEntity` and when you need the `isNew()` from `PersistentEntityInformation` just create one from your `PersistentEntity`.
+> 
+> There are considerations to merge these two classes in future.
+
+#### Create a `Simple*Repository` implementing `CrudRepository` or `PagingAndSortingRepository`
+
+There seem to be two kind of stores as far as the repository implementation is concerned: 
+
+1. Those that read and write based on one class. For example Monge reads and writes `DbObject`s
+
+2. Those where reading and writing is asymmetrical or based on a mapping of the persistence layer. Examples for this are JDBC which needs `PreparedStatement`s with parametersfor writing and produces `ResultSet`s for reading, or JPA which takes and produces Pojos directly.
+
+For the first kind you want to use the *mapping and conversion system*. For the second you will probably implement the necessary methods in the repository directly.
+
+When creating domain model in your repositories, you want to use a `ClassGeneratingEntityInstantiator`. It creates instances and can handle constructor parameters, that set properties (if the names and types of the constructor parameters and the property match). So the users of your repository don't have to have parameterless constructors in their domain classes.
+
+For manipulationg domain model instances, i.e. setting and getting property values, use an accessor that you can get from a `PersistentEntity`:
+
+    Object instance = ....; // the domain model instance
+    PersistentEntity entity = ....; the PersistentEntity for the class of the domain model instance
+    PersistentProperty property = entity.getPersistentProperty("Name"); // get the name property
+    entity.getPropertyAccessor(instance).setProperty(property, someValue); // set the name property to someValue
+    
+The `PropertyAccessor` will take care to use getter/setter/field access as required.
 
 #### Query methods
 
 TODO
 
 #### Spring namespaces
+
+TODO
+
+#### Transaction handling
 
 TODO
