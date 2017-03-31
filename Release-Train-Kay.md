@@ -57,6 +57,8 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1444~~](https://jira.spring.io/browse/DATAMONGO-1444) - Reactive support in Spring Data MongoDB.
 - [~~DATAMONGO-1509~~](https://jira.spring.io/browse/DATAMONGO-1509) - Write type hint as last element of a Document.
 
+#### M2
+- [~~DATAMONGO-1637~~](https://jira.spring.io/browse/DATAMONGO-1637) - Add support for aggregation result streaming.
 
 ### Spring Data Neo4j - 5.0
 
@@ -85,6 +87,10 @@ This page contains a list of the most significant features and bugfixes implemen
 Break Async and Sync operations in `CqlOperations` and `CassandraOperations` into separate interfaces and templates.
 - [~~DATACASS-335~~](https://jira.spring.io/browse/DATACASS-335) - Reactive support in Spring Data Cassandra.
 
+#### M2
+- [~~DATACASS-330~~](https://jira.spring.io/browse/DATACASS-330) - Add routing capabilities to support per tenant keyspace.
+- [~~DATACASS-415~~](https://jira.spring.io/browse/DATACASS-415) - Provide insert methods on TypedIdCassandraRepository.
+- [~~DATACASS-416~~](https://jira.spring.io/browse/DATACASS-416) - Add overrides on TypedIdCassandraRepository for methods returning Lists.
 
 ### Spring Data Gemfire - 2.0
 
