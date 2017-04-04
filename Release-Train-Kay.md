@@ -24,7 +24,7 @@ This page contains a list of the most significant features and bugfixes implemen
 3. [Spring Data JPA 2.0](#spring-data-jpa---20)
 4. [Spring Data MongoDB 2.0](#spring-data-mongodb---20)
 5. [Spring Data Neo4j 5.0](#spring-data-neo4j---50)
-6. [Spring Data Solr 3.0](#spring-data-solr---30)
+6. [Spring Data for Apache Solr 3.0](#spring-data-for-apache-solr---30)
 7. [Spring Data Elasticsearch 3.0](#spring-data-elasticsearch---30)
 8. [Spring Data Couchbase 3.0](#spring-data-couchbase---30)
 9. [Spring Data for Apache Cassandra 2.0](#spring-data-for-apache-cassandra---20)
@@ -37,6 +37,10 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Build - 2.0
 
 #### M1
+- [~~#267~~](https://github.com/spring-projects/spring-data-build/issues/267), [~~#276~~](https://github.com/spring-projects/spring-data-build/issues/276), [~~#291~~](https://github.com/spring-projects/spring-data-build/issues/291) - Upgrade to Spring Framework 5.
+
+#### M2
+- [~~#251~~](https://github.com/spring-projects/spring-data-build/issues/251) - Upgrade to Mockito 2.
 
 
 ### Spring Data Commons - 2.0
@@ -44,11 +48,20 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [~~DATACMNS-836~~](https://jira.spring.io/browse/DATACMNS-836) - Add components to support reactive repositories.
 
+#### M2
+- [~~DATACMNS-867~~](https://jira.spring.io/browse/DATACMNS-867) - Update internal APIs to Java 8.
+- [~~DATACMNS-988~~](https://jira.spring.io/browse/DATACMNS-988) - Support for RxJava2 return types in repositories.
+- [~~DATACMNS-1007~~](https://jira.spring.io/browse/DATACMNS-1007) - Support for `IsEmpty` and `IsNotEmpty` keywords in repository query derivation.
+- [~~DATACMNS-977~~](https://jira.spring.io/browse/DATACMNS-977) - Support for component index creation in Spring 5.
+
 
 ### Spring Data JPA - 2.0
 
 #### M1
-
+#### M2
+- [~~DATAJPA-1016~~](https://jira.spring.io/browse/DATAJPA-1016) - Upgrade JPA baseline to JPA 2.1.
+- [~~DATAJPA-1085~~](https://jira.spring.io/browse/DATAJPA-1085) - Upgrade to Hibernate 5.2 as baseline.
+- [~~DATAJPA-1074~~](https://jira.spring.io/browse/DATAJPA-1074) - Support for `IsEmpty` and `IsNotEmpty` keywords in repository query derivation.
 
 ### Spring Data MongoDB - 2.0
 
@@ -59,15 +72,20 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M2
 - [~~DATAMONGO-1637~~](https://jira.spring.io/browse/DATAMONGO-1637) - Add support for aggregation result streaming.
+- [~~DATAMONGO-1447~~](https://jira.spring.io/browse/DATAMONGO-1447) - Support for isolations on updates.
 
 ### Spring Data Neo4j - 5.0
 
 #### M1
+- [~~DATAGRAPH-928~~](https://jira.spring.io/browse/DATAGRAPH-928) - Upgrade to Neo4j OGM 2.1.
+#### M2
+- [~~DATAGRAPH-979~~](https://jira.spring.io/browse/DATAGRAPH-979) - Upgrade to Neo4j OGM 3.0.
 
 
-### Spring Data Solr - 3.0
+### Spring Data for Apache Solr - 3.0
 
-#### M1
+#### M2
+- [~~DATASOLR-309~~](https://jira.spring.io/browse/DATASOLR-309) - Upgrade to Solr 6.
 
 
 ### Spring Data Elasticsearch - 3.0
@@ -77,7 +95,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Couchbase - 3.0
 
-#### M1
+#### M2
+- [~~DATACOUCH-146~~](https://jira.spring.io/browse/DATACOUCH-146) - Experimental support for reactive repositories.
 
 
 ### Spring Data for Apache Cassandra - 2.0
@@ -91,10 +110,13 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 - [~~DATACASS-330~~](https://jira.spring.io/browse/DATACASS-330) - Add routing capabilities to support per tenant keyspace.
 - [~~DATACASS-415~~](https://jira.spring.io/browse/DATACASS-415) - Provide insert methods on TypedIdCassandraRepository.
 - [~~DATACASS-416~~](https://jira.spring.io/browse/DATACASS-416) - Add overrides on TypedIdCassandraRepository for methods returning Lists.
+- [~~DATACASS-418~~](https://jira.spring.io/browse/DATACASS-418) - Remove Jackson 1 usage.
 
 ### Spring Data Gemfire - 2.0
 
-#### M1
+#### M2
+- [~~SGF-402~~](https://jira.spring.io/browse/SGF-402) - Add Lucene integration support.
+- [~~SGF-567~~](https://jira.spring.io/browse/SGF-567), [~~SGF-580~~](https://jira.spring.io/browse/SGF-580), [~~SGF-607~~](https://jira.spring.io/browse/SGF-607) - Upgrade to Pivotal GemFire 9.
 
 
 ### Spring Data Redis - 2.0
@@ -102,6 +124,10 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 #### M1
 - [~~DATAREDIS-525~~](https://jira.spring.io/browse/DATAREDIS-525) - Add support for reactive `RedisConnection` and `RedisOperations`.
 - [~~DATAREDIS-567~~](https://jira.spring.io/browse/DATAREDIS-???) - Remove Support for SRP and JRedis.
+
+#### M2
+- [~~DATAREDIS-602~~](https://jira.spring.io/browse/DATAREDIS-602) - Provide reactive Redis template.
+- [~~DATAREDIS-617~~](https://jira.spring.io/browse/DATAREDIS-617) - Drop support for Jackson 1.
 
 
 ### Spring Data REST - 3.0
