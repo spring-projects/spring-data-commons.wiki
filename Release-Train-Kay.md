@@ -2,7 +2,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 * M1 - November 23rd, 2016
 * M2 - April 3rd, 2017
-* M3 - ? (TBD; there may or may not be a M3)
+* M3 - tba
+* M4 - tba
 * RC1 - tba
 * GA - tba
 * SR1 - tba
@@ -17,6 +18,8 @@ This page contains a list of the most significant features and bugfixes implemen
 - Migrate to MongoDB Document API.
 - Remove Support for SRP and JRedis drivers in Spring Data Redis.
 - Revised blocking and asynchronous Template API for Apache Cassandra.
+- Java 9 compatibility.
+- Add Spring Data Geode to the release train.
 
 ### Participating modules
 1. [Spring Data Build 2.0](#spring-data-build---20)
@@ -29,10 +32,11 @@ This page contains a list of the most significant features and bugfixes implemen
 8. [Spring Data Couchbase 3.0](#spring-data-couchbase---30)
 9. [Spring Data for Apache Cassandra 2.0](#spring-data-for-apache-cassandra---20)
 10. [Spring Data Gemfire 2.0](#spring-data-gemfire---20)
-11. [Spring Data Redis 2.0](#spring-data-redis---20)
-12. [Spring Data REST 3.0](#spring-data-rest---30)
-13. [Spring Data KeyValue 2.0](#spring-data-keyvalue---20)
-14. [Spring Data Envers 2.0](#spring-data-envers---20)
+11. [Spring Data Geode 2.0](#spring-data-geode---20)
+12. [Spring Data Redis 2.0](#spring-data-redis---20)
+13. [Spring Data REST 3.0](#spring-data-rest---30)
+14. [Spring Data KeyValue 2.0](#spring-data-keyvalue---20)
+15. [Spring Data Envers 2.0](#spring-data-envers---20)
 
 ### Spring Data Build - 2.0
 
@@ -54,6 +58,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-1007~~](https://jira.spring.io/browse/DATACMNS-1007) - Support for `IsEmpty` and `IsNotEmpty` keywords in repository query derivation.
 - [~~DATACMNS-977~~](https://jira.spring.io/browse/DATACMNS-977) - Support for component index creation in Spring 5.
 
+#### M3
+- [DATACMNS-1034](https://jira.spring.io/browse/DATACMNS-1034) - API for bi-directional, type-based converters.
+- [DATACMNS-944](https://jira.spring.io/browse/DATACMNS-944) - Better naming scheme for `CrudRepository`.
 
 ### Spring Data JPA - 2.0
 
@@ -73,6 +80,9 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M2
 - [~~DATAMONGO-1637~~](https://jira.spring.io/browse/DATAMONGO-1637) - Add support for aggregation result streaming.
 - [~~DATAMONGO-1447~~](https://jira.spring.io/browse/DATAMONGO-1447) - Support for isolations on updates.
+
+#### M3
+- [~~DATAMONGO-1563~~](https://jira.spring.io/browse/DATAMONGO-1563) - Dedicated collection operations API.
 
 ### Spring Data Neo4j - 5.0
 
@@ -112,12 +122,21 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 - [~~DATACASS-416~~](https://jira.spring.io/browse/DATACASS-416) - Add overrides on TypedIdCassandraRepository for methods returning Lists.
 - [~~DATACASS-418~~](https://jira.spring.io/browse/DATACASS-418) - Remove Jackson 1 usage.
 
+#### M3
+
+- [DATACASS-265](https://jira.spring.io/browse/DATACASS-265) - Merge Spring CQL into Spring Data for Apache Cassandra.
+
 ### Spring Data Gemfire - 2.0
 
 #### M2
 - [~~SGF-402~~](https://jira.spring.io/browse/SGF-402) - Add Lucene integration support.
-- [~~SGF-567~~](https://jira.spring.io/browse/SGF-567), [~~SGF-580~~](https://jira.spring.io/browse/SGF-580), [~~SGF-607~~](https://jira.spring.io/browse/SGF-607) - Upgrade to Pivotal GemFire 9.
+- [~~SGF-567~~](https://jira.spring.io/browse/SGF-567), [~~SGF-580~~](https://jira.spring.io/browse/SGF-580), -
+- [~~SGF-607~~](https://jira.spring.io/browse/SGF-607) - Upgrade to Pivotal GemFire 9.
 
+### Spring Data Geode - 2.0
+
+#### M3
+- [SGF-609](https://jira.spring.io/browse/SGF-609) - Add Geode module to Spring Data release train.
 
 ### Spring Data Redis - 2.0
 
