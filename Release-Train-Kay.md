@@ -59,8 +59,11 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-977~~](https://jira.spring.io/browse/DATACMNS-977) - Support for component index creation in Spring 5.
 
 #### M3
+- [~~DATACMNS-944~~](https://jira.spring.io/browse/DATACMNS-944) - Better naming scheme for `CrudRepository`.
+- [~~DATACMNS-1021~~](https://jira.spring.io/browse/DATACMNS-1021) - Add `Order.asc(…)` and `Order.desc(…)` factory methods.
 - [DATACMNS-1034](https://jira.spring.io/browse/DATACMNS-1034) - API for bi-directional, type-based converters.
-- [DATACMNS-944](https://jira.spring.io/browse/DATACMNS-944) - Better naming scheme for `CrudRepository`.
+- [~~DATACMNS-1035~~](https://jira.spring.io/browse/DATACMNS-1035) - Extract `CustomConversions` from MongoDB, Couchbase and Cassandra.
+- [~~DATACMNS-1050~~](https://jira.spring.io/browse/DATACMNS-1050) - Introduce `Bound` value object for `Range`.
 
 ### Spring Data JPA - 2.0
 
@@ -82,7 +85,12 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1447~~](https://jira.spring.io/browse/DATAMONGO-1447) - Support for isolations on updates.
 
 #### M3
-- [~~DATAMONGO-1563~~](https://jira.spring.io/browse/DATAMONGO-1563) - Dedicated collection operations API.
+- [~~DATAMONGO-1518~~](https://jira.spring.io/browse/DATAMONGO-1518) - Add support for Collations.
+- [~~DATAMONGO-1667~~](https://jira.spring.io/browse/DATAMONGO-1563) - Rename `@InfiniteStream` to `@Tailable`.
+
+#### M4
+- [DATAMONGO-1563](https://jira.spring.io/browse/DATAMONGO-1563) - Dedicated collection operations API.
+
 
 ### Spring Data Neo4j - 5.0
 
@@ -123,7 +131,9 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 - [~~DATACASS-418~~](https://jira.spring.io/browse/DATACASS-418) - Remove Jackson 1 usage.
 
 #### M3
-
+- [~~DATACASS-424~~](https://jira.spring.io/browse/DATACASS-424) - Upgrade to Cassandra driver 3.2.0.
+ 
+#### M4
 - [DATACASS-265](https://jira.spring.io/browse/DATACASS-265) - Merge Spring CQL into Spring Data for Apache Cassandra.
 
 ### Spring Data Gemfire - 2.0
@@ -148,6 +158,9 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 - [~~DATAREDIS-602~~](https://jira.spring.io/browse/DATAREDIS-602) - Provide reactive Redis template.
 - [~~DATAREDIS-617~~](https://jira.spring.io/browse/DATAREDIS-617) - Drop support for Jackson 1.
 
+### M3
+
+- [~~DATAREDIS-626~~](https://jira.spring.io/browse/DATAREDIS-626) - Split up RedisConnection and add defaulting to *.Command interfaces.
 
 ### Spring Data REST - 3.0
 
