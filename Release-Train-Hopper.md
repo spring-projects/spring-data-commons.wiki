@@ -11,7 +11,9 @@ This page contains a list of the most significant features and bugfixes implemen
 * SR6 - December 21st, 2016
 * SR7 - Januar 26th, 2017
 * SR8 - March 2nd, 2017
-* SR9 - tba
+* SR9 - April 19th, 2017
+* SR10 - April 19th, 2017
+* SR11 - tba
 
 ### Core themes
 
