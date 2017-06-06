@@ -14,6 +14,11 @@ Type | Pattern | Sample
 --- | --- | ---
 GA, SR, RC, M | `${issue}` - Release version `${version}` (`${train}` `${type}`). | DATACMNS-759 - Release version 1.11.0.RELEASE (Gosling GA). |
 
+# Pre-requisites
++ Have an account on the `docs.spring.io` server (`docs.af.pivotal.io`)
++ Don't have `core.autocrlf` set (`core.autocrlf=false` is fine too, it's the default)
++ Setup https://github.com/spring-projects/spring-data-dev-tools/ locally
+
 # Checklist
 
 + Close/move remaining tickets in JIRA
