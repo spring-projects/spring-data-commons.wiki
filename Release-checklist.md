@@ -16,7 +16,7 @@ GA, SR, RC, M | `${issue}` - Release version `${version}` (`${train}` `${type}`)
 
 # Pre-requisites
 + Have an account on the `docs.spring.io` server (`docs.af.pivotal.io`)
-+ Don't have `core.autocrlf` set (`core.autocrlf=false` is fine too, it's the default)
++ Don't have `core.autocrlf` configured in Git (`core.autocrlf=false` is fine too, it's the default)
 + Setup https://github.com/spring-projects/spring-data-dev-tools/ locally
 
 # Checklist
