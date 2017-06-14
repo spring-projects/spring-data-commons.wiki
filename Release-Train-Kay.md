@@ -41,7 +41,8 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Build - 2.0
 
 #### M1
-- [~~#267~~](https://github.com/spring-projects/spring-data-build/issues/267), [~~#276~~](https://github.com/spring-projects/spring-data-build/issues/276), [~~#291~~](https://github.com/spring-projects/spring-data-build/issues/291) - Upgrade to Spring Framework 5.
+- [~~#267~~](https://github.com/spring-projects/spring-data-build/issues/267), [~~#276~~](https://github.com/spring-projects/spring-data-build/issues/276), [~~#291~~](https://github.com/spring-projects/spring-data-build/issues/291), 
+ [~~#378~~](https://github.com/spring-projects/spring-data-build/issues/378) - Upgrade to Spring Framework 5.
 
 #### M2
 - [~~#251~~](https://github.com/spring-projects/spring-data-build/issues/251) - Upgrade to Mockito 2.
@@ -64,6 +65,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [DATACMNS-1034](https://jira.spring.io/browse/DATACMNS-1034) - API for bi-directional, type-based converters.
 - [~~DATACMNS-1035~~](https://jira.spring.io/browse/DATACMNS-1035) - Extract `CustomConversions` from MongoDB, Couchbase and Cassandra.
 - [~~DATACMNS-1050~~](https://jira.spring.io/browse/DATACMNS-1050) - Introduce `Bound` value object for `Range`.
+- [~~DATACMNS-1014~~](https://jira.spring.io/browse/DATACMNS-1014) - Remove support for JodaTime's deprecated `DateMidnight`.
 
 ### Spring Data JPA - 2.0
 
@@ -87,6 +89,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M3
 - [~~DATAMONGO-1518~~](https://jira.spring.io/browse/DATAMONGO-1518) - Add support for Collations.
 - [~~DATAMONGO-1667~~](https://jira.spring.io/browse/DATAMONGO-1563) - Rename `@InfiniteStream` to `@Tailable`.
+- [~~DATAMONGO-1325~~](https://jira.spring.io/browse/DATAMONGO-1325) - Add support for `$sample` to aggregation.
 
 #### M4
 - [DATAMONGO-1563](https://jira.spring.io/browse/DATAMONGO-1563) - Dedicated collection operations API.
@@ -116,6 +119,8 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M2
 - [~~DATACOUCH-146~~](https://jira.spring.io/browse/DATACOUCH-146) - Experimental support for reactive repositories.
 
+#### M3
+- [~~DATACOUCH-90~~](https://jira.spring.io/browse/DATACOUCH-146) - Support for java.time for DateConverters.
 
 ### Spring Data for Apache Cassandra - 2.0
 
@@ -132,9 +137,12 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 
 #### M3
 - [~~DATACASS-424~~](https://jira.spring.io/browse/DATACASS-424) - Upgrade to Cassandra driver 3.2.0.
+- [~~DATACASS-367~~](https://jira.spring.io/browse/DATACASS-367) - Id's are no longer required to be `Serializable`.
+- [~~DATACASS-429~~](https://jira.spring.io/browse/DATACASS-429) - Support `Duration` type.
+- [~~DATACASS-434~~](https://jira.spring.io/browse/DATACASS-434) - Remove own `ConsistencyLevel` and `RetryPolicy` types.
  
 #### M4
-- [DATACASS-265](https://jira.spring.io/browse/DATACASS-265) - Merge Spring CQL into Spring Data for Apache Cassandra.
+- [~~DATACASS-265~~](https://jira.spring.io/browse/DATACASS-265) - Merge Spring CQL into Spring Data for Apache Cassandra.
 
 ### Spring Data Gemfire - 2.0
 
@@ -142,6 +150,9 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 - [~~SGF-402~~](https://jira.spring.io/browse/SGF-402) - Add Lucene integration support.
 - [~~SGF-567~~](https://jira.spring.io/browse/SGF-567), [~~SGF-580~~](https://jira.spring.io/browse/SGF-580), -
 - [~~SGF-607~~](https://jira.spring.io/browse/SGF-607) - Upgrade to Pivotal GemFire 9.
+
+#### M3
+- [~~SGF-614~~](https://jira.spring.io/browse/SGF-614) - Upgrade to Pivotal GemFire 9.0.3.
 
 ### Spring Data Geode - 2.0
 
@@ -161,6 +172,8 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 ### M3
 
 - [~~DATAREDIS-626~~](https://jira.spring.io/browse/DATAREDIS-626) - Split up RedisConnection and add defaulting to *.Command interfaces.
+- [~~DATAREDIS-642~~](https://jira.spring.io/browse/DATAREDIS-642) - Upgrade to Lettuce 5.0 M2.
+
 
 ### Spring Data REST - 3.0
 
@@ -170,8 +183,9 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 
 ### Spring Data KeyValue - 2.0
 
-#### M1
+#### M3
 
+- [~~DATAKV-169~~](https://jira.spring.io/browse/DATAKV-169) - Add support for IN keyword in derived queries.
 
 ### Spring Data Envers - 2.0
 
