@@ -12,10 +12,12 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
-- Reactive support for MongoDB, Redis and Apache Cassandra.
+- Reactive support for MongoDB, Redis, and Apache Cassandra.
 - Upgrade to Java 8.
 - Upgrade to Spring Framework 5.
+- Upgrade to Elasticsearch 5.4.
 - Migrate to MongoDB Document API.
+- Support composable repositories.
 - Remove Support for SRP and JRedis drivers in Spring Data Redis.
 - Revised blocking and asynchronous Template API for Apache Cassandra.
 - Java 9 compatibility.
@@ -61,11 +63,18 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M3
 - [~~DATACMNS-944~~](https://jira.spring.io/browse/DATACMNS-944) - Better naming scheme for `CrudRepository`.
+- [~~DATACMNS-1014~~](https://jira.spring.io/browse/DATACMNS-1014) - Remove support for JodaTime's deprecated `DateMidnight`.
 - [~~DATACMNS-1021~~](https://jira.spring.io/browse/DATACMNS-1021) - Add `Order.asc(…)` and `Order.desc(…)` factory methods.
 - [DATACMNS-1034](https://jira.spring.io/browse/DATACMNS-1034) - API for bi-directional, type-based converters.
 - [~~DATACMNS-1035~~](https://jira.spring.io/browse/DATACMNS-1035) - Extract `CustomConversions` from MongoDB, Couchbase and Cassandra.
 - [~~DATACMNS-1050~~](https://jira.spring.io/browse/DATACMNS-1050) - Introduce `Bound` value object for `Range`.
-- [~~DATACMNS-1014~~](https://jira.spring.io/browse/DATACMNS-1014) - Remove support for JodaTime's deprecated `DateMidnight`.
+
+#### M4
+- [~~DATACMNS-102~~](https://jira.spring.io/browse/DATACMNS-102) - Allow Repositories to be composed of an arbitrary number of implementation classes.
+- [~~DATACMNS-991~~](https://jira.spring.io/browse/DATACMNS-991) - Update `DefaultMethodInvokingMethodInterceptor` to Java 9 compatible method handle invocation.
+- [~~DATACMNS-1063~~](https://jira.spring.io/browse/DATACMNS-1063) - Accept Publisher instead of Mono in findById(…), existsById(…) and deleteById(…).
+- [~~DATACMNS-1065~~](https://jira.spring.io/browse/DATACMNS-1065) - Add support for Vavr (successor of Javaslang).
+- [~~DATACMNS-1076~~](https://jira.spring.io/browse/DATACMNS-1076) - Deprecate `RxJava1CrudRepository` and `RxJava1SortingRepository` interfaces.
 
 ### Spring Data JPA - 2.0
 
@@ -87,12 +96,13 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1447~~](https://jira.spring.io/browse/DATAMONGO-1447) - Support for isolations on updates.
 
 #### M3
-- [~~DATAMONGO-1518~~](https://jira.spring.io/browse/DATAMONGO-1518) - Add support for Collations.
-- [~~DATAMONGO-1667~~](https://jira.spring.io/browse/DATAMONGO-1563) - Rename `@InfiniteStream` to `@Tailable`.
 - [~~DATAMONGO-1325~~](https://jira.spring.io/browse/DATAMONGO-1325) - Add support for `$sample` to aggregation.
+- [~~DATAMONGO-1518~~](https://jira.spring.io/browse/DATAMONGO-1518) - Add support for Collations.
+- [~~DATAMONGO-1667~~](https://jira.spring.io/browse/DATAMONGO-1667) - Rename `@InfiniteStream` to `@Tailable`.
 
 #### M4
-- [DATAMONGO-1563](https://jira.spring.io/browse/DATAMONGO-1563) - Dedicated collection operations API.
+- [~~DATAMONGO-1563~~](https://jira.spring.io/browse/DATAMONGO-1563) - Fluent collection API for CRUD and aggregation operations.
+- [~~DATAMONGO-1714~~](https://jira.spring.io/browse/DATAMONGO-1714) - Deprecate MongoLog4jAppender.
 
 
 ### Spring Data Neo4j - 5.0
@@ -111,7 +121,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Elasticsearch - 3.0
 
-#### M1
+#### M4
+- [~~DATASOLR-285~~](https://jira.spring.io/browse/DATASOLR-285) - Upgrade to Elasticsearch 5.4.
 
 
 ### Spring Data Couchbase - 3.0
@@ -121,6 +132,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M3
 - [~~DATACOUCH-90~~](https://jira.spring.io/browse/DATACOUCH-146) - Support for java.time for DateConverters.
+
+#### M4
+- [~~DATACOUCH-315~~](https://jira.spring.io/browse/DATACOUCH-315) - Upgrade to couchbase client 2.4.6.
 
 ### Spring Data for Apache Cassandra - 2.0
 
@@ -136,13 +150,19 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 - [~~DATACASS-418~~](https://jira.spring.io/browse/DATACASS-418) - Remove Jackson 1 usage.
 
 #### M3
-- [~~DATACASS-424~~](https://jira.spring.io/browse/DATACASS-424) - Upgrade to Cassandra driver 3.2.0.
 - [~~DATACASS-367~~](https://jira.spring.io/browse/DATACASS-367) - Id's are no longer required to be `Serializable`.
+- [~~DATACASS-424~~](https://jira.spring.io/browse/DATACASS-424) - Upgrade to Cassandra driver 3.2.0.
 - [~~DATACASS-429~~](https://jira.spring.io/browse/DATACASS-429) - Support `Duration` type.
 - [~~DATACASS-434~~](https://jira.spring.io/browse/DATACASS-434) - Remove own `ConsistencyLevel` and `RetryPolicy` types.
  
 #### M4
+- [~~DATACASS-250~~](https://jira.spring.io/browse/DATACASS-250) - Support lightweight transactions (if [not] exists).
 - [~~DATACASS-265~~](https://jira.spring.io/browse/DATACASS-265) - Merge Spring CQL into Spring Data for Apache Cassandra.
+- [~~DATACASS-343~~](https://jira.spring.io/browse/DATACASS-343) - Introduce Query and Update objects.
+- [~~DATACASS-403~~](https://jira.spring.io/browse/DATACASS-403) - Modular CachedPreparedStatementCreator.
+- [~~DATACASS-448~~](https://jira.spring.io/browse/DATACASS-448) - Align CQL, mapping and convert packages.
+- [~~DATACASS-452~~](https://jira.spring.io/browse/DATACASS-452) - Better names for `CassandraRepository`.
+
 
 ### Spring Data Gemfire - 2.0
 
@@ -151,8 +171,8 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 - [~~SGF-567~~](https://jira.spring.io/browse/SGF-567), [~~SGF-580~~](https://jira.spring.io/browse/SGF-580), -
 - [~~SGF-607~~](https://jira.spring.io/browse/SGF-607) - Upgrade to Pivotal GemFire 9.
 
-#### M3
-- [~~SGF-614~~](https://jira.spring.io/browse/SGF-614) - Upgrade to Pivotal GemFire 9.0.3.
+#### M4
+- [~~SGF-604~~](https://jira.spring.io/browse/SGF-604) - Add Configurers to enable dynamic configuration in the new SDG Annotation configuration model.
 
 ### Spring Data Geode - 2.0
 
@@ -170,10 +190,11 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 - [~~DATAREDIS-617~~](https://jira.spring.io/browse/DATAREDIS-617) - Drop support for Jackson 1.
 
 ### M3
-
 - [~~DATAREDIS-626~~](https://jira.spring.io/browse/DATAREDIS-626) - Split up RedisConnection and add defaulting to *.Command interfaces.
 - [~~DATAREDIS-642~~](https://jira.spring.io/browse/DATAREDIS-642) - Upgrade to Lettuce 5.0 M2.
 
+### M4
+- [~~DATAREDIS-574~~](https://jira.spring.io/browse/DATAREDIS-574) - Introduce dedicated RedisClientConfig.
 
 ### Spring Data REST - 3.0
 
@@ -184,7 +205,6 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 ### Spring Data KeyValue - 2.0
 
 #### M3
-
 - [~~DATAKV-169~~](https://jira.spring.io/browse/DATAKV-169) - Add support for IN keyword in derived queries.
 
 ### Spring Data Envers - 2.0
