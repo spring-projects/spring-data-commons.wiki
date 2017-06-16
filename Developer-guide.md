@@ -31,7 +31,20 @@ The Spring Data Commons module provides a sophisticated system to gather and use
 
 #### Core mapping abstractions
 
-TODO
+##### `MappingContext`
+The base of any mappings is the `MappingContext` each store has it's own implementation `<Store>MappingContext` which has the main purpose of providing a consistent set of instances of mapping related classes to the various pieces of the mapping infrastructure.
+
+##### `EntityWriter`, `EntityReader` & `EntityConverter`
+The main abstractions are `EntityWriter` and `EntityReader` which provide `write`/`read` methods that take a `sink`/`source` to write to / read from. If a store reads and writes from the same kind of object e.g. the `DbObject` of MongoDb, the two interfaces get combined into that of an `EntityConverter`.
+
+For reading and writing the different pieces of an entity need to get converted into something that can be added to a `sink` or read from a 'source'. This is a process consisting of multiple steps:
+
+##### `ConversionService`
+1. Figure out what conversion is required. For example, an entity might contain an attribute of type `Enum` but the store doesn't support enums directly, so it needs to get converted. What the conversion target is, depends on the source type, but also possibly on annotations or other configurations. You might want to consider annotations on the attribute to decide if you want to store an Enum as it's ordinal number (`Integer`), or its name (`String`). This decision is based on the `<Store>PersistentProperty`, which might also provide additional information about how to store attribute information, for example, the name of a column to use or the attribute name in a JSON format.
+
+2. Do the actual conversion. This is done through a `ConversionService` in most cases.
+
+3. If an attribute is itself an entity. The process typically gets applied recursively. The decision if an attribute is an entity is again made by the `<Store>PersistentProperty` and is by default based on a list of "simple types". Attributes that aren't compatible with one such simple type are considered an entity.
 
 #### Entity instantiation
 
