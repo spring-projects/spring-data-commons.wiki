@@ -228,11 +228,17 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 #### M1
 
 #### RC1
+- [~~DATAREST-1060~~](https://jira.spring.io/browse/DATAREST-1060) - `HttpMessageNotWritableException` when JPA entity has enum attribute.
+- [~~DATAREST-1079~~](https://jira.spring.io/browse/DATAREST-1079) - Upgrade to EvoInflector 1.2.2.
+- [~~DATAREST-1105~~](https://jira.spring.io/browse/DATAREST-1105) - Association links should advertise projections if available.
 
 ### Spring Data KeyValue - 2.0
 
 #### M3
 - [~~DATAKV-169~~](https://jira.spring.io/browse/DATAKV-169) - Add support for IN keyword in derived queries.
+
+#### RC4
+- [~~DATAKV-187~~](https://jira.spring.io/browse/DATAKV-187) - Remove restriction of ID type to be Serializable.
 
 ### Spring Data Envers - 2.0
 
