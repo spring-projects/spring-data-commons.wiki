@@ -76,6 +76,10 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-1065~~](https://jira.spring.io/browse/DATACMNS-1065) - Add support for Vavr (successor of Javaslang).
 - [~~DATACMNS-1076~~](https://jira.spring.io/browse/DATACMNS-1076) - Deprecate `RxJava1CrudRepository` and `RxJava1SortingRepository` interfaces.
 
+### RC1
+- [~~DATACMNS-1114~~](https://jira.spring.io/browse/DATACMNS-1114) - Introduce `@NonNullApi`/`@Nullable` annotations.
+- [~~DATACMNS-1120~~](https://jira.spring.io/browse/DATACMNS-1120) - Introduce caching for PropertyPath.
+
 ### Spring Data JPA - 2.0
 
 #### M1
@@ -104,6 +108,16 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1563~~](https://jira.spring.io/browse/DATAMONGO-1563) - Fluent collection API for CRUD and aggregation operations.
 - [~~DATAMONGO-1714~~](https://jira.spring.io/browse/DATAMONGO-1714) - Deprecate MongoLog4jAppender.
 
+#### RC1
+- [~~DATAMONGO-1646~~](https://jira.spring.io/browse/DATAMONGO-1646) - Support reactive aggregation streaming.
+- [~~DATAMONGO-1705~~](https://jira.spring.io/browse/DATAMONGO-1705) - Deprecate cross-store support.
+- [~~DATAMONGO-1715~~](https://jira.spring.io/browse/DATAMONGO-1715) - Remove spring-data-mongodb-log4j module.
+- [~~DATAMONGO-1719~~](https://jira.spring.io/browse/DATAMONGO-1719) - Add fluent alternative for `ReactiveMongoOperations`.
+- [~~DATAMONGO-1719~~](https://jira.spring.io/browse/DATAMONGO-1726) - Add terminating `findOne`/`findFirst` methods to `FluentMongoOperations` returning `null` value instead of `Optional<T>`.
+- [~~DATAMONGO-1733~~](https://jira.spring.io/browse/DATAMONGO-1733) - Allow usage of projection interfaces in FluentMongoOperations.
+- [~~DATAMONGO-1734~~](https://jira.spring.io/browse/DATAMONGO-1734) - Add count() & exists to fluent API.
+- [~~DATAMONGO-1739~~](https://jira.spring.io/browse/DATAMONGO-1739) - Change TerminatingFindOperation.stream() to return a Stream directly.
+- [~~DATAMONGO-1748~~](https://jira.spring.io/browse/DATAMONGO-1748) - Add Kotlin extensions for Criteria API.
 
 ### Spring Data Neo4j - 5.0
 
@@ -163,6 +177,13 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 - [~~DATACASS-448~~](https://jira.spring.io/browse/DATACASS-448) - Align CQL, mapping and convert packages.
 - [~~DATACASS-452~~](https://jira.spring.io/browse/DATACASS-452) - Better names for `CassandraRepository`.
 
+#### RC1
+- [~~DATACASS-213~~](https://jira.spring.io/browse/DATACASS-213) - Add index creation to table creation via `@Indexed`/`@SASI`.
+- [~~DATACASS-376~~](https://jira.spring.io/browse/DATACASS-376) - Support ALLOW FILTERING using derived query methods.
+- [~~DATACASS-468~~](https://jira.spring.io/browse/DATACASS-468) - Move `o.s.d.cql` into `o.s.d.cassandra.core.cql`.
+- [~~DATACASS-469~~](https://jira.spring.io/browse/DATACASS-469) - Remove `CassandraOperations.selectBySimpleIds`.
+- [~~DATACASS-472~~](https://jira.spring.io/browse/DATACASS-472) - Upgrade to Cassandra driver 3.3.0.
+
 
 ### Spring Data Gemfire - 2.0
 
@@ -189,12 +210,18 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 - [~~DATAREDIS-602~~](https://jira.spring.io/browse/DATAREDIS-602) - Provide reactive Redis template.
 - [~~DATAREDIS-617~~](https://jira.spring.io/browse/DATAREDIS-617) - Drop support for Jackson 1.
 
-### M3
+#### M3
 - [~~DATAREDIS-626~~](https://jira.spring.io/browse/DATAREDIS-626) - Split up RedisConnection and add defaulting to *.Command interfaces.
 - [~~DATAREDIS-642~~](https://jira.spring.io/browse/DATAREDIS-642) - Upgrade to Lettuce 5.0 M2.
 
-### M4
+#### M4
 - [~~DATAREDIS-574~~](https://jira.spring.io/browse/DATAREDIS-574) - Introduce dedicated RedisClientConfig.
+
+#### RC1
+- [~~DATAREDIS-481~~](https://jira.spring.io/browse/DATAREDIS-481) - Improve `RedisCache` Manger implementation.
+- [~~DATAREDIS-659~~](https://jira.spring.io/browse/DATAREDIS-659) - Provide `ReactiveServerCommands` for basic server interaction.
+- [~~DATAREDIS-661~~](https://jira.spring.io/browse/DATAREDIS-661) - Change RedisServerCommands.getConfig() result to Properties.
+- [~~DATAREDIS-665~~](https://jira.spring.io/browse/DATAREDIS-665) - Upgrade to Lettuce 5.0 RC1.
 
 ### Spring Data REST - 3.0
 
