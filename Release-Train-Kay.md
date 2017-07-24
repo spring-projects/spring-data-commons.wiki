@@ -12,7 +12,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
-- Reactive support for MongoDB, Redis, and Apache Cassandra.
+- Reactive support for MongoDB, Redis, Couchbase, and Apache Cassandra.
 - Upgrade to Java 8.
 - Upgrade to Spring Framework 5.
 - Upgrade to Elasticsearch 5.4.
