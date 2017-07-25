@@ -35,7 +35,7 @@ This page contains a list of the most significant features and bugfixes implemen
 8. [Spring Data Couchbase 3.0](#spring-data-couchbase---30)
 9. [Spring Data for Apache Cassandra 2.0](#spring-data-for-apache-cassandra---20)
 10. [Spring Data Gemfire 2.0](#spring-data-gemfire---20)
-11. [Spring Data Geode 2.0](#spring-data-geode---20)
+11. [Spring Data for Apache Geode 2.0](#spring-data-for-apache-geode---20)
 12. [Spring Data Redis 2.0](#spring-data-redis---20)
 13. [Spring Data REST 3.0](#spring-data-rest---30)
 14. [Spring Data KeyValue 2.0](#spring-data-keyvalue---20)
@@ -116,8 +116,8 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1719~~](https://jira.spring.io/browse/DATAMONGO-1719) - Add fluent alternative for `ReactiveMongoOperations`.
 - [~~DATAMONGO-1719~~](https://jira.spring.io/browse/DATAMONGO-1726) - Add terminating `findOne`/`findFirst` methods to `FluentMongoOperations` returning `null` value instead of `Optional<T>`.
 - [~~DATAMONGO-1733~~](https://jira.spring.io/browse/DATAMONGO-1733) - Allow usage of projection interfaces in FluentMongoOperations.
-- [~~DATAMONGO-1734~~](https://jira.spring.io/browse/DATAMONGO-1734) - Add count() & exists to fluent API.
-- [~~DATAMONGO-1739~~](https://jira.spring.io/browse/DATAMONGO-1739) - Change TerminatingFindOperation.stream() to return a Stream directly.
+- [~~DATAMONGO-1734~~](https://jira.spring.io/browse/DATAMONGO-1734) - Add `count()` & `exists()` to fluent API.
+- [~~DATAMONGO-1739~~](https://jira.spring.io/browse/DATAMONGO-1739) - `TerminatingFindOperation.stream()` now returns a `Stream` directly.
 - [~~DATAMONGO-1748~~](https://jira.spring.io/browse/DATAMONGO-1748) - Add Kotlin extensions for Criteria API.
 
 ### Spring Data Neo4j - 5.0
@@ -196,10 +196,11 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 #### M4
 - [~~SGF-604~~](https://jira.spring.io/browse/SGF-604) - Add Configurers to enable dynamic configuration in the new SDG Annotation configuration model.
 
-### Spring Data Geode - 2.0
+### Spring Data for Apache Geode - 2.0
 
 #### RC1
-- [SGF-609](https://jira.spring.io/browse/SGF-609) - Add Geode module to Spring Data release train.
+- [~~DATAGEODE-20~~](https://jira.spring.io/browse/DATAGEODE-20) - Upgrade to Apache Geode 1.2.0.
+- [~~SGF-609~~](https://jira.spring.io/browse/SGF-609) - Add Geode module to Spring Data release train.
 
 ### Spring Data Redis - 2.0
 
@@ -231,7 +232,7 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 #### RC1
 - [~~DATAREST-1060~~](https://jira.spring.io/browse/DATAREST-1060) - `HttpMessageNotWritableException` when JPA entity has enum attribute.
 - [~~DATAREST-1079~~](https://jira.spring.io/browse/DATAREST-1079) - Upgrade to EvoInflector 1.2.2.
-- [~~DATAREST-1105~~](https://jira.spring.io/browse/DATAREST-1105) - Association links should advertise projections if available.
+- [~~DATAREST-1105~~](https://jira.spring.io/browse/DATAREST-1105) - Association links now advertise projections if available.
 
 ### Spring Data KeyValue - 2.0
 
@@ -242,5 +243,3 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 - [~~DATAKV-187~~](https://jira.spring.io/browse/DATAKV-187) - Remove restriction of ID type to be Serializable.
 
 ### Spring Data Envers - 2.0
-
-#### M1
