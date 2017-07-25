@@ -4,7 +4,8 @@ This page contains a list of the most significant features and bugfixes implemen
 * M2 - April 3rd, 2017
 * M3 - May 9th, 2017
 * M4 - June 14th, 2017
-* RC1 - tba
+* RC1 - July 25th, 2017
+* RC2 - tba
 * GA - tba
 * SR1 - tba
 * SR2 - tba
@@ -78,7 +79,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### RC1
 - [~~DATACMNS-1114~~](https://jira.spring.io/browse/DATACMNS-1114) - Introduce `@NonNullApi`/`@Nullable` annotations.
-- [~~DATACMNS-1120~~](https://jira.spring.io/browse/DATACMNS-1120) - Introduce caching for PropertyPath.
+- [~~DATACMNS-1120~~](https://jira.spring.io/browse/DATACMNS-1120) - Introduce caching for `PropertyPath`.
 
 ### Spring Data JPA - 2.0
 
@@ -197,7 +198,7 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 
 ### Spring Data Geode - 2.0
 
-#### M3
+#### RC1
 - [SGF-609](https://jira.spring.io/browse/SGF-609) - Add Geode module to Spring Data release train.
 
 ### Spring Data Redis - 2.0
@@ -237,7 +238,7 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 #### M3
 - [~~DATAKV-169~~](https://jira.spring.io/browse/DATAKV-169) - Add support for IN keyword in derived queries.
 
-#### RC4
+#### RC1
 - [~~DATAKV-187~~](https://jira.spring.io/browse/DATAKV-187) - Remove restriction of ID type to be Serializable.
 
 ### Spring Data Envers - 2.0
