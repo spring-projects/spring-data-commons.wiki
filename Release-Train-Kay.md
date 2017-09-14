@@ -238,6 +238,12 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 - [~~DATAREDIS-661~~](https://jira.spring.io/browse/DATAREDIS-661) - Change RedisServerCommands.getConfig() result to Properties.
 - [~~DATAREDIS-665~~](https://jira.spring.io/browse/DATAREDIS-665) - Upgrade to Lettuce 5.0 RC1.
 
+#### RC3
+- [~~DATAREDIS-665~~](https://jira.spring.io/browse/DATAREDIS-690) - Upgrade to Lettuce 5.0 RC2.
+
+#### GA
+- [~~DATAREDIS-692~~](https://jira.spring.io/browse/DATAREDIS-692) - Annotate packages and types with `@NonNullApi` and `@Nullable` for null-safety tooling support.
+
 ### Spring Data REST - 3.0
 
 #### M1
