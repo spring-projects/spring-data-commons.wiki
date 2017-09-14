@@ -5,8 +5,9 @@ This page contains a list of the most significant features and bugfixes implemen
 * M3 - May 9th, 2017
 * M4 - June 14th, 2017
 * RC1 - July 25th, 2017
-* RC2 - tba
-* GA - tba
+* RC2 - July 25th, 2017
+* RC3 - September 11th, 2017
+* GA - October 2nd, 2017
 * SR1 - tba
 * SR2 - tba
 * SR3 - tba
@@ -23,6 +24,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - Revised blocking and asynchronous Template API for Apache Cassandra.
 - Java 9 compatibility.
 - Add Spring Data Geode to the release train.
+- Tooling support for null-safety via Spring's `@NonNullApi` and `@Nullable` annotations.
 
 ### Participating modules
 1. [Spring Data Build 2.0](#spring-data-build---20)
@@ -185,6 +187,12 @@ Break Async and Sync operations in `CqlOperations` and `CassandraOperations` int
 - [~~DATACASS-469~~](https://jira.spring.io/browse/DATACASS-469) - Remove `CassandraOperations.selectBySimpleIds`.
 - [~~DATACASS-472~~](https://jira.spring.io/browse/DATACASS-472) - Upgrade to Cassandra driver 3.3.0.
 
+#### RC3
+- [~~DATACASS-482~~](https://jira.spring.io/browse/DATACASS-482) - Annotate packages and types with `@NonNullApi` and `@Nullable` for null-safety tooling support.
+
+#### GA
+- [~~DATACASS-56~~](https://jira.spring.io/browse/DATACASS-56) - Support pagination feature in Cassandra.
+- [~~DATACASS-145~~](https://jira.spring.io/browse/DATACASS-145) - Support for `QueryOptions` and `WriteOptions` with repository query methods.
 
 ### Spring Data Gemfire - 2.0
 
