@@ -122,6 +122,11 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1739~~](https://jira.spring.io/browse/DATAMONGO-1739) - `TerminatingFindOperation.stream()` now returns a `Stream` directly.
 - [~~DATAMONGO-1748~~](https://jira.spring.io/browse/DATAMONGO-1748) - Add Kotlin extensions for Criteria API.
 
+#### RC3
+- [~~DATAMONGO-1762~~](https://jira.spring.io/browse/DATAMONGO-1762) - Annotate packages and types with `@NonNullApi` and `@Nullable` for null-safety tooling support.
+- [~~DATAMONGO-1768~~](https://jira.spring.io/browse/DATAMONGO-1768) - Query-by-Example support without type matching.
+- [~~DATAMONGO-1770~~](https://jira.spring.io/browse/DATAMONGO-1770) - Upgrade to mongo-java-driver 3.5.0 and mongodb-driver-reactivestreams 1.6.0.
+
 ### Spring Data Neo4j - 5.0
 
 #### M1
