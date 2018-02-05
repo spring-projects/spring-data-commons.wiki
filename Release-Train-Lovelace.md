@@ -1,7 +1,7 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data [Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace) release train that will *not* be back-ported into [Kay](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Kay) service releases.
 
-* M1 - January 31st, 2018
-* M2 - February 28th, 2018
+* M1 - February 6th, 2018
+* M2 - March 23rd, 2018
 * RC1 - tba
 * GA - June, 2018
 * SR1 - tba
@@ -10,6 +10,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
+- MongoDB 3.6 support for Change Streams and `$jsonSchema`.
+- Apache Cassandra mapping improvements for `Map` and tuple types.
+- Include Spring Data JDBC in release train.
 
 ### Participating modules
 1. [Spring Data Build 2.1](#spring-data-build---21)
@@ -26,7 +29,9 @@ This page contains a list of the most significant features and bugfixes implemen
 12. [Spring Data Redis 2.1](#spring-data-redis---21)
 13. [Spring Data REST 3.1](#spring-data-rest---31)
 14. [Spring Data KeyValue 2.1](#spring-data-keyvalue---21)
-15. [Spring Data Envers 2.1](#spring-data-envers---21)
+15. [Spring Data LDAP 2.1](#spring-data-ldap---21)
+16. [Spring Data JDBC 1.0](#spring-data-jdbc---10)
+17. [Spring Data Envers 2.1](#spring-data-envers---21)
 
 ### Spring Data Build - 2.1
 
@@ -35,18 +40,27 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Commons - 2.1
 
 #### M1
+- [~~DATACMNS-1206~~](https://jira.spring.io/browse/DATACMNS-1206) - Introduce abstraction to detect declared methods in declaration order.
 
 ### Spring Data JPA - 2.1
 
 #### M1
+- [~~DATAJPA-949~~](https://jira.spring.io/browse/DATAJPA-949) - Add support for JPA 2.2 Query.getResultStream().
 
 ### Spring Data MongoDB - 2.1
 
 #### M1
+- [~~DATAMONGO-1322~~](https://jira.spring.io/browse/DATAMONGO-1322) - Add support for validator when creating collection.
+- [~~DATAMONGO-1761~~](https://jira.spring.io/browse/DATAMONGO-1761) - Add distinct operation to MongoTemplate.
+- [~~DATAMONGO-1803~~](https://jira.spring.io/browse/DATAMONGO-1803) - Add support for MongoDB 3.6 change streams.
+- [~~DATAMONGO-1835~~](https://jira.spring.io/browse/DATAMONGO-1835) - Add support for $jsonSchema to Criteria API.
+- [~~DATAMONGO-1846~~](https://jira.spring.io/browse/DATAMONGO-1845) - Upgrade to MongoDB Java Driver 3.6.
 
 ### Spring Data Neo4j - 5.1
 
 #### M1
+- [~~DATAGRAPH-1056~~](https://jira.spring.io/browse/DATAGRAPH-1056) - Support for persistence constructors.
+- [~~DATAGRAPH-1065~~](https://jira.spring.io/browse/DATAGRAPH-1065) - Upgrade to Neo4j OGM 3.1.0.
 
 ### Spring Data for Apache Solr - 3.1
 
@@ -63,24 +77,48 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data for Apache Cassandra - 2.1
 
 #### M1
+- [~~DATACASS-284~~](https://jira.spring.io/browse/DATACASS-284) - Add support for TupleType/TupleValue.
+- [~~DATACASS-485~~](https://jira.spring.io/browse/DATACASS-485) - Add fluent alternative for CassandraTemplateOperations.
+- [~~DATACASS-487~~](https://jira.spring.io/browse/DATACASS-487) - Support `Map`s with mapped and converted key/value types.
+- [~~DATACASS-512~~](https://jira.spring.io/browse/DATACASS-512) - Support exists and count projections.
 
 ### Spring Data Gemfire - 2.1
 
 #### M1
+- [~~SGF-401~~](https://jira.spring.io/browse/SGF-401) - Add Spark Connector support.
+- [~~SGF-428~~](https://jira.spring.io/browse/SGF-428) - Add HDFS Storage support.
+- [~~SGF-689~~](https://jira.spring.io/browse/SGF-689) - Add support for JSR-107 JCache API Annotations in Caching-defined Regions.
 
 ### Spring Data for Apache Geode - 2.1
 
 #### M1
 
+- [~~DATAGEODE-60~~](https://jira.spring.io/browse/DATAGEODE-60) - Add support for JSR-107 JCache API Annotations in Caching-defined Regions.
+
+
 ### Spring Data Redis - 2.1
 
 #### M1
+- [~~DATAREDIS-580~~](https://jira.spring.io/browse/DATAREDIS-580) - Support Master/Slave connections using Lettuce.
+- [~~DATAREDIS-605~~](https://jira.spring.io/browse/DATAREDIS-605) - Query by Example support.
+- [~~DATAREDIS-682~~](https://jira.spring.io/browse/DATAREDIS-682) - Support unix domain socket connections.
+- [~~DATAREDIS-713~~](https://jira.spring.io/browse/DATAREDIS-713) - Provide constant UTF-8 and ASCII StringRedisSerializer instances.
 
 ### Spring Data REST - 3.1
 
 #### M1
+- [~~DATAREST-1176~~](https://jira.spring.io/browse/DATAREST-1176) - Add ability to only expose repository methods explicitly declared for exposure.
 
 ### Spring Data KeyValue - 2.1
+
+#### M1
+
+### Spring Data LDAP - 2.1
+
+#### M1
+- [~~DATALDAP-5~~](https://jira.spring.io/browse/DATALDAP-5) - Add CDI extension for LDAP repositories.
+
+### Spring Data JDBC - 1.0
 
 #### M1
 
