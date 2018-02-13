@@ -56,6 +56,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1835~~](https://jira.spring.io/browse/DATAMONGO-1835) - Add support for $jsonSchema to Criteria API.
 - [~~DATAMONGO-1846~~](https://jira.spring.io/browse/DATAMONGO-1845) - Upgrade to MongoDB Java Driver 3.6.
 
+#### M2
+- [~~DATAMONGO-1873~~](https://jira.spring.io/browse/DATAMONGO-1873) - Add `value()` alias for `@Document(collection = "…")`.
+
 ### Spring Data Neo4j - 5.1
 
 #### M1
