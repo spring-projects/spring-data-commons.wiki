@@ -8,9 +8,10 @@ This page contains a list of the most significant features and bugfixes implemen
 * RC2 - July 25th, 2017
 * RC3 - September 11th, 2017
 * GA - October 2nd, 2017
-* SR1 - tba
-* SR2 - tba
-* SR3 - tba
+* SR1 - October 27th, 2017
+* SR2 - November 27th, 2017
+* SR3 - January 24th, 2018
+* SR3 - February 19th, 2018
 
 ### Core themes
 
