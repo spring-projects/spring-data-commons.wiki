@@ -20,7 +20,7 @@ This page contains a list of the most significant features and bugfixes implemen
 3. [Spring Data JPA 2.1](#spring-data-jpa---21)
 4. [Spring Data MongoDB 2.1](#spring-data-mongodb---21)
 5. [Spring Data Neo4j 5.1](#spring-data-neo4j---51)
-6. [Spring Data for Apache Solr 3.1](#spring-data-for-apache-solr---31)
+6. [Spring Data for Apache Solr 4.0](#spring-data-for-apache-solr---40)
 7. [Spring Data Elasticsearch 3.1](#spring-data-elasticsearch---31)
 8. [Spring Data Couchbase 3.1](#spring-data-couchbase---31)
 9. [Spring Data for Apache Cassandra 2.1](#spring-data-for-apache-cassandra---21)
@@ -65,7 +65,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAGRAPH-1056~~](https://jira.spring.io/browse/DATAGRAPH-1056) - Support for persistence constructors.
 - [~~DATAGRAPH-1065~~](https://jira.spring.io/browse/DATAGRAPH-1065) - Upgrade to Neo4j OGM 3.1.0.
 
-### Spring Data for Apache Solr - 3.1
+### Spring Data for Apache Solr - 4.0
 
 #### M1
 
