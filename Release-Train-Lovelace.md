@@ -1,9 +1,9 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data [Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace) release train that will *not* be back-ported into [Kay](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Kay) service releases.
 
 * M1 - February 6th, 2018
-* M2 - March 23rd, 2018
-* RC1 - tba
-* GA - June, 2018
+* M2 - April 5th, 2018
+* RC1 - June, 2018
+* GA - July, 2018
 * SR1 - tba
 * SR2 - tba
 * SR3 - tba
