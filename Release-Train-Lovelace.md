@@ -14,6 +14,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - MongoDB 3.6 support for Change Streams and `$jsonSchema`.
 - Apache Cassandra mapping improvements for `Map` and tuple types.
 - Include Spring Data JDBC in release train.
+- Composable repositories support via CDI.
 
 ### Participating modules
 1. [Spring Data Build 2.1](#spring-data-build---21)
@@ -43,6 +44,10 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [~~DATACMNS-1206~~](https://jira.spring.io/browse/DATACMNS-1206) - Introduce abstraction to detect declared methods in declaration order.
 
+#### M2
+- [~~DATACMNS-1260~~](https://jira.spring.io/browse/DATACMNS-1260) - Extract `EvaluationContextProvider` and SPIs into dedicated package.
+- [~~DATACMNS-1255~~](https://jira.spring.io/browse/DATACMNS-1255) - Extend configuration of CDI repository settings.
+
 ### Spring Data JPA - 2.1
 
 #### M1
@@ -59,6 +64,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M2
 - [~~DATAMONGO-1873~~](https://jira.spring.io/browse/DATAMONGO-1873) - Add `value()` alias for `@Document(collection = "…")`.
+- [~~DATAMONGO-1880~~](https://jira.spring.io/browse/DATAMONGO-1880) - Add support for Client Sessions.
 
 ### Spring Data Neo4j - 5.1
 
@@ -86,6 +92,10 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACASS-487~~](https://jira.spring.io/browse/DATACASS-487) - Support `Map`s with mapped and converted key/value types.
 - [~~DATACASS-512~~](https://jira.spring.io/browse/DATACASS-512) - Support exists and count projections.
 
+#### M2
+- [~~DATACASS-106~~](https://jira.spring.io/browse/DATACASS-106) - Support persistence lifecycle callbacks.
+- [~~DATACASS-155~~](https://jira.spring.io/browse/DATACASS-155) - Add option for TIMESTAMP in WriteOptions.
+
 ### Spring Data Gemfire - 2.1
 
 #### M1
@@ -108,10 +118,21 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAREDIS-682~~](https://jira.spring.io/browse/DATAREDIS-682) - Support unix domain socket connections.
 - [~~DATAREDIS-713~~](https://jira.spring.io/browse/DATAREDIS-713) - Provide constant UTF-8 and ASCII StringRedisSerializer instances.
 
+#### M2
+- [~~DATAREDIS-543~~](https://jira.spring.io/browse/DATAREDIS-543) - Spring Data Redis should support the `@TypeAlias` annotation.
+- [~~DATAREDIS-545~~](https://jira.spring.io/browse/DATAREDIS-545) - Support connection-pooling for Redis Cluster with Lettuce.
+- [~~DATAREDIS-635~~](https://jira.spring.io/browse/DATAREDIS-635) - Implement Cluster `SCAN` support for Lettuce.
+- [~~DATAREDIS-731~~](https://jira.spring.io/browse/DATAREDIS-731) - Share native Lettuce Cluster connection across `LettuceClusterConnection`.
+- [~~DATAREDIS-762~~](https://jira.spring.io/browse/DATAREDIS-762) - Add support for static Master/Slave setups with provided nodes.
+- [~~DATAREDIS-782~~](https://jira.spring.io/browse/DATAREDIS-782) - Add support for `SET key value NX EX ttl`.
+
 ### Spring Data REST - 3.1
 
 #### M1
 - [~~DATAREST-1176~~](https://jira.spring.io/browse/DATAREST-1176) - Add ability to only expose repository methods explicitly declared for exposure.
+
+#### M2
+- [~~DATAREST-1212~~](https://jira.spring.io/browse/DATAREST-1212) - Deprecate `RepositoryRestConfigurerAdapter`.
 
 ### Spring Data KeyValue - 2.1
 
@@ -122,9 +143,16 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [~~DATALDAP-5~~](https://jira.spring.io/browse/DATALDAP-5) - Add CDI extension for LDAP repositories.
 
+#### M2
+- [~~DATALDAP-60~~](https://jira.spring.io/browse/DATALDAP-60) - Enable Spring Data LDAP for Spring Data REST usage.
+
 ### Spring Data JDBC - 1.0
 
 #### M1
+
+#### M2
+- [~~DATAJDBC-184~~](https://jira.spring.io/browse/DATAJDBC-184) - Support snake case (delimiter character) naming strategy.
+- [~~DATAJDBC-130~~](https://jira.spring.io/browse/DATAJDBC-130) - Support Lists.
 
 ### Spring Data Envers - 2.1
 
