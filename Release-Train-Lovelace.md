@@ -11,7 +11,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
-- MongoDB 3.6 support for Change Streams and `$jsonSchema`.
+- MongoDB 3.6 support for Change Streams, `$jsonSchema`, Client Sessions and Transactions.
 - Apache Cassandra mapping improvements for `Map` and tuple types.
 - Include Spring Data JDBC in release train.
 - Composable repositories support via CDI.
