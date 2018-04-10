@@ -15,6 +15,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - Apache Cassandra mapping improvements for `Map` and tuple types.
 - Include Spring Data JDBC in release train.
 - Composable repositories support via CDI.
+- Improved Connection Handling for reactive Redis and static Master/Slave use.
 
 ### Participating modules
 1. [Spring Data Build 2.1](#spring-data-build---21)
@@ -65,6 +66,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M2
 - [~~DATAMONGO-1873~~](https://jira.spring.io/browse/DATAMONGO-1873) - Add `value()` alias for `@Document(collection = "…")`.
 - [~~DATAMONGO-1880~~](https://jira.spring.io/browse/DATAMONGO-1880) - Add support for Client Sessions.
+- [~~DATAMONGO-1903~~](https://jira.spring.io/browse/DATAMONGO-1903) - Align database name check in SimpleMongoDbFactory with MongoDB limitations.
 
 ### Spring Data Neo4j - 5.1
 
