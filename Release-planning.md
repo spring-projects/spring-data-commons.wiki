@@ -2,15 +2,17 @@
 
 ## Upcoming
 
+* [Lovelace](Release-Train-Lovelace)
+
+## Released
+
+* Oct, 2nd 2017 - [Kay GA](Release-Train-Kay)
 * Mar, 20th 2017 - Kay RC1
 * Jan, 4th 2017 - Kay M2
 * Dec, 12th 2016 - [Ingalls GA](Release-Train-Ingalls)
 * Nov, 28th 2016 - Ingalls RC1 
 * Nov, 11th 2016 - Kay M1
 * Nov, 2nd 2016 - Hopper SR5
-
-## Released
-
 * Sep, 2016 - Hopper SR4
 * Sep, 2016 - Gosling SR6
 * Sep, 2016 - Gosling SR5
