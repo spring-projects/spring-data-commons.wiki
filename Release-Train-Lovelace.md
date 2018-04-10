@@ -4,7 +4,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * M2 - April 5th, 2018
 * M3 - May 2nd, 2018
 * RC1 - July 2nd, 2018
-* GA - August 1st, 2018
+* GA - September, 2018
 * SR1 - tba
 * SR2 - tba
 * SR3 - tba
