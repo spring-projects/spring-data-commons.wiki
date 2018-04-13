@@ -46,8 +46,10 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-1206~~](https://jira.spring.io/browse/DATACMNS-1206) - Introduce abstraction to detect declared methods in declaration order.
 
 #### M2
-- [~~DATACMNS-1260~~](https://jira.spring.io/browse/DATACMNS-1260) - Extract `EvaluationContextProvider` and SPIs into dedicated package.
 - [~~DATACMNS-1255~~](https://jira.spring.io/browse/DATACMNS-1255) - Extend configuration of CDI repository settings.
+
+#### M3
+- [DATACMNS-1260](https://jira.spring.io/browse/DATACMNS-1260) - Extract `EvaluationContextProvider` and SPIs into dedicated package.
 
 ### Spring Data JPA - 2.1
 
