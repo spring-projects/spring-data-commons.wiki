@@ -2,7 +2,7 @@ The following tables provide a quick overview over the features available in the
 
 * <code>-</code> - not (yet) available
 * <code>+</code> - available
-* <code>o</code> - inadequate
+* <code>o</code> - doesn't make sense in the context of this module
 
 ## Official modules
 
@@ -216,3 +216,15 @@ The following tables provide a quick overview over the features available in the
         </tr>
     </tbod>
 </table>
+
+## Terms
+
+- **Mapping subsystem** – mapping metadata (`MappingContext`, `PersistentEntity`, `PersistentProperty`) and store-to-object conversion implementation (`EntityConverter`).
+- **Template API** – A `…Template` implementation to allow low-level persistence operations taking care of resource management, exception translation and object mapping.
+- **Spring XML namespace** – Spring XML namespace support for configuring infrastructure and repositories.
+- **Auditing** – support for auditing backing the `@Enable…Auditing` annotation, i.e. support for `@CreatedBy`, `@LastModifeidBy`, `@CreatedDate`, `@LastModifiedDate` annotations on aggregate roots.
+- **CRUD implementation** – implementation of `CrudRepository`.
+- **Declarative query methods** – support for declaring query methods in repository interfaces either backed by a manually declared query (through `@Query`) or by query derivation.
+- **Pagination support** – implementation of `PagingAndSortingRepository` as well as support of `Pageable` in query methods.
+- **JavaConfig** – Implementation of configuration integration backing the `@Enable…Repository` annotation.
+- **CDI integration** – CDI extension implementation.
