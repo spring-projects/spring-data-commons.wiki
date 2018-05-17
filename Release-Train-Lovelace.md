@@ -2,7 +2,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 * M1 - February 6th, 2018
 * M2 - April 13th, 2018
-* M3 - May 15th, 2018
+* M3 - May 17th, 2018
 * RC1 - July 2nd, 2018
 * GA - September, 2018
 * SR1 - tba
@@ -11,8 +11,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
-- MongoDB 3.6 support for Change Streams, `$jsonSchema`, Client Sessions and Transactions.
-- Apache Cassandra mapping improvements for `Map` and tuple types, Lifecycle Callbacks.
+- MongoDB 3.6 support for Change Streams, `$jsonSchema`, Client Sessions, and Transactions.
+- Apache Cassandra mapping improvements for `Map` and tuple types, Lifecycle Callbacks, Kotlin Extensions.
 - Include Spring Data JDBC in release train.
 - Composable repositories support via CDI.
 - Improved Connection Handling for reactive Redis and static Master/Slave use.
@@ -70,6 +70,12 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1880~~](https://jira.spring.io/browse/DATAMONGO-1880) - Add support for Client Sessions.
 - [~~DATAMONGO-1903~~](https://jira.spring.io/browse/DATAMONGO-1903) - Align database name check in SimpleMongoDbFactory with MongoDB limitations.
 
+#### M3
+- [~~DATAMONGO-1874~~](https://jira.spring.io/browse/DATAMONGO-1874) - Making `EvaluationContextExtensions` visible to SpEL feature in collection name of `@Document`.
+- [~~DATAMONGO-1920~~](https://jira.spring.io/browse/DATAMONGO-1920) - Add support for transactions (sync).
+- [~~DATAMONGO-1968~~](https://jira.spring.io/browse/DATAMONGO-1968) - Add support for configuration using `com.mongodb.client.MongoClient`.
+- [~~DATAMONGO-1970~~](https://jira.spring.io/browse/DATAMONGO-1970) - Add support for transactions (reactive).
+
 ### Spring Data Neo4j - 5.1
 
 #### M1
@@ -99,6 +105,9 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M2
 - [~~DATACASS-106~~](https://jira.spring.io/browse/DATACASS-106) - Support persistence lifecycle callbacks.
 - [~~DATACASS-155~~](https://jira.spring.io/browse/DATACASS-155) - Add option for TIMESTAMP in WriteOptions.
+
+#### M3
+- [~~DATACASS-484~~](https://jira.spring.io/browse/DATACASS-484) - Add Kotlin extensions for Template API.
 
 ### Spring Data Gemfire - 2.1
 
