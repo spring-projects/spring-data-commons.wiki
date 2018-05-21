@@ -11,7 +11,10 @@ This page contains a list of the most significant features and bugfixes implemen
 * SR1 - October 27th, 2017
 * SR2 - November 27th, 2017
 * SR3 - January 24th, 2018
-* SR3 - February 19th, 2018
+* SR4 - February 19th, 2018
+* SR5 - February 28th, 2018
+* SR6 - April 4th, 2018
+* SR7 - May 8th, 2018
 
 ### Core themes
 
