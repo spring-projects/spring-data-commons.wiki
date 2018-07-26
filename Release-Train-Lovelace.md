@@ -127,6 +127,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M3
 - [~~DATACASS-484~~](https://jira.spring.io/browse/DATACASS-484) - Add Kotlin extensions for Template API.
+
+#### RC1
 - [~~DATACASS-529~~](https://jira.spring.io/browse/DATACASS-529) - Allow slice queries using reactive repositories.
 - [~~DATACASS-573~~](https://jira.spring.io/browse/DATACASS-573) - Add support for immutable objects.
 - [~~DATACASS-579~~](https://jira.spring.io/browse/DATACASS-579) - Remove Google Guava dependency from pom.xml.
