@@ -3,7 +3,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * M1 - February 6th, 2018
 * M2 - April 13th, 2018
 * M3 - May 17th, 2018
-* RC1 - July 25th, 2018
+* RC1 - July 26th, 2018
 * RC2 - August 18th, 2018
 * GA - September 19th, 2018
 * SR1 - tba
@@ -12,7 +12,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
+- Support of immutable objects.
 - MongoDB 3.6 support for Change Streams, `$jsonSchema`, Client Sessions, and Transactions.
+- Migrate to Querydsl Document API for MongoDB and import Querydsl MongoDB support classes to Spring Data MongoDB repository.
 - Apache Cassandra mapping improvements for `Map` and tuple types, Lifecycle Callbacks, Kotlin Extensions.
 - Include Spring Data JDBC in release train.
 - Composable repositories support via CDI.
@@ -52,10 +54,17 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M3
 - [DATACMNS-1260](https://jira.spring.io/browse/DATACMNS-1260) - Extract `EvaluationContextProvider` and SPIs into dedicated package.
 
+#### RC1
+- [~~DATACMNS-1322~~](https://jira.spring.io/browse/DATACMNS-1322) - Add support for immutable objects in PersistentPropertyAccessor.
+- [~~DATACMNS-1324~~](https://jira.spring.io/browse/DATACMNS-1324) - Add extensible proxy detection infrastructure.
+
 ### Spring Data JPA - 2.1
 
 #### M1
 - [~~DATAJPA-949~~](https://jira.spring.io/browse/DATAJPA-949) - Add support for JPA 2.2 Query.getResultStream().
+
+#### RC1
+- [~~DATAJPA-1348~~](https://jira.spring.io/browse/DATAJPA-1348) - Upgrade build to Hibernate 5.3 GA.
 
 ### Spring Data MongoDB - 2.1
 
@@ -76,6 +85,14 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1920~~](https://jira.spring.io/browse/DATAMONGO-1920) - Add support for transactions (sync).
 - [~~DATAMONGO-1968~~](https://jira.spring.io/browse/DATAMONGO-1968) - Add support for configuration using `com.mongodb.client.MongoClient`.
 - [~~DATAMONGO-1970~~](https://jira.spring.io/browse/DATAMONGO-1970) - Add support for transactions (reactive).
+
+#### RC1
+
+- [~~DATAMONGO-595~~](https://jira.spring.io/browse/DATAMONGO-595) - Expose new QueryDSL elemMatch feature.
+- [~~DATAMONGO-1185~~](https://jira.spring.io/browse/DATAMONGO-1185) - Provide lifecycle events when using QueryDSL.
+- [~~DATAMONGO-1311~~](https://jira.spring.io/browse/DATAMONGO-1311) - Add an option to specify the `cursor.batchSize()` for repository methods returning streams.
+- [~~DATAMONGO-1827~~](https://jira.spring.io/browse/DATAMONGO-1827) - Allow document replacements via `MongoCollection.findOneAndReplace(…)`.
+- [~~DATAMONGO-1848~~](https://jira.spring.io/browse/DATAMONGO-1848) - Migrate to Document API-based Querydsl implementation.
 
 ### Spring Data Neo4j - 5.1
 
@@ -140,6 +157,10 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAREDIS-762~~](https://jira.spring.io/browse/DATAREDIS-762) - Add support for static Master/Slave setups with provided nodes.
 - [~~DATAREDIS-782~~](https://jira.spring.io/browse/DATAREDIS-782) - Add support for `SET key value NX EX ttl`.
 
+#### RC1
+- [~~DATAREDIS-743~~](https://jira.spring.io/browse/DATAREDIS-743) - Add support for reactive keyspace scanning with `SCAN` commands.
+- [~~DATAREDIS-849~~](https://jira.spring.io/browse/DATAREDIS-849) - Add support for immutable objects.
+
 ### Spring Data REST - 3.1
 
 #### M1
@@ -150,7 +171,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data KeyValue - 2.1
 
-#### M1
+#### RC1
+- [~~DATAKV-225~~](https://jira.spring.io/browse/DATAKV-225) - Add support for immutable objects.
 
 ### Spring Data LDAP - 2.1
 
