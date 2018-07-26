@@ -55,6 +55,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [DATACMNS-1260](https://jira.spring.io/browse/DATACMNS-1260) - Extract `EvaluationContextProvider` and SPIs into dedicated package.
 
 #### RC1
+- [~~DATACMNS-983~~](https://jira.spring.io/browse/DATACMNS-983) - Support for Vavr's `Try` as query method return value.
 - [~~DATACMNS-1322~~](https://jira.spring.io/browse/DATACMNS-1322) - Add support for immutable objects in PersistentPropertyAccessor.
 - [~~DATACMNS-1324~~](https://jira.spring.io/browse/DATACMNS-1324) - Add extensible proxy detection infrastructure.
 
@@ -126,6 +127,10 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M3
 - [~~DATACASS-484~~](https://jira.spring.io/browse/DATACASS-484) - Add Kotlin extensions for Template API.
+- [~~DATACASS-529~~](https://jira.spring.io/browse/DATACASS-529) - Allow slice queries using reactive repositories.
+- [~~DATACASS-573~~](https://jira.spring.io/browse/DATACASS-573) - Add support for immutable objects.
+- [~~DATACASS-579~~](https://jira.spring.io/browse/DATACASS-579) - Remove Google Guava dependency from pom.xml.
+- [~~DATACASS-580~~](https://jira.spring.io/browse/DATACASS-580) - Upgrade to Cassandra Driver 3.5.1.
 
 ### Spring Data Gemfire - 2.1
 
