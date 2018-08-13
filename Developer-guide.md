@@ -32,19 +32,55 @@ The Spring Data Commons module provides a sophisticated system to gather and use
 #### Core mapping abstractions
 
 ##### `MappingContext`
+
 The base of any mappings is the `MappingContext` each store has it's own implementation `<Store>MappingContext` which has the main purpose of providing a consistent set of instances of mapping related classes to the various pieces of the mapping infrastructure.
 
 ##### `EntityWriter`, `EntityReader` & `EntityConverter`
-The main abstractions are `EntityWriter` and `EntityReader` which provide `write`/`read` methods that take a `sink`/`source` to write to / read from. If a store reads and writes from the same kind of object e.g. the `DbObject` of MongoDb, the two interfaces get combined into that of an `EntityConverter`.
 
-For reading and writing the different pieces of an entity need to get converted into something that can be added to a `sink` or read from a 'source'. This is a process consisting of multiple steps:
+The main abstractions are `EntityWriter` and `EntityReader` which provide `write`/`read` methods that take a `sink`/`source` to write to / read from. 
+If a store reads and writes from the same kind of object e.g. the `DbObject` of MongoDb, the two interfaces get combined into that of an `EntityConverter`.
 
-##### `ConversionService`
-1. Figure out what conversion is required. For example, an entity might contain an attribute of type `Enum` but the store doesn't support enums directly, so it needs to get converted. What the conversion target is, depends on the source type, but also possibly on annotations or other configurations. You might want to consider annotations on the attribute to decide if you want to store an Enum as it's ordinal number (`Integer`), or its name (`String`). This decision is based on the `<Store>PersistentProperty`, which might also provide additional information about how to store attribute information, for example, the name of a column to use or the attribute name in a JSON format.
+For reading and writing the different pieces of an entity need to get converted into something that can be added to a `sink` or read from a `source`. This is a process consisting of multiple steps:
 
-2. Do the actual conversion. This is done through a `ConversionService` in most cases.
+1. Figure out what conversion is required. For example, an entity might contain an attribute of type `Enum` but the store doesn't support enums directly, so it needs to get converted. 
+What the conversion target is, depends on the source type, but also possibly on annotations or other configurations. 
+You might want to consider annotations on the attribute to decide if you want to store an Enum as it's ordinal number (`Integer`), or its name (`String`). 
+This decision is based on the `<Store>PersistentProperty`, which might also provide additional information about how to store attribute information, for example, the name of a column to use or the attribute name in a JSON format.
 
-3. If an attribute is itself an entity. The process typically gets applied recursively. The decision if an attribute is an entity is again made by the `<Store>PersistentProperty` and is by default based on a list of "simple types". Attributes that aren't compatible with one such simple type are considered an entity.
+2. Do the actual conversion. This is done through a `ConversionService` if it is a one to one conversion, i.e. one type needs to get converted to one other type just as in the enum example. 
+More complex mappings such as those of entities are the task of the of the `EntityWriter`, `EntityReader`, or `EntityConversion`. 
+The same might apply to other examples like `Map`s that need special handling in order to be converted to the target structure. 
+
+3. If an attribute is itself an entity. The process typically gets applied recursively. The decision if an attribute is an entity is again made by the `<Store>PersistentProperty` and is by default based on a list of "simple types". 
+Attributes that aren't compatible with one such simple type are considered an entity.
+
+#### `ConversionService`
+
+A `ConversionService` is a Spring Framework class that does conversions for you. 
+Given a source object and a target type it converts one into the other.
+In the context of Spring Data it is used to convert non-entity types from the types used in the object model to types used by the persistent storage.
+This was described in the previous section about `EntityWriter` and `EntityReader`.
+They need a reference to a `ConversionService`.
+
+It is important to keep this `ConversionService` separate from other instances that might exist in an application, like the one that converts types transmitted in HTTP requests to types used in controller methods.
+
+In Spring Data you construct a `ConversionService` from a `CustomConversion`.
+
+#### `CustomConversions`
+
+`CustomConversions` contain `Converters` which are the pieces that do the job inside a `ConversionService` plus additional information:
+
+* Is the `Converter` intended to be used when writing to the persistence store?
+* Is the `Converter` intended to be used when reading to the persistence store?
+* A `SimpleTypeHolder` which gets filled based on the converters. 
+    If a `Converter` uses a given type as source type and this `Converter` is intended for writing this type is considered a simple type.
+    Let's say you register a `Converter` in your `CustomConversions` that converts an `Address` to a `String`. 
+    This means you can save (i.e. write) `Address` instances without considering separate entities, which requires some sort of separate "table". 
+    Therefore it is considered simple.
+    The `SimpleTypeHolder` also contains some generic default types that probably all stores can handle directly (primitives, `String` ...) and possibly some store dependent ones.
+    Maybe your store knows how to handle `BigDecimal` or has it's own `Struct` that it can handle without any conversion.
+    
+    This `SimpleTypeHolder` should find it's way into the `MappingContext` where it is used to destinguish entities from simple types.
 
 #### Entity instantiation
 
@@ -168,10 +204,6 @@ TODO
 When building a store implementation for a data store we do not already support the most interesting parts are the mapping and conversion system as well as the repository abstraction. If the store you target already supports entity mapping (like JPA for example) you can implement the repository abstraction directly on top of it. Otherwise you need to integrate with the mapping and conversion system. The following sections will describe the important abstractions and classes you'll have to take a look and and extend/implement.
 
 As example for an implementation of store support with Spring Data mapping have a look at Spring Data MongoDB, for a plain repository abstraction integration consider taking a look at Spring Data JPA.
-
-### Mapping and conversion system
-
-TODO
 
 ### Repository abstraction
 
