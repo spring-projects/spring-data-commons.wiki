@@ -204,6 +204,12 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAJDBC-184~~](https://jira.spring.io/browse/DATAJDBC-184) - Support snake case (delimiter character) naming strategy.
 - [~~DATAJDBC-130~~](https://jira.spring.io/browse/DATAJDBC-130) - Support Lists.
 
+#### RC1
+- [~~DATAJDBC-235~~](https://jira.spring.io/browse/DATAJDBC-235) - Support for configurable conversions.
+
+#### RC2
+- [~~DATAJDBC-229~~](https://jira.spring.io/browse/DATAJDBC-229) - Support UUIDs as simple type.
+
 ### Spring Data Envers - 2.1
 
 #### M1
