@@ -13,7 +13,8 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Core themes
 
 - Support of immutable objects.
-- MongoDB 3.6 support for Change Streams, `$jsonSchema`, Client Sessions, and Transactions.
+- Support for deferred JPA repository initialization.
+- MongoDB 3.6 support for change streams, `$jsonSchema`, client sessions, and transactions.
 - Migrate to Querydsl Document API for MongoDB and import Querydsl MongoDB support classes to Spring Data MongoDB repository.
 - Apache Cassandra mapping improvements for `Map` and tuple types, Lifecycle Callbacks, Kotlin Extensions.
 - Include Spring Data JDBC in release train.
@@ -59,6 +60,11 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-1322~~](https://jira.spring.io/browse/DATACMNS-1322) - Add support for immutable objects in PersistentPropertyAccessor.
 - [~~DATACMNS-1324~~](https://jira.spring.io/browse/DATACMNS-1324) - Add extensible proxy detection infrastructure.
 
+#### RC2
+
+- [~~ DATACMNS-1368~~](https://jira.spring.io/browse/DATACMNS-1368) - Support for deferred repository initialization.
+- [~~ DATACMNS-1269~~](https://jira.spring.io/browse/DATACMNS-1269) - Support for multiple `AuditorAware` beans handling different auditor types.
+
 ### Spring Data JPA - 2.1
 
 #### M1
@@ -66,6 +72,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC1
 - [~~DATAJPA-1348~~](https://jira.spring.io/browse/DATAJPA-1348) - Upgrade build to Hibernate 5.3 GA.
+
+#### RC2
+- [~~DATAJPA-1397~~](https://jira.spring.io/browse/DATAJPA-1397) - Support for deferred repository initialization ([example](https://github.com/spring-projects/spring-data-examples/tree/master/jpa/deferred)).
 
 ### Spring Data MongoDB - 2.1
 
