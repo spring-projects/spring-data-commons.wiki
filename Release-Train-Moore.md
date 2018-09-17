@@ -1,6 +1,98 @@
+This page contains a list of the most significant features and bugfixes implemented in the Spring Data [Moore](https://en.wikipedia.org/wiki/Gordon_Moore) release train that will *not* be back-ported into [Lovelace](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Lovelace) service releases.
+
+* M1 - tba
+* M2 - tba
+* RC1 - tba
+* GA - tba
+
 ### Core themes
 
 - Revised entity callback API (replacing the application event based model)
 - Spring Data Elasticsearch rewrite on top of the high-level client API
 - Spring Data R2DBC
+- Redis Streams support
 - Reactive Querydsl in Spring Data MongoDB
+
+### Participating modules
+1. [Spring Data Build 2.2](#spring-data-build---22)
+2. [Spring Data Commons 2.2](#spring-data-commons---22)
+3. [Spring Data JPA 2.2](#spring-data-jpa---22)
+4. [Spring Data MongoDB 2.2](#spring-data-mongodb---22)
+5. [Spring Data Neo4j 5.2](#spring-data-neo4j---52)
+6. [Spring Data for Apache Solr 4.0](#spring-data-for-apache-solr---40)
+7. [Spring Data Elasticsearch 3.2](#spring-data-elasticsearch---32)
+8. [Spring Data Couchbase 3.2](#spring-data-couchbase---32)
+9. [Spring Data for Apache Cassandra 2.2](#spring-data-for-apache-cassandra---22)
+10. [Spring Data Gemfire 2.2](#spring-data-gemfire---22)
+11. [Spring Data for Apache Geode 2.2](#spring-data-for-apache-geode---22)
+12. [Spring Data Redis 2.2](#spring-data-redis---22)
+13. [Spring Data REST 3.2](#spring-data-rest---32)
+14. [Spring Data KeyValue 2.2](#spring-data-keyvalue---22)
+15. [Spring Data LDAP 2.2](#spring-data-ldap---22)
+16. [Spring Data JDBC 1.1](#spring-data-jdbc---11)
+17. [Spring Data Envers 2.2](#spring-data-envers---22)
+
+### Spring Data Build - 2.2
+
+#### M1
+
+### Spring Data Commons - 2.2
+
+#### M1
+
+### Spring Data JPA - 2.2
+
+#### M1
+
+### Spring Data MongoDB - 2.2
+
+#### M1
+
+### Spring Data Neo4j - 5.2
+
+#### M1
+
+### Spring Data for Apache Solr - 4.0
+
+#### M1
+
+### Spring Data Elasticsearch - 3.2
+
+#### M1
+
+### Spring Data Couchbase - 3.2
+
+#### M1
+
+### Spring Data for Apache Cassandra - 2.2
+
+#### M1
+
+### Spring Data Gemfire - 2.2
+
+#### M1
+
+### Spring Data for Apache Geode - 2.2
+
+#### M1
+
+
+### Spring Data Redis - 2.2
+
+#### M1
+
+### Spring Data REST - 3.2
+
+#### M1
+
+### Spring Data LDAP - 2.2
+
+#### M1
+
+### Spring Data JDBC - 1.1
+
+#### M1
+
+### Spring Data Envers - 2.2
+
+#### M1
