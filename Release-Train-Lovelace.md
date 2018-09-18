@@ -62,8 +62,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### RC2
 
-- [~~ DATACMNS-1368~~](https://jira.spring.io/browse/DATACMNS-1368) - Support for deferred repository initialization.
-- [~~ DATACMNS-1269~~](https://jira.spring.io/browse/DATACMNS-1269) - Support for multiple `AuditorAware` beans handling different auditor types.
+- [~~DATACMNS-1368~~](https://jira.spring.io/browse/DATACMNS-1368) - Support for deferred repository initialization.
+- [~~DATACMNS-1269~~](https://jira.spring.io/browse/DATACMNS-1269) - Support for multiple `AuditorAware` beans handling different auditor types.
 
 ### Spring Data JPA - 2.1
 
