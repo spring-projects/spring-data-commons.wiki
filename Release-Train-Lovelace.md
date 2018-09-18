@@ -53,7 +53,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-1255~~](https://jira.spring.io/browse/DATACMNS-1255) - Extend configuration of CDI repository settings.
 
 #### M3
-- [DATACMNS-1260](https://jira.spring.io/browse/DATACMNS-1260) - Extract `EvaluationContextProvider` and SPIs into dedicated package.
+- [~~DATACMNS-1260~~](https://jira.spring.io/browse/DATACMNS-1260) - Extract `EvaluationContextProvider` and SPIs into dedicated package.
 
 #### RC1
 - [~~DATACMNS-983~~](https://jira.spring.io/browse/DATACMNS-983) - Support for Vavr's `Try` as query method return value.
