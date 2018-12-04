@@ -42,13 +42,12 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
-- [~~DATACMNS-1430~~](https://jira.spring.io/browse/DATACMNS-1430) - Support for `Streamable` wrappers as query method return types.
-- [~~DATACMNS-1432~~](https://jira.spring.io/browse/DATACMNS-1432), [~~DATACMNS-1433~~](https://jira.spring.io/browse/DATACMNS-1433) - Improved support for `Streamable` as query method return type.
-- [~~DATACMNS-1434~~](https://jira.spring.io/browse/DATACMNS-1434) - Removed Javaslang support.
-
 ### Spring Data Commons - 2.2
 
 #### M1
+- [~~DATACMNS-1430~~](https://jira.spring.io/browse/DATACMNS-1430) - Support for `Streamable` wrappers as query method return types.
+- [~~DATACMNS-1432~~](https://jira.spring.io/browse/DATACMNS-1432), [~~DATACMNS-1433~~](https://jira.spring.io/browse/DATACMNS-1433) - Improved support for `Streamable` as query method return type.
+- [~~DATACMNS-1434~~](https://jira.spring.io/browse/DATACMNS-1434) - Removed Javaslang support.
 
 ### Spring Data JPA - 2.2
 
