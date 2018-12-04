@@ -10,9 +10,14 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - Revised entity callback API (replacing the application event-based model)
 - Spring Data Elasticsearch rewrite on top of the high-level client API
-- Spring Data R2DBC
 - Redis Streams support
 - Reactive Querydsl in Spring Data MongoDB
+- Drop support for Javaslang (in favor of already existing support for Vavr)
+- Improved support for `Streamable` and wrapper types thereof as query method return type
+
+### External themes
+
+- Inception of Spring Data R2DBC on top of Moore M1
 
 ### Participating modules
 1. [Spring Data Build 2.2](#spring-data-build---22)
@@ -36,6 +41,10 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Build - 2.2
 
 #### M1
+
+- [~~DATACMNS-1430~~](https://jira.spring.io/browse/DATACMNS-1430) - Support for `Streamable` wrappers as query method return types.
+- [~~DATACMNS-1432~~](https://jira.spring.io/browse/DATACMNS-1432), [~~DATACMNS-1433~~](https://jira.spring.io/browse/DATACMNS-1433) - Improved support for `Streamable` as query method return type.
+- [~~DATACMNS-1434~~](https://jira.spring.io/browse/DATACMNS-1434) - Removed Javaslang support.
 
 ### Spring Data Commons - 2.2
 
