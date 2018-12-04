@@ -9,7 +9,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Core themes
 
 - Revised entity callback API (replacing the application event-based model)
-- Spring Data Elasticsearch rewrite on top of the high-level client API
+- Spring Data Elasticsearch REST high-level client API support (imperative and reactive)
 - Redis Streams support
 - Reactive Querydsl in Spring Data MongoDB
 - Drop support for Javaslang (in favor of already existing support for Vavr)
@@ -18,6 +18,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### External themes
 
 - Inception of Spring Data R2DBC on top of Moore M1
+- Spring Data Elasticsearch rewrite
 
 ### Participating modules
 1. [Spring Data Build 2.2](#spring-data-build---22)
@@ -56,6 +57,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data MongoDB - 2.2
 
 #### M1
+- [~~DATAMONGO-1798~~](https://jira.spring.io/browse/DATAMONGO-1798) - Introduce `@MongoId` to customize Id conversion.
 
 ### Spring Data Neo4j - 5.2
 
@@ -85,10 +87,13 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
-
 ### Spring Data Redis - 2.2
 
 #### M1
+- [~~DATAREDIS-721~~](https://jira.spring.io/browse/DATAREDIS-721) - Extend `LettuceConnectionProvider` to non-blocking connect.
+- [~~DATAREDIS-864~~](https://jira.spring.io/browse/DATAREDIS-864) - Add support for Redis Streams.
+- [~~DATAREDIS-873~~](https://jira.spring.io/browse/DATAREDIS-873) - Accept single collection parameter in SetOperations diff/inter/union methods
+- [~~DATAREDIS-874~~](https://jira.spring.io/browse/DATAREDIS-874) - Implement accumulate/update methods on `RedisAtomicInteger`, `RedisAtomicLong`, and `RedisAtomicDouble`.
 
 ### Spring Data REST - 3.2
 
