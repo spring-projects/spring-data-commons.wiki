@@ -10,6 +10,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - Revised entity callback API (replacing the application event-based model)
 - Spring Data Elasticsearch REST high-level client API support (imperative and reactive)
+- Type-safe Kotlin query extensions
 - Redis Streams support
 - Reactive Querydsl in Spring Data MongoDB
 - Drop support for Javaslang (in favor of already existing support for Vavr)
@@ -58,6 +59,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 - [~~DATAMONGO-1798~~](https://jira.spring.io/browse/DATAMONGO-1798) - Introduce `@MongoId` to customize Id conversion.
+- [~~DATAMONGO-2138~~](https://jira.spring.io/browse/DATAMONGO-2138) - Type-safe Kotlin query extension.
 
 ### Spring Data Neo4j - 5.2
 
