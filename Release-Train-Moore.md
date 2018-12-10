@@ -15,6 +15,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - Reactive Querydsl in Spring Data MongoDB
 - Drop support for Javaslang (in favor of already existing support for Vavr)
 - Improved support for `Streamable` and wrapper types thereof as query method return type
+- Introduce Spring Data Relational (as foundation for both JDBC and R2DBC modules)
 
 ### External themes
 
@@ -49,11 +50,13 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 - [~~DATACMNS-1430~~](https://jira.spring.io/browse/DATACMNS-1430) - Support for `Streamable` wrappers as query method return types.
 - [~~DATACMNS-1432~~](https://jira.spring.io/browse/DATACMNS-1432), [~~DATACMNS-1433~~](https://jira.spring.io/browse/DATACMNS-1433) - Improved support for `Streamable` as query method return type.
+- [~~DATACMNS-1346~~](https://jira.spring.io/browse/DATACMNS-1346) - Added `CrudRepository.findByIdOrNull(…)` Kotlin extension.
 - [~~DATACMNS-1434~~](https://jira.spring.io/browse/DATACMNS-1434) - Removed Javaslang support.
 
 ### Spring Data JPA - 2.2
 
 #### M1
+- [~~DATAJPA-1449~~](https://jira.spring.io/browse/DATAJPA-1449) - Removed superfluous `Specifications` type.
 
 ### Spring Data MongoDB - 2.2
 
@@ -64,6 +67,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Neo4j - 5.2
 
 #### M1
+- [~~DATAGRAPH-1158~~](https://jira.spring.io/browse/DATAGRAPH-1158) - Support for Neo4j spatial types.
 
 ### Spring Data for Apache Solr - 4.0
 
@@ -72,6 +76,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Elasticsearch - 3.2
 
 #### M1
+- [~~DATAES-407~~](https://jira.spring.io/browse/DATAES-407) - Support for the high level REST client.
 
 ### Spring Data Couchbase - 3.2
 
@@ -84,10 +89,12 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Gemfire - 2.2
 
 #### M1
+- [~~SGF-790~~](https://jira.spring.io/browse/SGF-790), [~~SGF-783~~](https://jira.spring.io/browse/SGF-783) - Upgrade to Gemfire 9.6.
 
 ### Spring Data for Apache Geode - 2.2
 
 #### M1
+- [~~DATAGEODE-148~~](https://jira.spring.io/browse/DATAGEODE-148), [~~DATAGEODE-143~~](https://jira.spring.io/browse/DATAGEODE-143) - Upgrade to Apache Geode 1.7.
 
 ### Spring Data Redis - 2.2
 
