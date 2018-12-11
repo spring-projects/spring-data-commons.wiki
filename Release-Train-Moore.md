@@ -79,6 +79,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 - [~~DATAES-407~~](https://jira.spring.io/browse/DATAES-407) - Support for the high level REST client.
+- [~~DATAES-488~~](https://jira.spring.io/browse/DATAES-488) - `WebClient` based reactive Elasticsearch client.
+- [~~DATAES-504~~](https://jira.spring.io/browse/DATAES-504) - Reactive template support via the `ReactiveElasticsearchClient`.
 
 ### Spring Data Couchbase - 3.2
 
