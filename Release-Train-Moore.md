@@ -56,6 +56,8 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data JPA - 2.2
 
 #### M1
+- [~~DATAJPA-1418~~](https://jira.spring.io/browse/DATAJPA-1418) - Fixes a regression where Hibernate generates inner jons instead of the required left join.
+- [~~DATAJPA-1446~~](https://jira.spring.io/browse/DATAJPA-1446) - Prevent memory leak in tests using Spring Data JPA.
 - [~~DATAJPA-1449~~](https://jira.spring.io/browse/DATAJPA-1449) - Removed superfluous `Specifications` type.
 
 ### Spring Data MongoDB - 2.2
@@ -115,6 +117,10 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data JDBC - 1.1
 
 #### M1
+- [~~DATAJDBC-263~~](https://jira.spring.io/browse/DATAJDBC-263) - Trigger `AfterLoadEvent` for instances created via `@Query`-annotated methods.
+- [~~DATAJDBC-266~~](https://jira.spring.io/browse/DATAJDBC-266) - No longer require an id-attribute for one-to-one relationships.
+- [~~DATAJDBC-286~~](https://jira.spring.io/browse/DATAJDBC-286), [~~DATAJDBC-273~~](https://jira.spring.io/browse/DATAJDBC-273) - Fix issues with instantiation with constructor arguments
+- [~~DATAJDBC-294~~](https://jira.spring.io/browse/DATAJDBC-294) - Properly respect the `NamingStrategy` for id columns in where clauses.
 
 ### Spring Data Envers - 2.2
 
