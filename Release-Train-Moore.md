@@ -125,3 +125,4 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Envers - 2.2
 
 #### M1
+- [~~#146~~](spring-projects/spring-data-envers/issues/146) - Avoid failure for empty results of `findRevisions`.
