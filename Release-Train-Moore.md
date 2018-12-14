@@ -124,6 +124,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAJDBC-286~~](https://jira.spring.io/browse/DATAJDBC-286), [~~DATAJDBC-273~~](https://jira.spring.io/browse/DATAJDBC-273) - Fix issues with instantiation with constructor arguments
 - [~~DATAJDBC-294~~](https://jira.spring.io/browse/DATAJDBC-294) - Properly respect the `NamingStrategy` for id columns in where clauses.
 
+#### M2
+- [~~DATAJDBC-290~~](https://jira.spring.io/browse/DATAJDBC-290) - Allow to specify `ResultSetExtractor` instead of or additionally to a `RowMapper` on query methods.
+
 ### Spring Data Envers - 2.2
 
 #### M1
