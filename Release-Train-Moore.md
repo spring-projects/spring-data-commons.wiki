@@ -126,6 +126,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M2
 - [~~DATAJDBC-290~~](https://jira.spring.io/browse/DATAJDBC-290) - Allow to specify `ResultSetExtractor` instead of or additionally to a `RowMapper` on query methods.
+- [~~DATAJDBC-293~~](https://jira.spring.io/browse/DATAJDBC-293) - Allow to specify a `jdbcOperationsRef` to control which `NamedParameterJdbcTemplate` bean is used when there are multiples available.
 
 ### Spring Data Envers - 2.2
 
