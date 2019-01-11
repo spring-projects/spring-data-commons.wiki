@@ -127,7 +127,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M2
 - [~~DATAJDBC-290~~](https://jira.spring.io/browse/DATAJDBC-290) - Allow to specify `ResultSetExtractor` instead of or additionally to a `RowMapper` on query methods.
 - [~~DATAJDBC-293~~](https://jira.spring.io/browse/DATAJDBC-293) - Allow to specify a `jdbcOperationsRef` to control which `NamedParameterJdbcTemplate` bean is used when there are multiples available.
-- [~~DATAJDBC-282~~](https://jira.spring.io/browse/DATAJDBC-282) - Introduces a `JdbcRepository` with an `insert` and an `update` method which skip the is-new-check and perform the respective action directly. Useful especially for inserting aggregates with a preset id.
+- [~~DATAJDBC-282~~](https://jira.spring.io/browse/DATAJDBC-282) - Introduces a `JdbcRepository` with an `insert` and an `update` method which skip the is-new-check and perform the respective action directly. Useful especially for inserting aggregates with a preset id. Thanks to Thomas Lang for the PR.
 
 ### Spring Data Envers - 2.2
 
