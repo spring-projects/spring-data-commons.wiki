@@ -1,9 +1,8 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data [Moore](https://en.wikipedia.org/wiki/Gordon_Moore) release train that will *not* be back-ported into [Lovelace](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Lovelace) service releases.
 
-* M1 - December 2018
-* M2 - February 2019
-* M3 - April 2019
-* RC1 - May 2019
+* M1 - December 11th, 2018
+* M2 - March 11th, 2019
+* RC1 - May 6th, 2019
 * GA - June 2019
 
 ### Core themes
