@@ -5,7 +5,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * M3 - April 17th, 2019
 * RC1 - May 10th, 2019
 * RC2 - May 30th, 2019
-* GA - June 2019
+* GA - July 4th, 2019
 
 ### Core themes
 
