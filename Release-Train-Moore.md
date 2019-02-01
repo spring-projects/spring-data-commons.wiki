@@ -14,6 +14,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - Type-safe Kotlin query extensions
 - Redis Streams support
 - Reactive Querydsl in Spring Data MongoDB
+- Optimistic Locking in Spring Data Cassandra
 - Drop support for Javaslang (in favor of already existing support for Vavr)
 - Improved support for `Streamable` and wrapper types thereof as query method return type
 - Introduce Spring Data Relational (as foundation for both JDBC and R2DBC modules)
