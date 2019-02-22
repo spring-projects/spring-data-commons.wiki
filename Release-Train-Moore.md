@@ -12,6 +12,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - Revised entity callback API (replacing the application event-based model)
 - Spring Data Elasticsearch REST high-level client API support (imperative and reactive)
 - Type-safe Kotlin query extensions
+- Kotlin Coroutines extensions
 - Redis Streams support
 - Reactive Querydsl in Spring Data MongoDB
 - Optimistic Locking in Spring Data Cassandra
