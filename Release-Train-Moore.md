@@ -56,6 +56,14 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-1346~~](https://jira.spring.io/browse/DATACMNS-1346) - Added `CrudRepository.findByIdOrNull(…)` Kotlin extension.
 - [~~DATACMNS-1434~~](https://jira.spring.io/browse/DATACMNS-1434) - Removed Javaslang support.
 
+#### M2
+- [~~DATACMNS-1470~~](https://jira.spring.io/browse/DATACMNS-1470) - Upgrade to Spring HATEOAS 1.0.
+- [~~DATACMNS-1439~~](https://jira.spring.io/browse/DATACMNS-1439) - Use `Introsepctor.uncapitalize(…)` to generate implementation class bean names.
+- [~~DATACMNS-1476~~](https://jira.spring.io/browse/DATACMNS-1476) - Add `Slice.nextOrLastPageable()`/`….previousOrFirstPageable()`.
+- [~~DATACMNS-1081~~](https://jira.spring.io/browse/DATACMNS-1081) - Querydsl support for reactive repositories.
+- [~~DATACMNS-1471~~](https://jira.spring.io/browse/DATACMNS-1471) - Upgrade to Vavr 0.10.
+- [~~DATACMNS-1447~~](https://jira.spring.io/browse/DATACMNS-1447) - Add collector methods to `Streamable`.
+
 ### Spring Data JPA - 2.2
 
 #### M1
@@ -69,10 +77,27 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-1798~~](https://jira.spring.io/browse/DATAMONGO-1798) - Introduce `@MongoId` to customize Id conversion.
 - [~~DATAMONGO-2138~~](https://jira.spring.io/browse/DATAMONGO-2138) - Type-safe Kotlin query extension.
 
+#### M2
+- [~~DATAMONGO-2072~~](https://jira.spring.io/browse/DATAMONGO-2072) - Support for `Range` in derived repository query methods using `between`.
+- [~~DATAMONGO-2209~~](https://jira.spring.io/browse/DATAMONGO-2209) - Support for Kotlin Coroutines.
+- [~~DATAMONGO-2215~~](https://jira.spring.io/browse/DATAMONGO-2215) - Support for array filters in `Update`.
+- [~~DATAMONGO-2054~~](https://jira.spring.io/browse/DATAMONGO-2054) - Support for `$[]` operators in `Update`.
+- [~~DATAMONGO-2198~~](https://jira.spring.io/browse/DATAMONGO-2198) - Upgrade to MongoDB Java driver 3.10.
+- [~~DATAMONGO-2195~~](https://jira.spring.io/browse/DATAMONGO-2195) - `MongoTemplate.remove(…)` now considers optimistic locking version.
+- [~~DATAMONGO-2077~~](https://jira.spring.io/browse/DATAMONGO-2077) - SpEL support for aggregations introduced in MongoDB 3.6 and 4.0.
+- [~~DATAMONGO-2188~~](https://jira.spring.io/browse/DATAMONGO-2188) - Configuration option to enable / disable automatic index creation.
+- [~~DATAMONGO-1855~~](https://jira.spring.io/browse/DATAMONGO-1855) - Reactive GridFS support.
+- [~~DATAMONGO-2182~~](https://jira.spring.io/browse/DATAMONGO-2182) - Querydsl support for reactive repositories.
+
 ### Spring Data Neo4j - 5.2
 
 #### M1
 - [~~DATAGRAPH-1158~~](https://jira.spring.io/browse/DATAGRAPH-1158) - Support for Neo4j spatial types.
+
+#### M2
+- [~~DATAGRAPH-1197~~](https://jira.spring.io/browse/DATAGRAPH-1197) - Support for exists projection in repositories.
+- [~~DATAGRAPH-1199~~](https://jira.spring.io/browse/DATAGRAPH-1199) - Introduce `@ExistsQuery` shortcut annotation.
+- [~~DATAGRAPH-1161~~](https://jira.spring.io/browse/DATAGRAPH-1161) - Upgrade to Neo4j OGM 3.2.
 
 ### Spring Data for Apache Solr - 4.0
 
@@ -84,6 +109,11 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAES-407~~](https://jira.spring.io/browse/DATAES-407) - Support for the high level REST client.
 - [~~DATAES-488~~](https://jira.spring.io/browse/DATAES-488) - `WebClient` based reactive Elasticsearch client.
 - [~~DATAES-504~~](https://jira.spring.io/browse/DATAES-504) - Reactive template support via the `ReactiveElasticsearchClient`.
+- [~~DATAES-521~~](https://jira.spring.io/browse/DATAES-521) - Remove specific repository implementations for `UUID` and `Number`s.
+
+#### M2
+- [~~DATAES-510~~](https://jira.spring.io/browse/DATAES-510) - Support for reactive scrolling.
+- [~~DATAES-519~~](https://jira.spring.io/browse/DATAES-519) - Support for reactive repositories.
 
 ### Spring Data Couchbase - 3.2
 
@@ -91,17 +121,27 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data for Apache Cassandra - 2.2
 
-#### M1
+#### M2
+- [~~DATACASS-627~~](https://jira.spring.io/browse/DATACASS-627) - Support for `Range` in derived repository query methods using `between`.
+- [~~DATACASS-575~~](https://jira.spring.io/browse/DATACASS-575) - Support for conditions in lightweight transactions.
+- [~~DATACASS-632~~](https://jira.spring.io/browse/DATACASS-632) - Support for Kotlin Coroutines.
+- [~~DATACASS-623~~](https://jira.spring.io/browse/DATACASS-623) - Support for read-only properties.
 
 ### Spring Data Gemfire - 2.2
 
 #### M1
 - [~~SGF-790~~](https://jira.spring.io/browse/SGF-790), [~~SGF-783~~](https://jira.spring.io/browse/SGF-783) - Upgrade to Gemfire 9.6.
 
+#### M2
+- [~~SGF-809~~](https://jira.spring.io/browse/SGF-809) - Upgrade to Pivotal Gemfire 9.7.
+
 ### Spring Data for Apache Geode - 2.2
 
 #### M1
 - [~~DATAGEODE-148~~](https://jira.spring.io/browse/DATAGEODE-148), [~~DATAGEODE-143~~](https://jira.spring.io/browse/DATAGEODE-143) - Upgrade to Apache Geode 1.7.
+
+#### M2
+- [~~DATAGEODE-160~~](https://jira.spring.io/browse/DATAGEODE-160) - Upgrade to Apache Geode 1.8.
 
 ### Spring Data Redis - 2.2
 
@@ -111,9 +151,15 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAREDIS-873~~](https://jira.spring.io/browse/DATAREDIS-873) - Accept single collection parameter in SetOperations diff/inter/union methods
 - [~~DATAREDIS-874~~](https://jira.spring.io/browse/DATAREDIS-874) - Implement accumulate/update methods on `RedisAtomicInteger`, `RedisAtomicLong`, and `RedisAtomicDouble`.
 
+#### M2
+- [~~DATAREDIS-937~~](https://jira.spring.io/browse/DATAREDIS-937) - Support for Kotlin Coroutines.
+- [~~DATAREDIS-749~~](https://jira.spring.io/browse/DATAREDIS-749) - Upgrade to Jedis 3.0.
+
 ### Spring Data REST - 3.2
 
-#### M1
+#### M2
+- [~~DATAREST-1348~~](https://jira.spring.io/browse/DATAREST-1348) - Upgrade to Spring Plugin 2.0.
+- [~~DATAREST-1341~~](https://jira.spring.io/browse/DATAREST-1341) - Upgrade to Spring HATEOAS 1.0.
 
 ### Spring Data LDAP - 2.2
 
@@ -133,6 +179,13 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAJDBC-293~~](https://jira.spring.io/browse/DATAJDBC-293) - Allow to specify a `jdbcOperationsRef` to control which `NamedParameterJdbcTemplate` bean is used when there are multiples available.
 - [~~DATAJDBC-282~~](https://jira.spring.io/browse/DATAJDBC-282) - Adds `insert` and `update` methods to the `JdbcAggregateTemplate` which skip the is-new-check and perform the respective action directly. Useful especially for inserting aggregates with a preset id. Thanks to Thomas Lang for the PR.
 - [~~DATAJDBC-111~~](https://jira.spring.io/browse/DATAJDBC-282) - Support for embedded entities that get mapped to the same table as the referencing entity. Thanks to Bastian Wilhelm for the PR.
+- [~~DATAJDBC-309~~](https://jira.spring.io/browse/DATAJDBC-309) - Support for SQL generation.
+- [~~DATAJDBC-335~~](https://jira.spring.io/browse/DATAJDBC-335) - Support for `INSERT`, `UPDATE` and `DELETE` in `StatementBuilder` API.
+- [~~DATAJDBC-331~~](https://jira.spring.io/browse/DATAJDBC-331) - Introduce `@MappedCollection`.
+- [~~DATAJDBC-239~~](https://jira.spring.io/browse/DATAJDBC-239) - Support for multiple `JdbcTemplate`s in `@EnableJdbcRepositories`.
+- [~~DATAJDBC-324~~](https://jira.spring.io/browse/DATAJDBC-324) - Support for read-only properties.
+- [~~DATAJDBC-111~~](https://jira.spring.io/browse/DATAJDBC-111) - Support for embedded value objects.
+- [~~DATAJDBC-290~~](https://jira.spring.io/browse/DATAJDBC-290) - Support `ResultSetExtractor` as alternative to `RowMapper`.
 
 ### Spring Data Envers - 2.2
 
