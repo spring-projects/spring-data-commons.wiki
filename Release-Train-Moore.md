@@ -127,6 +127,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACASS-632~~](https://jira.spring.io/browse/DATACASS-632) - Support for Kotlin Coroutines.
 - [~~DATACASS-623~~](https://jira.spring.io/browse/DATACASS-623) - Support for read-only properties.
 
+#### M3
+- [~~DATACASS-648~~](https://jira.spring.io/browse/DATACASS-648) - Add Coroutines `Flow` extensions.
+
 ### Spring Data Gemfire - 2.2
 
 #### M1
