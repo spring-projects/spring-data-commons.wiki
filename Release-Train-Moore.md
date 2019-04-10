@@ -64,6 +64,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-1471~~](https://jira.spring.io/browse/DATACMNS-1471) - Upgrade to Vavr 0.10.
 - [~~DATACMNS-1447~~](https://jira.spring.io/browse/DATACMNS-1447) - Add collector methods to `Streamable`.
 
+#### M3
+- [~~DATACMNS-1499~~](https://jira.spring.io/browse/DATACMNS-1499) - Add convenience factory methods to `Range`.
+
 ### Spring Data JPA - 2.2
 
 #### M1
@@ -88,6 +91,14 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-2188~~](https://jira.spring.io/browse/DATAMONGO-2188) - Configuration option to enable / disable automatic index creation.
 - [~~DATAMONGO-1855~~](https://jira.spring.io/browse/DATAMONGO-1855) - Reactive GridFS support.
 - [~~DATAMONGO-2182~~](https://jira.spring.io/browse/DATAMONGO-2182) - Querydsl support for reactive repositories.
+
+#### M3
+- [~~DATAMONGO-1783~~](https://jira.spring.io/browse/DATAMONGO-1783) - Apply` Query.skip`/`limit` options to `CountOptions`.
+- [~~DATAMONGO-1849~~](https://jira.spring.io/browse/DATAMONGO-1849) - Generate `$jsonSchema` out of domain type meta information.
+- [~~DATAMONGO-2248~~](https://jira.spring.io/browse/DATAMONGO-2248) - Remove cross-store module.
+- [~~DATAMONGO-2254~~](https://jira.spring.io/browse/DATAMONGO-2254) - Upgrade MongoDB Java driver to 3.10.2.
+- [~~DATAMONGO-2255~~](https://jira.spring.io/browse/DATAMONGO-2255) - Add Coroutines `Flow` extensions.
+
 
 ### Spring Data Neo4j - 5.2
 
@@ -157,6 +168,9 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M2
 - [~~DATAREDIS-937~~](https://jira.spring.io/browse/DATAREDIS-937) - Support for Kotlin Coroutines.
 - [~~DATAREDIS-749~~](https://jira.spring.io/browse/DATAREDIS-749) - Upgrade to Jedis 3.0.
+
+#### M3
+- [~~DATAREDIS-794~~](https://jira.spring.io/browse/DATAREDIS-749) - Improve `JedisClusterConnection` topology caching.
 
 ### Spring Data REST - 3.2
 
