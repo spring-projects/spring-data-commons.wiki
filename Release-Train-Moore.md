@@ -187,6 +187,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAJDBC-111~~](https://jira.spring.io/browse/DATAJDBC-111) - Support for embedded value objects.
 - [~~DATAJDBC-290~~](https://jira.spring.io/browse/DATAJDBC-290) - Support `ResultSetExtractor` as alternative to `RowMapper`.
 
+#### M3
+- [~~DATAJDBC-327~~](https://jira.spring.io/browse/DATAJDBC-327) - Support for storing `byte[]` as binary.
+
 ### Spring Data Envers - 2.2
 
 #### M1
