@@ -95,6 +95,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M3
 - [~~DATAMONGO-1783~~](https://jira.spring.io/browse/DATAMONGO-1783) - Apply` Query.skip`/`limit` options to `CountOptions`.
 - [~~DATAMONGO-1849~~](https://jira.spring.io/browse/DATAMONGO-1849) - Generate `$jsonSchema` out of domain type meta information.
+- [~~DATAMONGO-2212~~](https://jira.spring.io/browse/DATAMONGO-2212) - Add support for SpEL expression in `@Indexed`.
 - [~~DATAMONGO-2248~~](https://jira.spring.io/browse/DATAMONGO-2248) - Remove cross-store module.
 - [~~DATAMONGO-2254~~](https://jira.spring.io/browse/DATAMONGO-2254) - Upgrade MongoDB Java driver to 3.10.2.
 - [~~DATAMONGO-2255~~](https://jira.spring.io/browse/DATAMONGO-2255) - Add Coroutines `Flow` extensions.
