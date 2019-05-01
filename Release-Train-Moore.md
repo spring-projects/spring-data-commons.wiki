@@ -202,8 +202,6 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAJDBC-335~~](https://jira.spring.io/browse/DATAJDBC-335) - Support for `INSERT`, `UPDATE` and `DELETE` in `StatementBuilder` API.
 - [~~DATAJDBC-331~~](https://jira.spring.io/browse/DATAJDBC-331) - Introduce `@MappedCollection`.
 - [~~DATAJDBC-239~~](https://jira.spring.io/browse/DATAJDBC-239) - Support for multiple `JdbcTemplate`s in `@EnableJdbcRepositories`.
-- [~~DATAJDBC-111~~](https://jira.spring.io/browse/DATAJDBC-111) - Support for embedded value objects.
-- [~~DATAJDBC-290~~](https://jira.spring.io/browse/DATAJDBC-290) - Support `ResultSetExtractor` as alternative to `RowMapper`.
 
 #### M3
 - [~~DATAJDBC-327~~](https://jira.spring.io/browse/DATAJDBC-327) - Support for storing `byte[]` as BINARY.
