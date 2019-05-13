@@ -16,10 +16,11 @@ This page contains a list of the most significant features and bugfixes implemen
 - Kotlin Coroutines extensions
 - Redis Streams support
 - Reactive Querydsl in Spring Data MongoDB
+- Reactive Transaction Manager support in Spring Data MongoDB
 - Optimistic Locking in Spring Data Cassandra
 - Drop support for Javaslang (in favor of already existing support for Vavr)
 - Improved support for `Streamable` and wrapper types thereof as query method return type
-- Introduce Spring Data Relational (as foundation for both JDBC and R2DBC modules)
+- Introduce Spring Data Relational (as a foundation for both JDBC and R2DBC modules)
 
 ### External themes
 
@@ -101,6 +102,12 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-2254~~](https://jira.spring.io/browse/DATAMONGO-2254) - Upgrade MongoDB Java driver to 3.10.2.
 - [~~DATAMONGO-2255~~](https://jira.spring.io/browse/DATAMONGO-2255) - Add Coroutines `Flow` extensions.
 
+#### M4
+- [~~DATAMONGO-1854~~](https://jira.spring.io/browse/DATAMONGO-1854) - Add annotation-based Collation support.
+- [~~DATAMONGO-2265~~](https://jira.spring.io/browse/DATAMONGO-2265) - Add `ReactiveMongoTransactionManager`.
+- [~~DATAMONGO-2268~~](https://jira.spring.io/browse/DATAMONGO-2268) - Upgrade to MongoDB Java Driver 3.11.0-beta3.
+
+
 
 ### Spring Data Neo4j - 5.2
 
@@ -127,6 +134,10 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M2
 - [~~DATAES-510~~](https://jira.spring.io/browse/DATAES-510) - Support for reactive scrolling.
 - [~~DATAES-519~~](https://jira.spring.io/browse/DATAES-519) - Support for reactive repositories.
+
+#### M4
+- [~~DATAES-569~~](https://jira.spring.io/browse/DATAES-569) - Add index operations to reactive Elasticsearch client.
+- [~~DATAES-575~~](https://jira.spring.io/browse/DATAES-575) - Upgrade to Elasticsearch 6.7.2.
 
 ### Spring Data Couchbase - 3.2
 
