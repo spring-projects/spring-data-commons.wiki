@@ -1,0 +1,98 @@
+This page contains a list of the most significant features and bugfixes implemented in the Spring Data [Neumann](https://en.wikipedia.org/wiki/Klara_Dan_von_Neumann) release train that will *not* be back-ported into [Moore](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Moore) service releases.
+
+* M1 - tbd.
+* M2 - tbd.
+* RC1 - tbd. 
+* GA - tbd.
+
+### Core themes
+
+- Include Spring Data R2DBC into the release train
+
+### Participating modules
+1. [Spring Data Build 2.3](#spring-data-build---23)
+2. [Spring Data Commons 2.3](#spring-data-commons---23)
+3. [Spring Data JPA 2.3](#spring-data-jpa---23)
+4. [Spring Data MongoDB 3.0](#spring-data-mongodb---30)
+5. [Spring Data Neo4j 6.0](#spring-data-neo4j---60)
+6. [Spring Data for Apache Solr 4.1](#spring-data-for-apache-solr---41)
+7. [Spring Data Elasticsearch 4.0](#spring-data-elasticsearch---40)
+8. [Spring Data Couchbase 3.3](#spring-data-couchbase---33)
+9. [Spring Data for Apache Cassandra 3.0](#spring-data-for-apache-cassandra---30)
+10. [Spring Data Gemfire 2.3](#spring-data-gemfire---23)
+11. [Spring Data for Apache Geode 2.3](#spring-data-for-apache-geode---23)
+12. [Spring Data Redis 2.3](#spring-data-redis---23)
+13. [Spring Data REST 3.3](#spring-data-rest---33)
+14. [Spring Data KeyValue 2.3](#spring-data-keyvalue---23)
+15. [Spring Data LDAP 2.3](#spring-data-ldap---23)
+16. [Spring Data JDBC 1.2](#spring-data-jdbc---12)
+16. [Spring Data R2DBC 1.1](#spring-data-r2dbc---11)
+17. [Spring Data Envers 2.3](#spring-data-envers---23)
+
+### Spring Data Build - 2.3
+
+#### M1
+
+### Spring Data Commons - 2.3
+
+#### M1
+
+### Spring Data JPA - 2.3
+
+#### M1
+
+### Spring Data MongoDB - 3.0
+
+#### M1
+
+### Spring Data Neo4j - 6.0
+
+#### M1
+
+### Spring Data for Apache Solr - 4.1
+
+#### M1
+
+### Spring Data Elasticsearch - 4.0
+
+#### M1
+
+### Spring Data Couchbase - 3.3
+
+#### M1
+
+### Spring Data for Apache Cassandra - 3.0
+
+#### M1
+
+### Spring Data Gemfire - 2.3
+
+#### M1
+
+### Spring Data for Apache Geode - 2.3
+
+#### M1
+
+### Spring Data Redis - 2.3
+
+#### M1
+
+### Spring Data REST - 3.3
+
+#### M1
+
+### Spring Data LDAP - 2.3
+
+#### M1
+
+### Spring Data JDBC - 1.2
+
+#### M1
+
+### Spring Data R2DBC - 1.1
+
+#### M1
+
+### Spring Data Envers - 2.3
+
+#### M1
