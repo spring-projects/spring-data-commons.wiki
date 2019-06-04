@@ -4,8 +4,8 @@ This page contains a list of the most significant features and bugfixes implemen
 * M2 - March 7th, 2019
 * M3 - April 8th, 2019
 * M4 - May 10th, 2019
-* RC1 - Jun 6th, 2019
-* RC2 - July 4th, 2019
+* RC1 - Jun 13th, 2019
+* RC2 - July 18th, 2019
 * GA - Aug 1st, 2019
 
 ### Core themes
@@ -17,14 +17,14 @@ This page contains a list of the most significant features and bugfixes implemen
 - Redis Streams support
 - Reactive Querydsl in Spring Data MongoDB
 - Reactive Transaction Manager support in Spring Data MongoDB
-- Optimistic Locking in Spring Data Cassandra
+- Optimistic Locking and Auditing in Spring Data Cassandra
 - Drop support for Javaslang (in favor of already existing support for Vavr)
 - Improved support for `Streamable` and wrapper types thereof as query method return type
 - Introduce Spring Data Relational (as a foundation for both JDBC and R2DBC modules)
 
 ### External themes
 
-- Inception of Spring Data R2DBC on top of Moore M1
+- Inception of Spring Data R2DBC on top of Moore
 - Spring Data Elasticsearch rewrite
 
 ### Participating modules
@@ -148,11 +148,16 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M2
 - [~~DATACASS-627~~](https://jira.spring.io/browse/DATACASS-627) - Support for `Range` in derived repository query methods using `between`.
 - [~~DATACASS-575~~](https://jira.spring.io/browse/DATACASS-575) - Support for conditions in lightweight transactions.
+- [~~DATACASS-576~~](https://jira.spring.io/browse/DATACASS-576) - Support optimistic locking.
 - [~~DATACASS-632~~](https://jira.spring.io/browse/DATACASS-632) - Support for Kotlin Coroutines.
 - [~~DATACASS-623~~](https://jira.spring.io/browse/DATACASS-623) - Support for read-only properties.
 
 #### M3
 - [~~DATACASS-648~~](https://jira.spring.io/browse/DATACASS-648) - Add Coroutines `Flow` extensions.
+
+#### RC1
+- [~~DATACASS-4~~](https://jira.spring.io/browse/DATACASS-4) - Implement Auditing.
+- [~~DATACASS-618~~](https://jira.spring.io/browse/DATACASS-618) - Add support for entity updates before save using `EntityCallbacks`.
 
 ### Spring Data Gemfire - 2.2
 
