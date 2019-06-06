@@ -76,6 +76,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAJPA-1446~~](https://jira.spring.io/browse/DATAJPA-1446) - Prevent memory leak in tests using Spring Data JPA.
 - [~~DATAJPA-1449~~](https://jira.spring.io/browse/DATAJPA-1449) - Removed superfluous `Specifications` type.
 
+#### RC1
+- [~~DATAJPA-707~~](https://jira.spring.io/browse/DATAJPA-707) - Support for multiple OUT parameters of stored procedures.
+
 ### Spring Data MongoDB - 2.2
 
 #### M1
