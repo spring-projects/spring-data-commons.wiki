@@ -4,9 +4,9 @@ This page contains a list of the most significant features and bugfixes implemen
 * M2 - March 7th, 2019
 * M3 - April 8th, 2019
 * M4 - May 10th, 2019
-* RC1 - Jun 13th, 2019
+* RC1 - Jun 14th, 2019
 * RC2 - July 18th, 2019
-* GA - Aug 1st, 2019
+* GA - Sept 5th, 2019
 
 ### Core themes
 
@@ -69,6 +69,10 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M3
 - [~~DATACMNS-1499~~](https://jira.spring.io/browse/DATACMNS-1499) - Add convenience factory methods to `Range`.
 
+#### RC1
+
+- [~~DATACMNS-1467~~](https://jira.spring.io/browse/DATACMNS-1467) - Introduce [EntityCallback](https://github.com/spring-projects/spring-data-commons/blob/master/src/main/asciidoc/entity-callbacks.adoc) API
+
 ### Spring Data JPA - 2.2
 
 #### M1
@@ -110,6 +114,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-2265~~](https://jira.spring.io/browse/DATAMONGO-2265) - Add `ReactiveMongoTransactionManager`.
 - [~~DATAMONGO-2268~~](https://jira.spring.io/browse/DATAMONGO-2268) - Upgrade to MongoDB Java Driver 3.11.0-beta3.
 
+#### RC1
+- [~~DATAMONGO-1183~~](https://jira.spring.io/browse/DATAMONGO-1183) - Hash index support
+- [~~DATAMONGO-2153~~](https://jira.spring.io/browse/DATAMONGO-2153) - Aggregation pipeline support via annotated repository methods.
 
 
 ### Spring Data Neo4j - 5.2
@@ -170,6 +177,9 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M2
 - [~~SGF-809~~](https://jira.spring.io/browse/SGF-809) - Upgrade to Pivotal Gemfire 9.7.
 
+#### RC1
+- [~~SGF-852~~](https://jira.spring.io/browse/SGF-852) & [~~SGF-848~~](https://jira.spring.io/browse/SGF-848) - Enhanced SSL support and dynamic client port configuration.
+
 ### Spring Data for Apache Geode - 2.2
 
 #### M1
@@ -224,6 +234,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M3
 - [~~DATAJDBC-327~~](https://jira.spring.io/browse/DATAJDBC-327) - Support for storing `byte[]` as BINARY.
+
+#### RC1
+- [~~DATAJDBC-374~~](https://jira.spring.io/browse/DATAJDBC-374) - Configuration options for loading embeddables.
 
 ### Spring Data Envers - 2.2
 
