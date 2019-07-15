@@ -10,7 +10,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
-- Revised entity callback API (replacing the application event-based model)
+- Revised entity callback API (complementing the application event-based model)
 - Spring Data Elasticsearch REST high-level client API support (imperative and reactive)
 - Type-safe Kotlin query extensions
 - Kotlin Coroutines extensions
@@ -25,7 +25,6 @@ This page contains a list of the most significant features and bugfixes implemen
 ### External themes
 
 - Inception of Spring Data R2DBC on top of Moore
-- Spring Data Elasticsearch rewrite
 
 ### Participating modules
 1. [Spring Data Build 2.2](#spring-data-build---22)
@@ -117,6 +116,11 @@ This page contains a list of the most significant features and bugfixes implemen
 #### RC1
 - [~~DATAMONGO-1183~~](https://jira.spring.io/browse/DATAMONGO-1183) - Hash index support
 - [~~DATAMONGO-2153~~](https://jira.spring.io/browse/DATAMONGO-2153) - Aggregation pipeline support via annotated repository methods.
+- [~~DATAMONGO-2261~~](https://jira.spring.io/browse/DATAMONGO-2261) - Use Entity Callback API for before-save operations.
+
+#### RC2
+- [~~DATAMONGO-2089~~](https://jira.spring.io/browse/DATAMONGO-2089) - Add fluent API for ChangeStreams.
+- [~~DATAMONGO-2200~~](https://jira.spring.io/browse/DATAMONGO-2200) - Derive fields for aggregation `$project` stage from a given type.
 
 
 ### Spring Data Neo4j - 5.2
@@ -168,6 +172,10 @@ This page contains a list of the most significant features and bugfixes implemen
 #### RC1
 - [~~DATACASS-4~~](https://jira.spring.io/browse/DATACASS-4) - Implement Auditing.
 - [~~DATACASS-618~~](https://jira.spring.io/browse/DATACASS-618) - Add support for entity updates before save using `EntityCallbacks`.
+
+#### RC2
+- [~~DATACASS-454~~](https://jira.spring.io/browse/DATACASS-454) - Extend `@Query` to declare idempotent CQL queries.
+- [~~DATACASS-611~~](https://jira.spring.io/browse/DATACASS-611) - Add query derivation for delete queries.
 
 ### Spring Data Gemfire - 2.2
 
