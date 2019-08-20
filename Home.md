@@ -2,7 +2,7 @@ Welcome to the spring-data-commons wiki!
 
 ## Release Trains:
 
-|               | Neumann | Moore | _Lovelace_ | Kay | Ingalls | Hopper | Golsing | Fowler | Evans | Dijkstra | Codd | Babbage | Arora |
+|               | Neumann | Moore | _Lovelace_ | Kay | Ingalls | Hopper | Gosling | Fowler | Evans | Dijkstra | Codd | Babbage | Arora |
 |---------------|--------:|------:|---------:|----:|--------:|-------:|--------:|-------:|------:|---------:|-----:|--------:|------:|
 | commons       |         | 2.2   | 2.1      | 2.0 | 1.13    | 1.12   | 1.11    | 1.10   | 1.9   | 1.8      | 1.7  | 1.6     | 1.5   |
 | cassandra     |         | 2.2   | 2.1      | 2.0 | 1.5     | 1.4    | 1.3     | 1.2    | 1.1   | 1.0      |      |         |       |
