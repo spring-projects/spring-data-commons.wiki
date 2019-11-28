@@ -7,7 +7,11 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
-- Include Spring Data R2DBC into the release train
+- Include Spring Data R2DBC into the release train.
+- Upgrade to MongoDB Driver 4.
+- Upgrade to Cassandra Driver 4.
+- Upgrade to Elasticsearch 7.
+- Merge of Spring Data for Apache Geode and Spring Data GemFire into a single Spring Data Geode module.
 
 ### Participating modules
 1. [Spring Data Build 2.3](#spring-data-build---23)
