@@ -89,9 +89,11 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
-### Spring Data JDBC - 1.2
+### Spring Data JDBC - 2
 
 #### M1
+
+- [~~DATAJDBC-219~~](https://jira.spring.io/browse/DATAJDBC-219) - Support for optimistic locking.
 
 ### Spring Data R2DBC - 1.1
 
