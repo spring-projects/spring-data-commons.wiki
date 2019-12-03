@@ -2,8 +2,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 * M1 - Jan 15, 2020
 * M2 - Feb 12, 2020
-* RC1 - Mar 19, 2020
-* GA - Apr 2, 2020
+* M3 - March 11, 2020
+* RC1 - April 2, 2020
+* GA - April 15, 2020
 
 ### Core themes
 
