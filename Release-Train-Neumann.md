@@ -19,18 +19,17 @@ This page contains a list of the most significant features and bugfixes implemen
 2. [Spring Data Commons 2.3](#spring-data-commons---23)
 3. [Spring Data JPA 2.3](#spring-data-jpa---23)
 4. [Spring Data MongoDB 3.0](#spring-data-mongodb---30)
-5. [Spring Data Neo4j 6.0](#spring-data-neo4j---60)
+5. [Spring Data Neo4j 5.3](#spring-data-neo4j---53)
 6. [Spring Data for Apache Solr 4.1](#spring-data-for-apache-solr---41)
 7. [Spring Data Elasticsearch 4.0](#spring-data-elasticsearch---40)
 8. [Spring Data Couchbase 3.3](#spring-data-couchbase---33)
 9. [Spring Data for Apache Cassandra 3.0](#spring-data-for-apache-cassandra---30)
-10. [Spring Data Gemfire 2.3](#spring-data-gemfire---23)
-11. [Spring Data for Apache Geode 2.3](#spring-data-for-apache-geode---23)
-12. [Spring Data Redis 2.3](#spring-data-redis---23)
-13. [Spring Data REST 3.3](#spring-data-rest---33)
-14. [Spring Data KeyValue 2.3](#spring-data-keyvalue---23)
-15. [Spring Data LDAP 2.3](#spring-data-ldap---23)
-16. [Spring Data JDBC 1.2](#spring-data-jdbc---12)
+10. [Spring Data for Apache Geode 2.3](#spring-data-for-apache-geode---23)
+11. [Spring Data Redis 2.3](#spring-data-redis---23)
+12. [Spring Data REST 3.3](#spring-data-rest---33)
+13. [Spring Data KeyValue 2.3](#spring-data-keyvalue---23)
+14. [Spring Data LDAP 2.3](#spring-data-ldap---23)
+15. [Spring Data JDBC 2.0](#spring-data-jdbc---20)
 16. [Spring Data R2DBC 1.1](#spring-data-r2dbc---11)
 17. [Spring Data Envers 2.3](#spring-data-envers---23)
 
@@ -50,7 +49,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
-### Spring Data Neo4j - 6.0
+- [~~DATAMONGO-2427~~](https://jira.spring.io/browse/DATAMONGO-2427) - Upgrade to MongoDB Driver 4.0.
+
+### Spring Data Neo4j - 5.3
 
 #### M1
 
@@ -62,6 +63,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
+- [~~DATAES-677~~](https://jira.spring.io/browse/DATAES-677) - Upgrade to Elasticsearch 7.4.
+
 ### Spring Data Couchbase - 3.3
 
 #### M1
@@ -70,9 +73,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
-### Spring Data Gemfire - 2.3
-
-#### M1
+- [~~DATACASS-656~~](https://jira.spring.io/browse/DATACASS-656) - Upgrade to Cassandra Driver 4.3.
 
 ### Spring Data for Apache Geode - 2.3
 
@@ -90,7 +91,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
-### Spring Data JDBC - 2
+### Spring Data JDBC - 2.0
 
 #### M1
 
