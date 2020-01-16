@@ -9,6 +9,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Core themes
 
 - Include Spring Data R2DBC into the release train.
+- Repository support for Kotlin Coroutines.
 - Upgrade to MongoDB Driver 4.
 - Upgrade to Cassandra Driver 4.
 - Upgrade to Elasticsearch 7.
@@ -39,6 +40,11 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Commons - 2.3
 
+- [~~DATACMNS-1508~~](https://jira.spring.io/browse/DATACMNS-1508) - Repository support for Kotlin Coroutines.
+- [~~DATACMNS-1639~~](https://jira.spring.io/browse/DATACMNS-1639) - Support for fully immutable types (setting properties via copy constrcutors).
+- [~~DATACMNS-1596~~](https://jira.spring.io/browse/DATACMNS-1596) - Modules not exposing identifying annotations do not claim repository interfaces anymore.
+- [~~DATACMNS-1591~~](https://jira.spring.io/browse/DATACMNS-1591) - @Primary is now considered on repository interfaces.
+
 #### M1
 
 ### Spring Data JPA - 2.3
@@ -48,8 +54,9 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data MongoDB - 3.0
 
 #### M1
+#### M2
 
-- [~~DATAMONGO-2427~~](https://jira.spring.io/browse/DATAMONGO-2427) - Upgrade to MongoDB Driver 4.0.
+- [DATAMONGO-2427](https://jira.spring.io/browse/DATAMONGO-2427) - Upgrade to MongoDB Driver 4.0.
 
 ### Spring Data Neo4j - 5.3
 
