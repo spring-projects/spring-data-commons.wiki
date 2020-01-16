@@ -54,6 +54,9 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data MongoDB - 3.0
 
 #### M1
+
+- [DATAMONGO-2331](https://jira.spring.io/browse/DATAMONGO-2331) - Support for update with an aggregation pipeline.
+
 #### M2
 
 - [DATAMONGO-2427](https://jira.spring.io/browse/DATAMONGO-2427) - Upgrade to MongoDB Driver 4.0.
@@ -63,6 +66,8 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 ### Spring Data for Apache Solr - 4.1
+
+- [DATASOLR-558](https://jira.spring.io/browse/DATASOLR-558) - Upgrade to Apache Solr 8.4.
 
 #### M1
 
