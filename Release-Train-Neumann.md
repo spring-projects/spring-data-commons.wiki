@@ -70,7 +70,20 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
+- [~~DATAES-488~~](https://jira.spring.io/browse/DATAES-488) - Add reactive client support.
+- [~~DATAES-629~~](https://jira.spring.io/browse/DATAES-629) - Move `ElasticsearchEntityMapper` to convert package and rename to `MappingElasticsearchConverter`.
+- [~~DATAES-631~~](https://jira.spring.io/browse/DATAES-631) - Consolidate query objects.
+- [~~DATAES-632~~](https://jira.spring.io/browse/DATAES-632) - Use single Query type in Template API methods.
+- [~~DATAES-634~~](https://jira.spring.io/browse/DATAES-634) - Rearrange methods in Template API.
+- [~~DATAES-672~~](https://jira.spring.io/browse/DATAES-672) - Introduce `SearchHit` to enrich an Entity type.
+- [~~DATAES-673~~](https://jira.spring.io/browse/DATAES-673) - Create a Ssl Rest Client using `SslContext` and `HostnameVerifier`.
 - [~~DATAES-677~~](https://jira.spring.io/browse/DATAES-677) - Upgrade to Elasticsearch 7.4.
+- [~~DATAES-713~~](https://jira.spring.io/browse/DATAES-713) - Transfer returned aggregations from the `AggregatedPage` to the `SearchHits`.
+- [~~DATAES-714~~](https://jira.spring.io/browse/DATAES-714) - Sort results should be returned in the `SearchHits`.
+- [~~DATAES-715~~](https://jira.spring.io/browse/DATAES-715) - Highlight results should be returned in the `SearchHits`.
+- [~~DATAES-717~~](https://jira.spring.io/browse/DATAES-717) - Enable Repositories to return a `SearchHits` instance instead of a list.
+- [~~DATAES-718~~](https://jira.spring.io/browse/DATAES-718) - Deprecate `@Score` and `scoreProperty`.
+- [~~DATAES-723~~](https://jira.spring.io/browse/DATAES-723) - Cleanup `ElasticsearchRepository` interface.
 
 ### Spring Data Couchbase - 3.3
 
