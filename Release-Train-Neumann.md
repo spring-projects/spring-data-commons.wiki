@@ -41,7 +41,7 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Commons - 2.3
 
 - [~~DATACMNS-1508~~](https://jira.spring.io/browse/DATACMNS-1508) - Repository support for Kotlin Coroutines.
-- [~~DATACMNS-1639~~](https://jira.spring.io/browse/DATACMNS-1639) - Support for fully immutable types (setting properties via copy constrcutors).
+- [~~DATACMNS-1639~~](https://jira.spring.io/browse/DATACMNS-1639) - Support for fully immutable types (setting properties via copy constructors).
 - [~~DATACMNS-1596~~](https://jira.spring.io/browse/DATACMNS-1596) - Modules not exposing identifying annotations do not claim repository interfaces anymore.
 - [~~DATACMNS-1591~~](https://jira.spring.io/browse/DATACMNS-1591) - @Primary is now considered on repository interfaces.
 
