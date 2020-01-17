@@ -1,6 +1,7 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data [Neumann](https://en.wikipedia.org/wiki/Klara_Dan_von_Neumann) release train that will *not* be back-ported into [Moore](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Moore) service releases.
 
-* M1/M2 - Jan 15, 2020
+* M1 - Jan 16, 2020
+* M2 - Jan 17, 2020
 * M3 - Feb 12, 2020
 * M4 - March 11, 2020
 * RC1 - April 2, 2020
