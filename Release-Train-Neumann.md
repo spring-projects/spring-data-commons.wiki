@@ -122,6 +122,11 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 - [~~DATAJDBC-219~~](https://jira.spring.io/browse/DATAJDBC-219) - Support for optimistic locking.
+- [~~DATAJDBC-234~~](https://jira.spring.io/browse/DATAJDBC-234) - Support properties file based query declaration.
+
+#### M3
+
+- [~~DATAJDBC-101~~](https://jira.spring.io/browse/DATAJDBC-101) - Support for `PagingAndSortingRepository `.
 
 ### Spring Data R2DBC - 1.1
 
