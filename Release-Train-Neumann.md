@@ -53,6 +53,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - [~~DATACMNS-1615~~](https://jira.spring.io/browse/DATACMNS-1615) - Allow fine grained store specific converter registration.
 - [~~DATACMNS-1666~~](https://jira.spring.io/browse/DATACMNS-1666) - Deprecate Joda-Time and ThreeTenBackport support.
+- [~~DATACMNS-1610~~](https://jira.spring.io/browse/DATACMNS-1610) - Unified APIs for `PersistentPropertyPath` access on objects.
 
 ### Spring Data JPA - 2.3
 
