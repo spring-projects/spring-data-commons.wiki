@@ -51,6 +51,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M3
 
+- [~~DATACMNS-1615~](https://jira.spring.io/browse/DATACMNS-1615) - Allow fine grained store specific converter registration.
 - [~~DATACMNS-1666~~](https://jira.spring.io/browse/DATACMNS-1666) - Deprecate Joda-Time and ThreeTenBackport support.
 
 ### Spring Data JPA - 2.3
@@ -105,6 +106,11 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 - [~~DATACASS-656~~](https://jira.spring.io/browse/DATACASS-656) - Upgrade to Cassandra Driver 4.3.
+
+#### M3
+
+- [~~DATACASS-708~~](https://jira.spring.io/browse/DATACASS-708) - Extend `QueryOptions` with serial consistency and execution profile
+- [~~DATACASS-728~~](https://jira.spring.io/browse/DATACASS-728) - Deprecate Joda-Time and ThreeTenBackport support.
 
 ### Spring Data for Apache Geode - 2.3
 
