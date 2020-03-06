@@ -25,7 +25,7 @@ This page contains a list of the most significant features and bugfixes implemen
 5. [Spring Data Neo4j 5.3](#spring-data-neo4j---53)
 6. [Spring Data for Apache Solr 4.1](#spring-data-for-apache-solr---41)
 7. [Spring Data Elasticsearch 4.0](#spring-data-elasticsearch---40)
-8. [Spring Data Couchbase 3.3](#spring-data-couchbase---33)
+8. [Spring Data Couchbase 4.0](#spring-data-couchbase---40)
 9. [Spring Data for Apache Cassandra 3.0](#spring-data-for-apache-cassandra---30)
 10. [Spring Data for Apache Geode 2.3](#spring-data-for-apache-geode---23)
 11. [Spring Data Redis 2.3](#spring-data-redis---23)
@@ -98,9 +98,11 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAES-718~~](https://jira.spring.io/browse/DATAES-718) - Deprecate `@Score` and `scoreProperty`.
 - [~~DATAES-723~~](https://jira.spring.io/browse/DATAES-723) - Cleanup `ElasticsearchRepository` interface.
 
-### Spring Data Couchbase - 3.3
+### Spring Data Couchbase - 4.0
 
-#### M1
+#### M4
+
+- [~~DATACOUCH-504~~](https://jira.spring.io/browse/DATACOUCH-504) - Upgrade to Couchbase SDK 4.0.
 
 ### Spring Data for Apache Cassandra - 3.0
 
