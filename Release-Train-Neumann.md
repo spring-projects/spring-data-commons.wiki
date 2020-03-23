@@ -13,6 +13,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - Repository support for Kotlin Coroutines.
 - Upgrade to MongoDB Driver 4.
 - Upgrade to Cassandra Driver 4.
+- Upgrade to Couchbase SDK 3
 - Upgrade to Elasticsearch 7 and fully revise Template API for consistent Elasticsearch usage
 - Merge of Spring Data for Apache Geode and Spring Data GemFire into a single Spring Data Geode module.
 - Joda-Time and ThreeTenBackport support deprecated.
