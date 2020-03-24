@@ -147,13 +147,13 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M3
 
-- [~~#220~~]https://github.com/spring-projects/spring-data-r2dbc/issues/220 - Add `R2dbcEntityTemplate`.
+- [~~#220~~](https://github.com/spring-projects/spring-data-r2dbc/issues/220) - Add `R2dbcEntityTemplate`.
 
 #### M4 
 
-- [~~#164~~]https://github.com/spring-projects/spring-data-r2dbc/issues/164 - SpEL support in `@Query`.
-- [~~#189~~]https://github.com/spring-projects/spring-data-r2dbc/issues/189 - Support for `StatementFilterFunction`.
-- [~~#289~~]https://github.com/spring-projects/spring-data-r2dbc/issues/289 - Support for `Criteria` composition.
+- [~~#164~~](https://github.com/spring-projects/spring-data-r2dbc/issues/164) - SpEL support in `@Query`.
+- [~~#189~~](https://github.com/spring-projects/spring-data-r2dbc/issues/189) - Support for `StatementFilterFunction`.
+- [~~#289~~](https://github.com/spring-projects/spring-data-r2dbc/issues/289) - Support for `Criteria` composition.
 
 
 ### Spring Data Envers - 2.3
