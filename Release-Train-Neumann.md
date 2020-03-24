@@ -122,7 +122,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Redis - 2.3
 
-#### M1
+#### M3
+
+- [~~DATAREDIS-611~~](https://jira.spring.io/browse/DATAREDIS-611) - Improve Template API by using Java 8 types.
 
 ### Spring Data REST - 3.3
 
