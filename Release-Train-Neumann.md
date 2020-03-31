@@ -15,6 +15,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - Upgrade to MongoDB Driver 4.
 - Upgrade to Cassandra Driver 4.
 - Upgrade to Couchbase SDK 3
+- Upgrade to Querydsl 4.3
 - Upgrade to Elasticsearch 7 and fully revise Template API for consistent Elasticsearch usage
 - Merge of Spring Data for Apache Geode and Spring Data GemFire into a single Spring Data Geode module.
 - Joda-Time and ThreeTenBackport support deprecated.
@@ -72,6 +73,11 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - [DATAMONGO-2427](https://jira.spring.io/browse/DATAMONGO-2427) - Upgrade to MongoDB Driver 4.0.
 
+#### RC1
+
+- [~~DATAMONGO-2477~~](https://jira.spring.io/browse/DATAMONGO-2477) - Disable auto-index creation by default.
+- [~~DATAMONGO-2501~~](https://jira.spring.io/browse/DATAMONGO-2501) - Upgrade to Querydsl 4.3.
+
 ### Spring Data Neo4j - 5.3
 
 #### M1
@@ -101,6 +107,13 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAES-718~~](https://jira.spring.io/browse/DATAES-718) - Deprecate `@Score` and `scoreProperty`.
 - [~~DATAES-723~~](https://jira.spring.io/browse/DATAES-723) - Cleanup `ElasticsearchRepository` interface.
 
+#### RC1
+
+- [~~DATAES-68~~](https://jira.spring.io/browse/DATAES-68) - Add support for auditing annotations.
+- [~~DATAES-382~~](https://jira.spring.io/browse/DATAES-382) - Add Exception translation for Elasticsearch errors.
+- [~~DATAES-766~~](https://jira.spring.io/browse/DATAES-766) - Replace `CloseableIterator` with `SearchHitsIterator` in stream operations.
+- [~~DATAES-771~~](https://jira.spring.io/browse/DATAES-771) - Add after-save entity callbacks support.
+
 ### Spring Data Couchbase - 4.0
 
 #### M4
@@ -118,6 +131,12 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACASS-708~~](https://jira.spring.io/browse/DATACASS-708) - Extend `QueryOptions` with serial consistency and execution profile
 - [~~DATACASS-728~~](https://jira.spring.io/browse/DATACASS-728) - Deprecate Joda-Time and ThreeTenBackport support.
 
+#### RC1
+
+- [~~DATACASS-84~~](https://jira.spring.io/browse/DATACASS-84) - Provide support for naming strategies.
+- [~~DATACASS-470~~](https://jira.spring.io/browse/DATACASS-470) - Move Cassandra type resolution into `MappingCassandraConverter`.
+- [~~DATACASS-741~~](https://jira.spring.io/browse/DATACASS-741) - Add support for `@Value`.
+
 ### Spring Data for Apache Geode - 2.3
 
 #### M1
@@ -134,7 +153,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data LDAP - 2.3
 
-#### M1
+#### RC1
+
+- [~~DATALDAP-149~~](https://jira.spring.io/browse/DATALDAP-149) - Upgrade to Querydsl 4.3.
 
 ### Spring Data JDBC - 2.0
 
@@ -146,6 +167,15 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M3
 
 - [~~DATAJDBC-101~~](https://jira.spring.io/browse/DATAJDBC-101) - Support for `PagingAndSortingRepository`.
+
+#### RC1
+
+- [~~DATAJDBC-454~~](https://jira.spring.io/browse/DATAJDBC-454) - Remove ids from events where full entities are present.
+- [~~DATAJDBC-455~~](https://jira.spring.io/browse/DATAJDBC-455) - Database Dialect discovery.
+- [~~DATAJDBC-487~~](https://jira.spring.io/browse/DATAJDBC-487) - Default IdentifierProcessing should respect JDBC driver's setting.
+- [~~DATAJDBC-512~~](https://jira.spring.io/browse/DATAJDBC-512) - Add default dialect for H2 Database.
+- [~~DATAJDBC-513~~](https://jira.spring.io/browse/DATAJDBC-513) - Introduce Query, Criteria and Update Objects for Spring Data Relational.
+- [~~DATAJDBC-514~~](https://jira.spring.io/browse/DATAJDBC-514) - Add infrastructure for query derivation in Spring Data Relational.
 
 ### Spring Data R2DBC - 1.1
 
@@ -159,6 +189,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~#189~~](https://github.com/spring-projects/spring-data-r2dbc/issues/189) - Support for `StatementFilterFunction`.
 - [~~#289~~](https://github.com/spring-projects/spring-data-r2dbc/issues/289) - Support for `Criteria` composition.
 
+#### RC1
+
+- [~~#282~~](https://github.com/spring-projects/spring-data-r2dbc/issues/282) - Support query derivation.
 
 ### Spring Data Envers - 2.3
 
