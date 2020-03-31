@@ -167,6 +167,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M3
 
 - [~~DATAJDBC-101~~](https://jira.spring.io/browse/DATAJDBC-101) - Support for `PagingAndSortingRepository`.
+- [~~DATAJDBC-464~~](https://jira.spring.io/browse/DATAJDBC-464) - Apply conversions to parameters of methods.
 
 #### RC1
 
