@@ -137,6 +137,11 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACASS-470~~](https://jira.spring.io/browse/DATACASS-470) - Move Cassandra type resolution into `MappingCassandraConverter`.
 - [~~DATACASS-741~~](https://jira.spring.io/browse/DATACASS-741) - Add support for `@Value`.
 
+#### RC2
+
+- [~~DATACASS-167~~](https://jira.spring.io/browse/DATACASS-167) - Support for embeddable types.
+- [~~DATACASS-465~~](https://jira.spring.io/browse/DATACASS-465) - Add mapping for frozen collections.
+
 ### Spring Data for Apache Geode - 2.3
 
 #### M1
