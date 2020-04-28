@@ -183,6 +183,10 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAJDBC-513~~](https://jira.spring.io/browse/DATAJDBC-513) - Introduce Query, Criteria and Update Objects for Spring Data Relational.
 - [~~DATAJDBC-514~~](https://jira.spring.io/browse/DATAJDBC-514) - Add infrastructure for query derivation in Spring Data Relational.
 
+#### RC1
+
+- [~~DATAJDBC-318~~](https://jira.spring.io/browse/DATAJDBC-318) - Query derivation.
+
 ### Spring Data R2DBC - 1.1
 
 #### M3
