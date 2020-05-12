@@ -7,7 +7,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * RC1 - April 2, 2020
 * RC2 - April 28, 2020
 * GA - May 12, 2020
-* End of Life: October 2022
+* End of Life: January 2023
 
 ### Core themes
 
