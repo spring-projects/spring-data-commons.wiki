@@ -1,7 +1,7 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data [Ockham](https://en.wikipedia.org/wiki/William_of_Ockham) release train that will *not* be back-ported into [Neumann](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Neumann) service releases.
 
 * M1 - Jun 24, 2020
-* M2 - Aug 17, 2020
+* M2 - Aug 19, 2020
 * RC1 - Sept 14, 2020
 * RC2 - Sept 30, 2020
 * GA - Oct 14, 2020
