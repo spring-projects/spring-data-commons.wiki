@@ -8,6 +8,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
+- De-lombok production code.
 - Restructure documentation
 - Improve Graal Native Image experience
 - Reactive SpEL and auditing support
@@ -36,9 +37,13 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
+- [~~#1100~~](https://github.com/spring-projects/spring-data-build/issues/1100) - Remove BOM in favor of Spring Data BOM.
+
 ### Spring Data Commons - 2.4
 
 #### M1
+
+- [~~DATACMNS-1653~~](https://jira.spring.io/browse/DATACMNS-1653) - Add support for RxJava 3.
 
 ### Spring Data JPA - 2.4
 
@@ -47,6 +52,8 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data MongoDB - 3.1
 
 #### M1
+
+- [~~DATAMONGO-2556~~](https://jira.spring.io/browse/DATAMONGO-2556) - Support `countAll()` in `MongoOperations`.
 
 ### Spring Data Neo4j - 6.0
 
@@ -59,6 +66,10 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Elasticsearch - 4.1
 
 #### M1
+
+- [~~DATAES-263~~](https://jira.spring.io/browse/DATAES-263) - Inner Hits support.
+- [~~DATAES-866~~](https://jira.spring.io/browse/DATAES-866) - Implement suggest search in reactive client.
+- [~~DATAES-678~~](https://jira.spring.io/browse/DATAES-678) - Introduce `ReactiveIndexOperations`.
 
 ### Spring Data Couchbase - 4.1
 
@@ -75,6 +86,8 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data Redis - 2.4
 
 #### M1
+
+- [~~DATAREDIS-1150~~](https://jira.spring.io/browse/DATAREDIS-1150) - Add reactive variant of `RedisClusterCommands`.
 
 ### Spring Data REST - 3.4
 
