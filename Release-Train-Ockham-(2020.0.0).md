@@ -46,6 +46,10 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - [~~DATACMNS-1653~~](https://jira.spring.io/browse/DATACMNS-1653) - Add support for RxJava 3.
 
+#### M2
+
+- [~~DATACMNS-1754~~](https://jira.spring.io/browse/DATACMNS-1754) - Support nested classes/interfaces for repository fragments.
+
 ### Spring Data JPA - 2.4
 
 #### M1
