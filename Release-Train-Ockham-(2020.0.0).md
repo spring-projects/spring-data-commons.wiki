@@ -48,6 +48,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M2
 
+- [~~DATACMNS-1108~~](https://jira.spring.io/browse/DATACMNS-1108) - Reactive support for SpEL expressions using Reactor's Context abstraction.
+- [~~DATACMNS-1231~~](https://jira.spring.io/browse/DATACMNS-1231) - Add infrastructure for reactive auditing.
 - [~~DATACMNS-1754~~](https://jira.spring.io/browse/DATACMNS-1754) - Support nested classes/interfaces for repository fragments.
 
 ### Spring Data JPA - 2.4
@@ -59,6 +61,11 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 - [~~DATAMONGO-2556~~](https://jira.spring.io/browse/DATAMONGO-2556) - Support `countAll()` in `MongoOperations`.
+
+#### M2
+
+- [~~DATAMONGO-1894~~](https://jira.spring.io/browse/DATAMONGO-1894) - Use reactive subscriber context for SpEL evaluation in query execution.
+- [~~DATAMONGO-2586~~](https://jira.spring.io/browse/DATAMONGO-2586) - Add support for reactive auditing.
 
 ### Spring Data Neo4j - 6.0
 
@@ -76,13 +83,22 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAES-866~~](https://jira.spring.io/browse/DATAES-866) - Implement suggest search in reactive client.
 - [~~DATAES-678~~](https://jira.spring.io/browse/DATAES-678) - Introduce `ReactiveIndexOperations`.
 
+#### M2
+
+- [~~DATAMONGO-1894~~](https://jira.spring.io/browse/DATAMONGO-1894) - Use reactive subscriber context for SpEL evaluation in query execution.
+- [~~DATAMONGO-2586~~](https://jira.spring.io/browse/DATAMONGO-2586) - Add support for reactive auditing.
+
 ### Spring Data Couchbase - 4.1
 
 #### M1
 
 ### Spring Data for Apache Cassandra - 3.1
 
-#### M1
+#### M2
+
+- [~~DATACASS-767~~](https://jira.spring.io/browse/DATACASS-767) - Allow configuring keyspace per `Statement`.
+- [~~DATACASS-784~~](https://jira.spring.io/browse/DATACASS-784) - Add support for reactive auditing.
+- [~~DATACASS-788~~](https://jira.spring.io/browse/DATACASS-788) - Use reactive subscriber context for SpEL evaluation in query execution.
 
 ### Spring Data for Apache Geode - 2.4
 
@@ -109,6 +125,15 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data R2DBC - 1.2
 
 #### M1
+
+#### M2
+
+- [~~#215~~](https://github.com/spring-projects/spring-data-r2dbc/issues/215) - Add lifecycle callbacks and EntityCallback support.
+- [~~#281~~](https://github.com/spring-projects/spring-data-r2dbc/issues/281) - Add support for auditing.
+- [~~#407~~](https://github.com/spring-projects/spring-data-r2dbc/issues/407) - Add ReactiveSortingRepository support.
+- [~~#411~~](https://github.com/spring-projects/spring-data-r2dbc/issues/411) - Introduce `EnumWriteSupport` for simpler pass-thru of enum values.
+- [~~#412~~](https://github.com/spring-projects/spring-data-r2dbc/issues/412) - Refactor Spring Data R2DBC on top of Spring R2DBC.
+- [~~#414~~](https://github.com/spring-projects/spring-data-r2dbc/issues/414) - Use reactive subscriber context for SpEL evaluation in query execution.
 
 ### Spring Data Envers - 2.4
 
