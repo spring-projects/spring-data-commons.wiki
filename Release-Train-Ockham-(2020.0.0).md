@@ -51,6 +51,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-1108~~](https://jira.spring.io/browse/DATACMNS-1108) - Reactive support for SpEL expressions using Reactor's Context abstraction.
 - [~~DATACMNS-1231~~](https://jira.spring.io/browse/DATACMNS-1231) - Add infrastructure for reactive auditing.
 - [~~DATACMNS-1754~~](https://jira.spring.io/browse/DATACMNS-1754) - Support nested classes/interfaces for repository fragments.
+- [~~DATACMNS-1764~~](https://jira.spring.io/browse/DATACMNS-1764) - Allow registration of QueryMethod invocation listeners for metrics collection.
 
 ### Spring Data JPA - 2.4
 
@@ -65,6 +66,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M2
 
 - [~~DATAMONGO-1894~~](https://jira.spring.io/browse/DATAMONGO-1894) - Use reactive subscriber context for SpEL evaluation in query execution.
+- [~~DATAMONGO-2536~~](https://jira.spring.io/browse/DATAMONGO-2536) - Add option to discard results on `$out` and `$merge`.
 - [~~DATAMONGO-2586~~](https://jira.spring.io/browse/DATAMONGO-2586) - Add support for reactive auditing.
 
 ### Spring Data Neo4j - 6.0
@@ -85,8 +87,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M2
 
-- [~~DATAMONGO-1894~~](https://jira.spring.io/browse/DATAMONGO-1894) - Use reactive subscriber context for SpEL evaluation in query execution.
-- [~~DATAMONGO-2586~~](https://jira.spring.io/browse/DATAMONGO-2586) - Add support for reactive auditing.
+- [~~DATAES-321~~](https://jira.spring.io/browse/DATAES-321) - Support time base rolling indices.
+- [~~DATAES-612~~](https://jira.spring.io/browse/DATAES-612) - Add support for index templates.
+- [~~DATAES-886~~](https://jira.spring.io/browse/DATAES-886) - Add support for reactive auditing.
 
 ### Spring Data Couchbase - 4.1
 
@@ -110,6 +113,10 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - [~~DATAREDIS-1150~~](https://jira.spring.io/browse/DATAREDIS-1150) - Add reactive variant of `RedisClusterCommands`.
 
+#### M2
+
+- [~~DATAREDIS-1082~~](https://jira.spring.io/browse/DATAREDIS-1082) - Expose cache metrics for `RedisCache`.
+
 ### Spring Data REST - 3.4
 
 #### M1
@@ -120,7 +127,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data JDBC - 2.1
 
-#### M1
+#### M2
+
+- [~~DATAJDBC-256~~](https://jira.spring.io/browse/DATAJDBC-256) - Add support for Oracle.
 
 ### Spring Data R2DBC - 1.2
 
