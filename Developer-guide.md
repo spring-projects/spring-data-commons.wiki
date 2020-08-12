@@ -247,7 +247,7 @@ TODO
 
 #### Spring namespaces
 
-TODO
+Spring namespace support is considered a deprecated technology, therefore newer features no longer ship with support for XML-based configuration.
 
 #### Transaction handling
 
