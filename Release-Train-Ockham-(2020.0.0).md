@@ -69,6 +69,13 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAMONGO-2536~~](https://jira.spring.io/browse/DATAMONGO-2536) - Add option to discard results on `$out` and `$merge`.
 - [~~DATAMONGO-2586~~](https://jira.spring.io/browse/DATAMONGO-2586) - Add support for reactive auditing.
 
+#### RC2
+
+- [~~DATAMONGO-2294~~](https://jira.spring.io/browse/DATAMONGO-2294) - Support multiple parameters for query field projections.
+- [~~DATAMONGO-2596~~](https://jira.spring.io/browse/DATAMONGO-2596) - Introduce extension to render `KProperty`/`KPropertyPath` as property path.
+- [~~DATAMONGO-2630~~](https://jira.spring.io/browse/DATAMONGO-2630) - Add support for suspend repository query methods returning `List<T>`.
+
+
 ### Spring Data Neo4j - 6.0
 
 #### M1
