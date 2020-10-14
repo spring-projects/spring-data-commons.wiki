@@ -53,6 +53,11 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACMNS-1754~~](https://jira.spring.io/browse/DATACMNS-1754) - Support nested classes/interfaces for repository fragments.
 - [~~DATACMNS-1764~~](https://jira.spring.io/browse/DATACMNS-1764) - Allow registration of QueryMethod invocation listeners for metrics collection.
 
+#### RC2
+
+- [~~DATACMNS-1637~~](https://jira.spring.io/browse/DATACMNS-1637) - Add default `stream()` method to `CloseableIterator`.
+- [~~DATACMNS-1762~~](https://jira.spring.io/browse/DATACMNS-1762) - Allow `Optional` fields in projection. 
+
 ### Spring Data JPA - 2.4
 
 #### M1
@@ -110,6 +115,12 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATACASS-784~~](https://jira.spring.io/browse/DATACASS-784) - Add support for reactive auditing.
 - [~~DATACASS-788~~](https://jira.spring.io/browse/DATACASS-788) - Use reactive subscriber context for SpEL evaluation in query execution.
 
+#### RC2
+
+- [~~DATACASS-806~~](https://jira.spring.io/browse/DATACASS-806) - Add support for suspend repository query methods returning `List<T>`.
+- [~~DATACASS-809~~](https://jira.spring.io/browse/DATACASS-809) - Add `queryForStream` methods to `CqlOperations`.
+- [~~DATACASS-810~~](https://jira.spring.io/browse/DATACASS-810) - Add `DataClassRowMapper`.
+
 ### Spring Data for Apache Geode - 2.4
 
 #### M1
@@ -123,6 +134,11 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M2
 
 - [~~DATAREDIS-1082~~](https://jira.spring.io/browse/DATAREDIS-1082) - Expose cache metrics for `RedisCache`.
+
+#### RC2
+
+- [~~DATAREDIS-729~~](https://jira.spring.io/browse/DATAREDIS-729) - Support reverseRangeByLex and lexCount commands.
+- [~~DATAREDIS-1223~~](https://jira.spring.io/browse/DATAREDIS-1223) - Upgrade to Lettuce 6.0 GA.
 
 ### Spring Data REST - 3.4
 
