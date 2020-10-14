@@ -135,6 +135,11 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - [~~DATAREDIS-1082~~](https://jira.spring.io/browse/DATAREDIS-1082) - Expose cache metrics for `RedisCache`.
 
+#### RC1
+
+- [~~DATAREDIS-1046~~](https://jira.spring.io/browse/DATAREDIS-1046) - Implement Redis 6.0 ACL in Spring Data.
+- [~~DATAREDIS-1196~~](https://jira.spring.io/browse/DATAREDIS-1196) - Add support for `LPOS` command.
+
 #### RC2
 
 - [~~DATAREDIS-729~~](https://jira.spring.io/browse/DATAREDIS-729) - Support reverseRangeByLex and lexCount commands.
@@ -171,6 +176,17 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~#411~~](https://github.com/spring-projects/spring-data-r2dbc/issues/411) - Introduce `EnumWriteSupport` for simpler pass-thru of enum values.
 - [~~#412~~](https://github.com/spring-projects/spring-data-r2dbc/issues/412) - Refactor Spring Data R2DBC on top of Spring R2DBC.
 - [~~#414~~](https://github.com/spring-projects/spring-data-r2dbc/issues/414) - Use reactive subscriber context for SpEL evaluation in query execution.
+
+#### RC1
+
+- [~~#423~~](https://github.com/spring-projects/spring-data-r2dbc/issues/423) - Add r2dbc-postgresql Geotypes to simple types.
+- [~~#447~~](https://github.com/spring-projects/spring-data-r2dbc/issues/395447 - Register `R2dbcConverter` bean and deprecate `ReactiveDataAccessStrategy`.
+- [~~#450~~](https://github.com/spring-projects/spring-data-r2dbc/issues/450) - Add support for `@Value` when creating entities using their constructor.
+- [~~#453~~](https://github.com/spring-projects/spring-data-r2dbc/issues/453) - Introduce converters to consume Postgres Json and convert these to `String`/`byte[]`.
+
+#### RC2
+
+- [~~#395~~](https://github.com/spring-projects/spring-data-r2dbc/issues/395) - Allow `suspend` + `List` in `CoroutineCrudRepository`.
 
 ### Spring Data Envers - 2.4
 
