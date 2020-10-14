@@ -137,6 +137,11 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M2
 
 - [~~DATAJDBC-256~~](https://jira.spring.io/browse/DATAJDBC-256) - Add support for Oracle.
+- [~~DATAJDBC-572~~](https://jira.spring.io/browse/DATAJDBC-572) - Enable specification of a repository base class.
+
+#### RC2
+
+- [~~DATAJDBC-430~~](https://jira.spring.io/browse/DATAJDBC-430) - Add support for using Spring beans as `RowMapper` or `ResultSetExtractor`.
 
 ### Spring Data R2DBC - 1.2
 
