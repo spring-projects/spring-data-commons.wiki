@@ -180,7 +180,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### RC1
 
 - [~~#423~~](https://github.com/spring-projects/spring-data-r2dbc/issues/423) - Add r2dbc-postgresql Geotypes to simple types.
-- [~~#447~~](https://github.com/spring-projects/spring-data-r2dbc/issues/395447 - Register `R2dbcConverter` bean and deprecate `ReactiveDataAccessStrategy`.
+- [~~#447~~](https://github.com/spring-projects/spring-data-r2dbc/issues/447) - Register `R2dbcConverter` bean and deprecate `ReactiveDataAccessStrategy`.
 - [~~#450~~](https://github.com/spring-projects/spring-data-r2dbc/issues/450) - Add support for `@Value` when creating entities using their constructor.
 - [~~#453~~](https://github.com/spring-projects/spring-data-r2dbc/issues/453) - Introduce converters to consume Postgres Json and convert these to `String`/`byte[]`.
 
