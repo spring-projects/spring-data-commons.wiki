@@ -9,11 +9,12 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Core themes
 
 - Switch Release Train version to calver (`2020.0.0`) and introduce `spring-data-bom` artifact.
+- Improve Graal Native Image experience.
+- Reactive SpEL context extensions and auditing support.
+- Include SDN-RX as Spring Data Neo4j 6.0.
+- Refactor Spring Data R2DBC on top of Spring Framework’s R2DBC module.
+- Upgrade to Redis 6.0.
 - De-lombok production code.
-- Restructure documentation
-- Improve Graal Native Image experience
-- Reactive SpEL and auditing support
-- Upgrade to Redis 6.0
 
 ### Participating modules
 1. [Spring Data Build 2.4](#spring-data-build---24)
