@@ -73,6 +73,10 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
+### Spring Data KeyValue - 2.5
+
+#### M1
+
 ### Spring Data REST - 3.5
 
 #### M1
