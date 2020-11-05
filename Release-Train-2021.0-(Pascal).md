@@ -1,11 +1,11 @@
 This page contains a list of the most significant features and bugfixes implemented in the Spring Data `2021.0` (Codename: [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language))) release train that will *not* be back-ported into [`2020.0`](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ockham-%282020.0.0%29) service releases. 
 
-* M1 - Dec 9
-* M2 - Jan 13
-* M3 - Feb 10
-* RC1 - March 10
-* RC2 - March 31
-* GA - Mid-April
+* M1 - Dec 9, 2020
+* M2 - Jan 13, 2021
+* M3 - Feb 10, 2021
+* RC1 - Mar 10, 2021
+* RC2 - Mar 31, 2021
+* GA - Mid-April, 2021
 
 
 ### Core themes
@@ -13,7 +13,12 @@ This page contains a list of the most significant features and bugfixes implemen
 - Extend `Querydsl` and `QueryByExample` executors by delete and to return `Slice` in addition to `Page`.
 - Introduce `deleteAllById` for `CrudRepository` and `ReactiveCrudRepository`.
 - Leverage Spring Core JFR (Java Flight Recorder) metrics
+- QueryByExample for R2DBC.
 - Enable type- and refactoring-safe use of `KProperty` and `KPropertyPath` for property path rendering
+- Embedded Document support & relaxed Aggregation type checks for MongoDB.
+- Cassandra prepared statements.
+- Repository projections & function execution for Apache Geode.
+- Remove Spring Data Solr from release train.
 
 ### Participating modules
 1. [Spring Data Build 2.5](#spring-data-build---25)
