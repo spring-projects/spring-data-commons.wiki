@@ -52,6 +52,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
+- [~~DATAJPA-1818~~](https://jira.spring.io/browse/DATAJPA-1818) - Implement CrudRepository.delete(Iterable<ID> ids).
+
 ### Spring Data MongoDB - 3.2
 
 #### M1
@@ -102,6 +104,9 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data JDBC - 2.2
 
 #### M1
+
+- [~~DATAJDBC-531~~](https://jira.spring.io/browse/DATAJDBC-531) - Skip count query if Page Query result page size is 1.
+- [~~DATAJDBC-629~~](https://jira.spring.io/browse/DATAJDBC-629) - Implement CrudRepository.delete(Iterable<ID> ids).
 
 ### Spring Data R2DBC - 1.3
 
