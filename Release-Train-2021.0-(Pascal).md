@@ -46,6 +46,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
+- [~~DATACMNS-800~~](https://jira.spring.io/browse/DATACMNS-800) - Add `deleteAllById(Iterable<ID> ids)` to `CrudRepository` and `ReactiveCrudRepository`.
+
 ### Spring Data JPA - 2.5
 
 #### M1
@@ -53,6 +55,9 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data MongoDB - 3.2
 
 #### M1
+
+- [~~DATAMONGO-2659~~](https://jira.spring.io/browse/DATAMONGO-2659) - Allow disk use on `Query`.
+- [~~DATAMONGO-2663~~](https://jira.spring.io/browse/DATAMONGO-2663) - Document Spring Data to MongoDB compatibility.
 
 ### Spring Data Neo4j - 6.1
 
@@ -69,6 +74,10 @@ This page contains a list of the most significant features and bugfixes implemen
 ### Spring Data for Apache Cassandra - 3.2
 
 #### M1
+
+- [~~DATACASS-510~~](https://jira.spring.io/browse/DATACASS-510) - Use Prepared Statements for `CassandraTemplate` and repository queries.
+- [~~DATACASS-798~~](https://jira.spring.io/browse/DATACASS-798) - Introduce `CassandraDriverOptionsConfigurer` and allow specifying a configuration file.
+- [~~DATACASS-832~~](https://jira.spring.io/browse/DATACASS-832) - Use index-based parameter binding.
 
 ### Spring Data for Apache Geode - 2.5
 
