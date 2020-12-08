@@ -69,6 +69,12 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
+- [~~DATAES-975~~](https://jira.spring.io/browse/DATAES-975) - Upgrade to Elasticsearch 7.10.0.
+- [~~DATAES-978~~](https://jira.spring.io/browse/DATAES-978) - Accept DateFormat.none for a date property to enable custom Converters.
+- [~~DATAES-882~~](https://jira.spring.io/browse/DATAES-882) - Add ability to set max connections for the underlying HttpClient.
+- [~~DATAES-362~~](https://jira.spring.io/browse/DATAES-362) - Add support for composable meta annotations.
+- [~~DATAES-588~~](https://jira.spring.io/browse/DATAES-588) - Add support for custom callbacks in High Level/Low Level REST Client builder.
+
 ### Spring Data Couchbase - 4.2
 
 #### M1
