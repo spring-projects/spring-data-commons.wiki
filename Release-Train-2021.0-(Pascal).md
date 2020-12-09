@@ -75,6 +75,10 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAES-362~~](https://jira.spring.io/browse/DATAES-362) - Add support for composable meta annotations.
 - [~~DATAES-588~~](https://jira.spring.io/browse/DATAES-588) - Add support for custom callbacks in High Level/Low Level REST Client builder.
 
+#### M2
+
+- [~~DATAES-946~~](https://jira.spring.io/browse/DATAES-946) - Support 'wildcard' field type.
+
 ### Spring Data Couchbase - 4.2
 
 #### M1
