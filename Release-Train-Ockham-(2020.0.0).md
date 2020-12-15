@@ -16,6 +16,14 @@ This page contains a list of the most significant features and bugfixes implemen
 - Upgrade to Redis 6.0.
 - De-lombok production code.
 
+### Summarizing blog posts
+
+- [What's new in Spring Data MongoDB 3.1?](https://spring.io/blog/2020/11/13/spring-data-2020-0-new-and-noteworthy-in-spring-data-mongodb-3-1)
+- [What's new in Spring Data R2DBC 1.2?](https://spring.io/blog/2020/11/18/spring-data-2020-0-new-and-noteworthy-in-spring-data-r2dbc-1-2)
+- [What's new in Spring Data Neo4j 6.0?](https://spring.io/blog/2020/11/20/spring-data-2020-0-new-and-noteworthy-in-spring-data-neo4j-6-0)
+- [What's new in Spring Data Elasticsearch 4.1?](https://spring.io/blog/2020/11/24/spring-data-2020-0-new-and-noteworthy-in-spring-data-elasticsearch-4-1)
+- [What's new in Spring Data for Apache Cassandra 3.1?](https://spring.io/blog/2020/11/26/spring-data-2020-0-new-and-noteworthy-in-spring-data-for-apache-cassandra-3-1)
+
 ### Participating modules
 1. [Spring Data Build 2.4](#spring-data-build---24)
 2. [Spring Data Commons 2.4](#spring-data-commons---24)
@@ -63,7 +71,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### M1
 
-### Spring Data MongoDB - 3.1
+### Spring Data MongoDB - 3.1 
+
+- [New & Noteworthy blog post](https://spring.io/blog/2020/11/13/spring-data-2020-0-new-and-noteworthy-in-spring-data-mongodb-3-1)
 
 #### M1
 
@@ -84,6 +94,8 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Neo4j - 6.0
 
+- [New & Noteworthy blog post](https://spring.io/blog/2020/11/20/spring-data-2020-0-new-and-noteworthy-in-spring-data-neo4j-6-0)
+
 #### M1
 
 ### Spring Data for Apache Solr - 4.2
@@ -91,6 +103,8 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 ### Spring Data Elasticsearch - 4.1
+
+- [New & Noteworthy blog post](https://spring.io/blog/2020/11/24/spring-data-2020-0-new-and-noteworthy-in-spring-data-elasticsearch-4-1)
 
 #### M1
 
@@ -109,6 +123,8 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 ### Spring Data for Apache Cassandra - 3.1
+
+- [New & noteworthy blog post](https://spring.io/blog/2020/11/26/spring-data-2020-0-new-and-noteworthy-in-spring-data-for-apache-cassandra-3-1)
 
 #### M2
 
@@ -167,7 +183,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data R2DBC - 1.2
 
-#### M1
+- [New & noteworthy blog post](https://spring.io/blog/2020/11/18/spring-data-2020-0-new-and-noteworthy-in-spring-data-r2dbc-1-2)
 
 #### M2
 
