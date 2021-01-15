@@ -80,6 +80,10 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~DATAES-946~~](https://jira.spring.io/browse/DATAES-946) - Support 'wildcard' field type.
 - [~~#1638~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1638) - Upgrade to Elasticsearch 7.10.1.
 
+#### M3
+
+- [~~#1565~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1565) - Use FieldNamingStrategy for property name matching. 
+
 ### Spring Data Couchbase - 4.2
 
 #### M1
