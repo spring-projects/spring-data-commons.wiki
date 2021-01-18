@@ -84,6 +84,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 - [~~#1565~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1565) - Use FieldNamingStrategy for property name matching. 
 - [~~#1649~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1649) - Upgrade to Elasticsearch 7.10.2.
+- [~~#1218~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1218) - Add routing parameter to ElasticsearchOperations.
 
 ### Spring Data Couchbase - 4.2
 
