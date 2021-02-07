@@ -87,6 +87,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~#1218~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1218) - Add routing parameter to ElasticsearchOperations.
 - [~~#1446~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1446) - Implement update by query.
 - [~~#725~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/725) - Add query explain support.
+- [~~#1156~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1156) - Add @CountQuery annotation.
 
 ### Spring Data Couchbase - 4.2
 
