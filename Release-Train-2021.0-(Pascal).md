@@ -3,7 +3,7 @@ This page contains a list of the most significant features and bugfixes implemen
 * M1 - Dec 9, 2020
 * M2 - Jan 13, 2021
 * M3 - Feb 17, 2021
-* RC1 - Mar 10, 2021
+* RC1 - Mar 17, 2021
 * RC2 - Mar 31, 2021
 * GA - Mid-April, 2021
 
