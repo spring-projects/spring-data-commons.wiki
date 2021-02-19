@@ -10,7 +10,6 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Core themes
 
-- Extend `Querydsl` and `QueryByExample` executors by delete and to return `Slice` in addition to `Page`.
 - Introduce `deleteAllById` for `CrudRepository` and `ReactiveCrudRepository`.
 - Leverage Spring Core JFR (Java Flight Recorder) metrics
 - QueryByExample for R2DBC.
