@@ -89,7 +89,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~#1156~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1156) - Add @CountQuery annotation.
 - [~~#1143~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1143) - Support for search_after.
 
-#### RC1
+#### M5
 
 - [~~#1687~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1687) - Upgrade to Elasticsearch 7.11.1.
 
