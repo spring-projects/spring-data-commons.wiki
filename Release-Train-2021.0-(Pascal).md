@@ -1,4 +1,4 @@
-This page contains a list of the most significant features and bugfixes implemented in the Spring Data `2021.0` (Codename: [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language))) release train that will *not* be back-ported into [`2020.0`](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ockham-%282020.0.0%29) service releases. 
+This page contains a list of the most significant features and bugfixes implemented in the Spring Data `2021.0` (Codename: [Pascal](https://en.wikipedia.org/wiki/Blaise_Pascal)) release train that will *not* be back-ported into [`2020.0`](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ockham-%282020.0.0%29) service releases. 
 
 * M1 - Dec 9, 2020
 * M2 - Jan 13, 2021
