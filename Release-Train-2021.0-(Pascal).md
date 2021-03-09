@@ -18,6 +18,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - Cassandra prepared statements.
 - Repository projections & function execution for Apache Geode.
 - Remove Spring Data Solr from release train.
+- Support for [jMolecules](https://github.com/xmolecules/jmolecules).
 
 ### Participating modules
 1. [Spring Data Build 2.5](#spring-data-build---25)
@@ -46,6 +47,10 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M1
 
 - [~~DATACMNS-800~~](https://jira.spring.io/browse/DATACMNS-800) - Add `deleteAllById(Iterable<ID> ids)` to `CrudRepository` and `ReactiveCrudRepository`.
+
+#### M5
+
+- [~~#2315~~](https://github.com/spring-projects/spring-data-commons/issues/2315) - Support for [jMolecules](https://github.com/xmolecules/jmolecules)' `Association` type.
 
 ### Spring Data JPA - 2.5
 
@@ -121,7 +126,9 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data REST - 3.5
 
-#### M1
+#### M5
+
+- [~~#1982~~](https://github.com/spring-projects/spring-data-rest/issues/1982) - Support for [jMolecules](https://github.com/xmolecules/jmolecules)' `Identifier` type.
 
 ### Spring Data LDAP - 2.5
 
