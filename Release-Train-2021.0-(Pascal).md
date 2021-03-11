@@ -99,6 +99,7 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~#1687~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1687) - Upgrade to Elasticsearch 7.11.1.
 - [~~#1700~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1700) - Add support for dense_vector type.
 - [~~#1718~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1718) - Create index with mapping in one step.
+- [~~#1514~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1514) - Add `matched_queries` field in SearchHit.
 
 ### Spring Data Couchbase - 4.2
 
