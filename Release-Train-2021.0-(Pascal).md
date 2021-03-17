@@ -151,8 +151,6 @@ This page contains a list of the most significant features and bugfixes implemen
 #### M5
 
 - [~~#532~~](https://github.com/spring-projects/spring-data-r2dbc/issues/532) - Add support for Query by Example.
-- [~~#532~~](https://github.com/spring-projects/spring-data-r2dbc/issues/532) - Add support for Query by Example.
-
 
 ### Spring Data Envers - 2.5
 
