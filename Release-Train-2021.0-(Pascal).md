@@ -102,6 +102,10 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~#1514~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1514) - Add `matched_queries` field in SearchHit.
 - [~~#1725~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1725) - Add support for SearchTemplate for reactive client.
 
+#### RC1
+
+- [~~#1727~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1727) - Allow multiple date formats for date fields. 
+
 ### Spring Data Couchbase - 4.2
 
 #### M1
