@@ -120,7 +120,10 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data Redis - 2.5
 
-#### M1
+#### M5
+
+- [~~#1794~~](https://github.com/spring-projects/spring-data-redis/pull/1794) - Support `ZADD` Flags `NX`, `XX`, `GT` & `LT`.
+- [~~#1977~~](https://github.com/spring-projects/spring-data-redis/pull/1977) - Add support to Redis Streams using Jedis Client.
 
 ### Spring Data KeyValue - 2.5
 
@@ -145,7 +148,11 @@ This page contains a list of the most significant features and bugfixes implemen
 
 ### Spring Data R2DBC - 1.3
 
-#### M1
+#### M5
+
+- [~~#532~~](https://github.com/spring-projects/spring-data-r2dbc/issues/532) - Add support for Query by Example.
+- [~~#532~~](https://github.com/spring-projects/spring-data-r2dbc/issues/532) - Add support for Query by Example.
+
 
 ### Spring Data Envers - 2.5
 
