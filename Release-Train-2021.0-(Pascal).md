@@ -105,6 +105,7 @@ This page contains a list of the most significant features and bugfixes implemen
 #### RC1
 
 - [~~#1727~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1727) - Allow multiple date formats for date fields. 
+- [~~#1719~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1719) - Configure index settings with @Setting annotation. 
 
 ### Spring Data Couchbase - 4.2
 
