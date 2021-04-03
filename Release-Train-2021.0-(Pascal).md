@@ -108,6 +108,9 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~#1719~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1719) - Configure index settings with @Setting annotation. 
 - [~~#1741~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1741) - Upgrade to Elasticsearch 7.12.0. 
 
+#### GA
+- [~~#1753~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1753) - CriteriaQuery must support nested queries. 
+
 ### Spring Data Couchbase - 4.2
 
 #### M1
