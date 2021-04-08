@@ -134,6 +134,10 @@ This page contains a list of the most significant features and bugfixes implemen
 - [~~#1794~~](https://github.com/spring-projects/spring-data-redis/pull/1794) - Support `ZADD` Flags `NX`, `XX`, `GT` & `LT`.
 - [~~#1977~~](https://github.com/spring-projects/spring-data-redis/pull/1977) - Add support to Redis Streams using Jedis Client.
 
+#### RC1
+
+- [~~#1560~~](https://github.com/spring-projects/spring-data-redis/issues/1560) - Provide TLS support for Sentinel clients in Jedis driver.
+
 ### Spring Data KeyValue - 2.5
 
 #### M1
