@@ -110,6 +110,7 @@ This page contains a list of the most significant features and bugfixes implemen
 
 #### GA
 - [~~#1753~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1753) - CriteriaQuery must support nested queries. 
+- [~~#1390~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1390) - Introduce cluster operations. 
 
 ### Spring Data Couchbase - 4.2
 
