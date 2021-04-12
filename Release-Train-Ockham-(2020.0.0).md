@@ -5,8 +5,8 @@ This page contains a list of the most significant features and bugfixes implemen
 * RC1 - Sept 16, 2020
 * RC2 - Oct 14, 2020
 * GA - Oct 28, 2020
-* OSS Support until: Oct 2021
-* End of Life: July 2022
+* OSS Support until: November 2021
+* End of Life: August 2022
 
 ### Core themes
 
