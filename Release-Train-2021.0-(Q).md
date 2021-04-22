@@ -1,0 +1,96 @@
+This page contains a list of the most significant features and bug fixes implemented in the Spring Data `2021.1` release train that will *not* be back-ported into [`2021.0`](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.0-%28Pascal%29) service releases. 
+
+* M1 - Jul 16, 2020
+* M2 - Aug 13, 2021
+* M3 - Sept 17, 2021
+* RC1 - Oct 15, 2021
+* GA - Nov 12, 2021
+
+
+### Core themes
+
+- MongoDB `@DocumentReference`
+- Redis 6.2 support
+
+
+### Participating modules
+1. [Spring Data Build 2.6](#spring-data-build---26)
+2. [Spring Data Commons 2.6](#spring-data-commons---26)
+3. [Spring Data JPA 2.6](#spring-data-jpa---26)
+4. [Spring Data MongoDB 3.3](#spring-data-mongodb---33)
+5. [Spring Data Neo4j 6.2](#spring-data-neo4j---62)
+6. [Spring Data Elasticsearch 4.3](#spring-data-elasticsearch---43)
+7. [Spring Data Couchbase 4.3](#spring-data-couchbase---43)
+8. [Spring Data for Apache Cassandra 3.3](#spring-data-for-apache-cassandra---33)
+9. [Spring Data for Apache Geode 2.6](#spring-data-for-apache-geode---26)
+10. [Spring Data Redis 2.6](#spring-data-redis---26)
+11. [Spring Data REST 3.6](#spring-data-rest---36)
+12. [Spring Data KeyValue 2.6](#spring-data-keyvalue---26)
+13. [Spring Data LDAP 2.6](#spring-data-ldap---26)
+14. [Spring Data JDBC 2.3](#spring-data-jdbc---23)
+15. [Spring Data R2DBC 1.4](#spring-data-r2dbc---14)
+16. [Spring Data Envers 2.6](#spring-data-envers---26)
+
+### Spring Data Build - 2.6
+
+#### M1
+
+### Spring Data Commons - 2.6
+
+#### M1
+
+### Spring Data JPA - 2.6
+
+#### M1
+
+### Spring Data MongoDB - 3.3
+
+#### M1
+
+### Spring Data Neo4j - 6.2
+
+#### M1
+
+### Spring Data Elasticsearch - 4.3
+
+#### M1
+
+### Spring Data Couchbase - 4.3
+
+#### M1
+
+### Spring Data for Apache Cassandra - 3.3
+
+#### M1
+
+### Spring Data for Apache Geode - 2.6
+
+#### M1
+
+### Spring Data Redis - 2.6
+
+#### M1
+
+### Spring Data KeyValue - 2.6
+
+#### M1
+
+### Spring Data REST - 3.6
+
+#### M1
+
+### Spring Data LDAP - 2.6
+
+#### M1
+
+### Spring Data JDBC - 2.3
+
+#### M1
+
+### Spring Data R2DBC - 1.4
+
+#### M1
+
+### Spring Data Envers - 2.6
+
+#### M1
