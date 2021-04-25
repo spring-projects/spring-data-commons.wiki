@@ -55,6 +55,8 @@ This page contains a list of the most significant features and bug fixes impleme
 
 #### M1
 
+- [~~#1454~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1454) - Allow disabling TypeHints. 
+
 ### Spring Data Couchbase - 4.3
 
 #### M1
