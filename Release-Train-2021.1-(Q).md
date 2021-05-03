@@ -59,6 +59,7 @@ This page contains a list of the most significant features and bug fixes impleme
 - [~~#1454~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1454) - Allow disabling TypeHints. 
 - [~~#1787~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1787) - Search with MoreLikeThisQuery should use Pageable. 
 - [~~#1792~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1792) - Upgrade to Elasticsearch 7.12.1. 
+- [~~#1800~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1800) - Improve handling of immutable classes. 
 
 ### Spring Data Couchbase - 4.3
 
