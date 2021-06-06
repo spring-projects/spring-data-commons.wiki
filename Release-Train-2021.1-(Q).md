@@ -63,6 +63,7 @@ This page contains a list of the most significant features and bug fixes impleme
 - [~~#1255~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1255) - Add pipeline aggregations to NativeSearchQuery. 
 - [~~#1816~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1816) -  Allow runtime_fields to be defined in the index mapping. 
 - [~~#1831~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1831) -   Upgrade to Elasticsearch 7.13.0. 
+- [~~#1839~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1839) -   Upgrade to Elasticsearch 7.13.1. 
 
 ### Spring Data Couchbase - 4.3
 
