@@ -1,6 +1,6 @@
 This page contains a list of the most significant features and bug fixes implemented in the Spring Data `2021.1` release train that will *not* be back-ported into [`2021.0`](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.0-%28Pascal%29) service releases. 
 
-* M1 - Jul 16, 2020
+* M1 - Jul 16, 2021
 * M2 - Aug 13, 2021
 * M3 - Sept 17, 2021
 * RC1 - Oct 15, 2021
