@@ -9,6 +9,7 @@ This page contains a list of the most significant features and bug fixes impleme
 
 ### Core themes
 
+- Upgrade to Querydsl 5.0
 - MongoDB `@DocumentReference`
 - Redis 6.2 support
 
