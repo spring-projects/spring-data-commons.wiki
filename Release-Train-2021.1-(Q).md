@@ -12,6 +12,7 @@ This page contains a list of the most significant features and bug fixes impleme
 - Upgrade to Querydsl 5.0
 - MongoDB `@DocumentReference`
 - Redis 6.2 support
+- MongoDB 5.0 Time Series support
 
 
 ### Participating modules
