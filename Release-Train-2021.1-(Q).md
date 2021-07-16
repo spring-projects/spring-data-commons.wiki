@@ -37,21 +37,33 @@ This page contains a list of the most significant features and bug fixes impleme
 
 #### M1
 
+#### M2
+
 ### Spring Data Commons - 2.6
 
 #### M1
+
+#### M2
 
 ### Spring Data JPA - 2.6
 
 #### M1
 
+#### M2
+
+- [~~#1959~~](https://github.com/spring-projects/spring-data-jpa/issues/1959) - `REF_CURSOR` support for stored procedures.
+
 ### Spring Data MongoDB - 3.3
 
 #### M1
 
+#### M2
+
 ### Spring Data Neo4j - 6.2
 
 #### M1
+
+#### M2
 
 ### Spring Data Elasticsearch - 4.3
 
@@ -69,42 +81,69 @@ This page contains a list of the most significant features and bug fixes impleme
 - [~~#1862~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1862) -   Add native support for range field types by using a range object.
 - [~~#1864~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1864) -   Upgrade to Elasticsearch 7.13.3. 
 
+#### M2
+
 ### Spring Data Couchbase - 4.3
 
 #### M1
+
+#### M2
 
 ### Spring Data for Apache Cassandra - 3.3
 
 #### M1
 
+#### M2
+
 ### Spring Data for Apache Geode - 2.6
 
 #### M1
+
+#### M2
 
 ### Spring Data Redis - 2.6
 
 #### M1
 
+#### M2
+
 ### Spring Data KeyValue - 2.6
 
 #### M1
+
+#### M2
 
 ### Spring Data REST - 3.6
 
 #### M1
 
+#### M2
+
 ### Spring Data LDAP - 2.6
 
 #### M1
+
+#### M2
 
 ### Spring Data JDBC - 2.3
 
 #### M1
 
+- [~~#578~~](https://github.com/spring-projects/spring-data-jdbc/issues/578) - Support for streaming large result sets.
+- [~~#974~~](https://github.com/spring-projects/spring-data-jdbc/issues/974) - Better support for `java.time` types.
+- [~~#935~~](https://github.com/spring-projects/spring-data-jdbc/issues/935) - Dialects register database dependent custom conversions.
+- [~~#987~~](https://github.com/spring-projects/spring-data-jdbc/issues/987) - Support for `AggregateReference` in query derivation.
+
+#### M2
+
 ### Spring Data R2DBC - 1.4
 
 #### M1
 
+#### M2
+
 ### Spring Data Envers - 2.6
 
 #### M1
+
+#### M2
