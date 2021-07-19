@@ -49,9 +49,9 @@ This page contains a list of the most significant features and bug fixes impleme
 
 #### M1
 
-#### M2
-
 - [~~#1959~~](https://github.com/spring-projects/spring-data-jpa/issues/1959) - `REF_CURSOR` support for stored procedures.
+
+#### M2
 
 ### Spring Data MongoDB - 3.3
 
