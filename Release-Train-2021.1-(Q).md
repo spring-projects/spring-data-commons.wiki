@@ -136,6 +136,8 @@ This page contains a list of the most significant features and bug fixes impleme
 
 #### M2
 
+- [~~#920~~](https://github.com/spring-projects/spring-data-jdbc/issues/987) - The Postgres dialect now consideres `PGobject` a simple type.
+
 ### Spring Data R2DBC - 1.4
 
 #### M1
