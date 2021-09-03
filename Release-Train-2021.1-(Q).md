@@ -83,6 +83,9 @@ This page contains a list of the most significant features and bug fixes impleme
 
 #### M2
 
+#### M3
+- [~~#1917~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1917) -   Fix @Query method implementation for unpaged queries. 
+
 ### Spring Data Couchbase - 4.3
 
 #### M1
