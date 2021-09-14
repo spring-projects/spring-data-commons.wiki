@@ -86,6 +86,7 @@ This page contains a list of the most significant features and bug fixes impleme
 #### M3
 - [~~#1917~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1917) -   Fix @Query method implementation for unpaged queries. 
 - [~~#1926~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1926) -   Change mapping of connectionRequestTimeout to ConnPool leaseTimeout. 
+- [~~#1892~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1892) -   Upgrade to Elasticsearch 7.14. 
 
 ### Spring Data Couchbase - 4.3
 
