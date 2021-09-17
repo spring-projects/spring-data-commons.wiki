@@ -57,7 +57,24 @@ This page contains a list of the most significant features and bug fixes impleme
 
 #### M1
 
+See: [3.3.0-M1 Release Notes](https://github.com/spring-projects/spring-data-mongodb/releases/tag/3.3.0-M1)
+
+- Add support for creating time series collection. [#3731](https://github.com/spring-projects/spring-data-mongodb/issues/3731)
+- Add support for flexible document references. [#3602](https://github.com/spring-projects/spring-data-mongodb/issues/3602)
+- Add support for Wildcard Indexes [#3225](https://github.com/spring-projects/spring-data-mongodb/issues/3225)
+
 #### M2
+
+See: [3.3.0-M2 Release Notes](https://github.com/spring-projects/spring-data-mongodb/releases/tag/3.3.0-M2)
+
+#### M3
+
+See: [3.3.0-M3 Release Notes](https://github.com/spring-projects/spring-data-mongodb/releases/tag/3.3.0-M3)
+
+- Add configuration support for MongoDB ServerApiVersion [#3820](https://github.com/spring-projects/spring-data-mongodb/issues/3820)
+- Add support for deriving json schema for encrypted properties. [#3800](https://github.com/spring-projects/spring-data-mongodb/issues/3800)
+
+### RC1
 
 ### Spring Data Neo4j - 6.2
 
@@ -110,7 +127,20 @@ This page contains a list of the most significant features and bug fixes impleme
 
 #### M1
 
+See: [2.6.0-M1 Release Notes](https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M1)
+
+- Redis 6.2 Command support
+- Redis Cache writer clean performance optimization  [#1721](https://github.com/spring-projects/spring-data-redis/issues/1721)
+
 #### M2
+
+See: [2.6.0-M2 Release Notes](https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M2)
+
+#### M3
+
+See: [2.6.0-M3 Release Notes](https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M3)
+
+- Enable ReactiveRedisTemplate for multi-tenancy usage [#2145](https://github.com/spring-projects/spring-data-redis/issues/2145)
 
 ### Spring Data KeyValue - 2.6
 
