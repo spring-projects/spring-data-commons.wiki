@@ -105,6 +105,9 @@ See: [3.3.0-M3 Release Notes](https://github.com/spring-projects/spring-data-mon
 - [~~#1926~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1926) -   Change mapping of connectionRequestTimeout to ConnPool leaseTimeout. 
 - [~~#1892~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1892) -   Upgrade to Elasticsearch 7.14. 
 
+#### RC1
+- [~~#1938~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1938) -   Add @QueryAnnotation meta annotation to @Query. 
+
 ### Spring Data Couchbase - 4.3
 
 #### M1
