@@ -107,6 +107,7 @@ See: [3.3.0-M3 Release Notes](https://github.com/spring-projects/spring-data-mon
 
 #### RC1
 - [~~#1938~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1938) -   Add @QueryAnnotation meta annotation to @Query. 
+- [~~#1941~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1941) -   Upgrade to Elasticsearch 7.15.0. 
 
 ### Spring Data Couchbase - 4.3
 
