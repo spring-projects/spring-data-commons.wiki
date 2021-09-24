@@ -1,4 +1,4 @@
-This page contains a list of the most significant features and bug fixes implemented in the Spring Data Tesla (`2022.1`) release train that will *not* be back-ported into [`2021.1`](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.1-%28Q%29) service releases. 
+This page contains a list of the most significant features and bug fixes implemented in the Spring Data Turing (`2022.1`) release train that will *not* be back-ported into [`2021.1`](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.1-%28Q%29) service releases. 
 
 * M1 - Jul 16, 2021
 * M2 - tbd.
