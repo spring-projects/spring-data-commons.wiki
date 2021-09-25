@@ -92,22 +92,23 @@ See: [3.3.0-M3 Release Notes](https://github.com/spring-projects/spring-data-mon
 - [~~#1792~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1792) - Upgrade to Elasticsearch 7.12.1. 
 - [~~#1800~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1800) - Improve handling of immutable classes. 
 - [~~#1255~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1255) - Add pipeline aggregations to NativeSearchQuery. 
-- [~~#1816~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1816) -  Allow runtime_fields to be defined in the index mapping. 
-- [~~#1831~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1831) -   Upgrade to Elasticsearch 7.13.0. 
-- [~~#1839~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1839) -   Upgrade to Elasticsearch 7.13.1. 
-- [~~#1862~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1862) -   Add native support for range field types by using a range object.
-- [~~#1864~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1864) -   Upgrade to Elasticsearch 7.13.3. 
+- [~~#1816~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1816) - Allow runtime_fields to be defined in the index mapping. 
+- [~~#1831~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1831) - Upgrade to Elasticsearch 7.13.0. 
+- [~~#1839~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1839) - Upgrade to Elasticsearch 7.13.1. 
+- [~~#1862~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1862) - Add native support for range field types by using a range object.
+- [~~#1864~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1864) - Upgrade to Elasticsearch 7.13.3. 
 
 #### M2
 
 #### M3
-- [~~#1917~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1917) -   Fix @Query method implementation for unpaged queries. 
-- [~~#1926~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1926) -   Change mapping of connectionRequestTimeout to ConnPool leaseTimeout. 
-- [~~#1892~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1892) -   Upgrade to Elasticsearch 7.14. 
+- [~~#1917~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1917) - Fix @Query method implementation for unpaged queries. 
+- [~~#1926~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1926) - Change mapping of connectionRequestTimeout to ConnPool leaseTimeout. 
+- [~~#1892~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1892) - Upgrade to Elasticsearch 7.14. 
 
 #### RC1
-- [~~#1938~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1938) -   Add @QueryAnnotation meta annotation to @Query. 
-- [~~#1941~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1941) -   Upgrade to Elasticsearch 7.15.0. 
+- [~~#1938~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1938) - Add @QueryAnnotation meta annotation to @Query. 
+- [~~#1941~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1941) - Upgrade to Elasticsearch 7.15.0. 
+- [~~#1909~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1909) - Add repository search for nullable or empty properties.. 
 
 ### Spring Data Couchbase - 4.3
 
