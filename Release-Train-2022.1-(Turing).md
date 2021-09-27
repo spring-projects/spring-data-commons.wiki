@@ -13,6 +13,7 @@ This page contains a list of the most significant features and bug fixes impleme
 - Upgrade to Spring Framework 6.0
 - Java 17 baseline
 - Migrate to Jakarta EE 9
+- Drop support for RxJava 1 and 2
 - Merge Spring Data Envers into Spring Data JPA module
 - Merge Spring Data R2DBC into Spring Data Relational module
 
