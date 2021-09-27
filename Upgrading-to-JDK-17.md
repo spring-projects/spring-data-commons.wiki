@@ -3,6 +3,8 @@ This page describes the experience of the Spring Data team while upgrading the p
 ## Related issues
 
 * [Main issue (Upgrade to Java 17)](https://github.com/spring-projects/spring-data-commons/issues/2465)
+* [Drop RxJava 1 and 2 support](https://github.com/spring-projects/spring-data-commons/issues/2469)
+* [Migrate to Jakarta EE 9](https://github.com/spring-projects/spring-data-commons/issues/2464)
 
 ## Easy to miss
 
