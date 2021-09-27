@@ -3,3 +3,11 @@ This page describes the experience of the Spring Data team while upgrading the p
 ## Related issues
 
 * [Main issue (Upgrade to Java 17)](https://github.com/spring-projects/spring-data-commons/issues/2465)
+
+## Easy to miss
+
+* Jakarta EE 9 Migration: `javax.enterprise.inject.spi.Extension` service loader metadata must be renamed to `jakarta.enterprise.inject.spi.Extension`.
+
+## Learnings
+
+* Several dependencies (EJB API, Transaction API, Interceptor API) could be safely removed without breaking anything.
