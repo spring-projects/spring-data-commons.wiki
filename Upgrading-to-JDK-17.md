@@ -13,3 +13,4 @@ This page describes the experience of the Spring Data team while upgrading the p
 ## Learnings
 
 * Several dependencies (EJB API, Transaction API, Interceptor API) could be safely removed without breaking anything.
+* Newer `javadoc` requires presence of compiled code (https://github.com/spring-projects/spring-data-build/issues/1546) otherwise it fails with `not found` errors.
