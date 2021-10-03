@@ -109,6 +109,7 @@ See: [3.3.0-M3 Release Notes](https://github.com/spring-projects/spring-data-mon
 - [~~#1938~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1938) - Add @QueryAnnotation meta annotation to @Query. 
 - [~~#1941~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1941) - Upgrade to Elasticsearch 7.15.0. 
 - [~~#1909~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1909) - Add repository search for nullable or empty properties.. 
+- [~~#1950~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1950) - AbstractElasticsearchTemplate.searchForStream use Query scrolltime. 
 
 ### Spring Data Couchbase - 4.3
 
