@@ -111,6 +111,7 @@ See: [3.3.0-M3 Release Notes](https://github.com/spring-projects/spring-data-mon
 - [~~#1909~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1909) - Add repository search for nullable or empty properties.. 
 - [~~#1950~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1950) - AbstractElasticsearchTemplate.searchForStream use Query scrolltime. 
 - [~~#1945~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1945) - Enable custom converters for single fields . 
+- [~~#1911~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1911) - Supply a custom Sort.Order providing Elasticsearch specific parameters. 
 
 ### Spring Data Couchbase - 4.3
 
