@@ -117,6 +117,7 @@ See: [3.3.0-M3 Release Notes](https://github.com/spring-projects/spring-data-mon
 #### GA
 - [~~#1971~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1971) - Add possibility to define runtime fields in a search request.
 - [~~#1974~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1974) - Query setScrollTime not working on reactive search.
+- [~~#1978~~](https://github.com/spring-projects/spring-data-elasticsearch/issues/1978) - Set RefreshPolicy parameter to the ElasticRestTemplate copy.
 
 ### Spring Data Couchbase - 4.3
 
