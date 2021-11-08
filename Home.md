@@ -14,3 +14,7 @@ See the following release notes for upgrade instructions and new and noteworthy 
 
 * [[Release Train 2021.1 (Q, preview)|Release-Train-2021.1-(Q)]]
 * [[Release Train 2021.0 (Pascal)|Release-Train-2021.0-(Pascal)]]
+
+## Useful Links
+
+* [[Upgrading to Java 17|Upgrading-to-JDK-17]]
