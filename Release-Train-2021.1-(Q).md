@@ -10,9 +10,17 @@ This page contains a list of the most significant features and bug fixes impleme
 ### Core themes
 
 - Upgrade to Querydsl 5.0
+- Improved jMolecules’ `@Identity` ID annotation support
+- Deprecated RxJava 2 support in preparation for removal
+- Fluent Query API for Querydsl and Query-by-Example
 - MongoDB `@DocumentReference`
+- MongoDB schema derivation for encrypted fields
 - Redis 6.2 support
+- Support for streaming large result sets in Spring Data JDBC
+- Spring Data JDBC SQL Builder refinements around conditions, `JOIN`s and `SELECT` projections
 - MongoDB 5.0 Time Series support
+- Support for cyclic mapping in Neo4j projections
+- Support for Querydsl in Neo4j
 
 
 ### Participating modules
