@@ -2,9 +2,9 @@
 
 https://github.com/spring-projects/spring-data-commons/wiki/[**Home**]
 
-link:Feature-matrix[Feature Matrix]
+link:Feature-matrix[**Feature Matrix**]
 
-link:Release-Trains[Release Trains]
+link:Release-Trains[**Release Trains**]
 
 ## Release Notes
 
@@ -14,6 +14,6 @@ link:Release-Train-2021.0-(Pascal)[**2021.0 (Pascal)**]
 
 ## Development Process
 
-link:Developer-guide[Developer Guide]
+link:Developer-guide[**Developer Guide**]
 
-https://github.com/spring-projects/spring-data-build/wiki[Build Status]
+https://github.com/spring-projects/spring-data-build/wiki[**Build Status**]
