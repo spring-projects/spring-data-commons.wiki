@@ -1,0 +1,288 @@
+
+== Release Dates
+
+* M1 - Jul 16, 2021
+* M2 - Aug 13, 2021
+* M3 - Sept 17, 2021
+* RC1 - Oct 14, 2021
+* GA - Nov 12, 2021
+
+== Core themes
+
+* Upgrade to Querydsl 5.0
+* Improved jMolecules`' `@Identity` ID annotation support
+* Deprecated RxJava 2 support in preparation for removal
+* Fluent Query API for Querydsl and Query-by-Example
+* MongoDB `@DocumentReference`
+* MongoDB schema derivation for encrypted fields
+* Redis 6.2 support
+* Support for streaming large result sets in Spring Data JDBC
+* Spring Data JDBC SQL Builder refinements around conditions, ``JOIN``s and `SELECT` projections
+* MongoDB 5.0 Time Series support
+* Support for cyclic mapping in Neo4j projections
+* Support for Querydsl in Neo4j
+
+== Upgrading from Spring Data 2021.0
+
+== New and Noteworthy
+
+. <<build>>
+. <<commons>>
+. <<jpa>>
+. <<mongodb>>
+. <<neo4j>>
+. <<elasticsearch>>
+. <<couchbase>>
+. <<cassandra>>
+. <<geode>>
+. <<redis>>
+. <<rest>>
+. <<keyvalue>>
+. <<ldap>>
+. <<jdbc>>
+. <<r2dbc>>
+. <<envers>>
+
+[[build]]
+=== Spring Data Build - 2.6
+
+[[commons]]
+=== Spring Data Commons - 2.6
+
+==== Support jMolecules' `@Identity` Annotation for Identifiers
+
+Domain models can now use jMolecules' `@Identity` annotation to denote the identifier property of an aggregate root to improve developer experience when using jMolecules.
+
+==== Fluent Query API for Querydsl and Query-by-Example
+
+`QuerydslPredicateExecutor`, `QueryByExampleExecutor` and their reactive variants now define with `findBy(…)` a query method that allows fluent definition of queries. The fluent API allows customization of projections, sort properties and various terminal methods introducing consumption of results as `Stream` and other return types. Support for the fluent API is available in all store modules that already support Querydsl or Query by Example.
+
+==== Publish Delete Events by Repository methods `deleteInBatch` and `deleteAllInBatch`
+
+Repositories that support `deleteInBatch` and `deleteAllInBatch` methods now publish `@DomainEvents` when deleting multiple aggregates using batch functionality. From Spring Data's core modules JPA is now supporting this functionality.
+
+==== Support for Smallrye Mutiny
+
+Repositories can now make use of https://smallrye.io/smallrye-mutiny/[Smallrye Mutiny] types such as `Uni` and `Multi` in repository query methods. These types serve also as markers to detect whether a repository is a reactive one.
+
+==== Deprecated RxJava 2 Support
+
+RxJava 2 support is now deprecated for removal with Spring Data 3.0. RxJava 2 is end-of-life as of February 28, 2021 and we recommend using RxJava 3 instead.
+
+==== Tickets
+
+===== M3
+
+* https://github.com/spring-projects/spring-data-commons/issues/2438[[.line-through\]###2438#] - Support jMolecules' `@Identity` as ID annotation.
+* https://github.com/spring-projects/spring-data-commons/issues/2448[[.line-through\]###2448#] - Publish delete events by repository methods `deleteInBatch` and `deleteAllInBatch` methods.
+
+===== RC1
+
+* https://github.com/spring-projects/spring-data-commons/issues/2228[[.line-through\]###2228#] - Add support for QueryDSL and Query by Example projections through a fluent API in repositories.
+* https://github.com/spring-projects/spring-data-commons/issues/2470[[.line-through\]##2470#] - Deprecate support for RxJava 2.
+* https://github.com/spring-projects/spring-data-commons/issues/2471[[.line-through\]##2471#] - Add Smallrye Mutiny support.
+
+[[jpa]]
+=== Spring Data JPA - 2.6
+
+==== M1
+
+* https://github.com/spring-projects/spring-data-jpa/issues/1959[[.line-through\]##1959#] - `REF_CURSOR` support for stored procedures.
+
+==== M2
+
+[[mongodb]]
+=== Spring Data MongoDB - 3.3
+
+==== Add support for creating Time-Series Collection 
+
+MongoDB 5.0 introduced https://docs.mongodb.com/manual/core/timeseries-collections/[Time Series collections] that are optimized to efficiently store documents over time such as measurements or events. Those collections need to be created as such before inserting any data. Collections can be created by either running the `createCollection` command, defining time series collection options or extracting options from a `@TimeSeries` annotation used on domain classes.
+
+[code,java]
+----
+@TimeSeries(collection = "weather", timeField = "timestamp")
+public class Measurement {
+    String id;
+    Instant timestamp;
+    // ...
+}
+----
+
+See the https://docs.spring.io/spring-data/mongodb/docs/3.3.0-RC1/reference/html/#time-series[Spring Data MongoDB documentation] for further reference.
+
+==== Support for Wildcard Indexes
+
+Wildcard indexes can be created programatically or declaratively. The annotation-driven declaration style covers various use-cases such as full-document indexes or indexes for maps. Consult the
+https://docs.spring.io/spring-data/mongodb/docs/3.3.0-RC1/reference/html/#mapping-usage-indexes.wildcard-index[documentation for wildcard indexes] to learn about the details.
+
+==== Inclusion/Exclusion of `null` properties on write
+
+Properties whose values is `null` were skipped when writing a `Document` from an entity. `@Field(write=…)` can now be used to control whether to skip (default) such properties or whether to force a `null` property to be written to the `Document`.
+
+==== Schema Derivation for Encrypted Properties
+
+MongoDB's Client-Side Field-Level Encryption requires a schema map to let the driver transparently encrypt and decrypt fields of a document.To simplify the configuration. properties in the domain model can be annotated with `@Encrypted`. `MongoJsonSchemaCreator` can create the schema map for Mongo's `AutoEncryptionSettings` based on the domain model. Schema generation considers the algorithm and key identifiers. 
+
+The https://docs.spring.io/spring-data/mongodb/docs/3.3.0-RC1/reference/html/#mongo.jsonSchema.encrypted-fields[documentation on Encrypted Fields] explains the configuration in detail.
+
+==== Tickets
+
+===== M1
+
+See: https://github.com/spring-projects/spring-data-mongodb/releases/tag/3.3.0-M1[3.3.0-M1 Release Notes]
+
+* Add support for creating time series collection. https://github.com/spring-projects/spring-data-mongodb/issues/3731[#3731]
+* Add support for flexible document references. https://github.com/spring-projects/spring-data-mongodb/issues/3602[#3602]
+* Add support for Wildcard Indexes https://github.com/spring-projects/spring-data-mongodb/issues/3225[#3225]
+
+===== M2
+
+See: https://github.com/spring-projects/spring-data-mongodb/releases/tag/3.3.0-M2[3.3.0-M2 Release Notes]
+
+===== M3
+
+See: https://github.com/spring-projects/spring-data-mongodb/releases/tag/3.3.0-M3[3.3.0-M3 Release Notes]
+
+* Add configuration support for MongoDB ServerApiVersion https://github.com/spring-projects/spring-data-mongodb/issues/3820[#3820]
+* Add support for deriving json schema for encrypted properties. https://github.com/spring-projects/spring-data-mongodb/issues/3800[#3800]
+
+===== RC1
+
+
+[[neo4j]]
+=== Spring Data Neo4j - 6.2
+
+==== M1
+
+==== M2
+
+[[elasticsearch]]
+=== Spring Data Elasticsearch - 4.3
+
+==== M1
+
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1767[[.line-through\]##1767#] - DynamicMapping annotation should be applicable to any object field.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1454[[.line-through\]##1454#] - Allow disabling TypeHints.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1787[[.line-through\]##1787#] - Search with MoreLikeThisQuery should use Pageable.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1792[[.line-through\]##1792#] - Upgrade to Elasticsearch 7.12.1.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1800[[.line-through\]##1800#] - Improve handling of immutable classes.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1255[[.line-through\]##1255#] - Add pipeline aggregations to NativeSearchQuery.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1816[[.line-through\]##1816#] - Allow runtime_fields to be defined in the index mapping.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1831[[.line-through\]##1831#] - Upgrade to Elasticsearch 7.13.0.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1839[[.line-through\]##1839#] - Upgrade to Elasticsearch 7.13.1.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1862[[.line-through\]##1862#] - Add native support for range field types by using a range object.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1864[[.line-through\]##1864#] - Upgrade to Elasticsearch 7.13.3.
+
+==== M2
+
+==== M3
+
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1917[[.line-through\]##1917#] - Fix @Query method implementation for unpaged queries.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1926[[.line-through\]##1926#] - Change mapping of connectionRequestTimeout to ConnPool leaseTimeout.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1892[[.line-through\]##1892#] - Upgrade to Elasticsearch 7.14.
+
+==== RC1
+
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1938[[.line-through\]##1938#] - Add @QueryAnnotation meta annotation to @Query.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1941[[.line-through\]##1941#] - Upgrade to Elasticsearch 7.15.0.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1909[[.line-through\]##1909#] - Add repository search for nullable or empty properties..
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1950[[.line-through\]##1950#] - AbstractElasticsearchTemplate.searchForStream use Query scrolltime.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1945[[.line-through\]##1945#] - Enable custom converters for single fields .
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1911[[.line-through\]##1911#] - Supply a custom Sort.Order providing Elasticsearch specific parameters.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/769[[.line-through\]##769#] - Support for field exclusion from source.
+
+==== GA
+
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1971[[.line-through\]##1971#] - Add possibility to define runtime fields in a search request.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1974[[.line-through\]##1974#] - Query setScrollTime not working on reactive search.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1978[[.line-through\]##1978#] - Set RefreshPolicy parameter to the ElasticRestTemplate copy.
+
+[[couchbase]]
+=== Spring Data Couchbase - 4.3
+
+==== M1
+
+==== M2
+
+[[cassandra]]
+=== Spring Data for Apache Cassandra - 3.3
+
+==== M1
+
+==== M2
+
+[[geode]]
+=== Spring Data for Apache Geode - 2.6
+
+==== M1
+
+==== M2
+
+[[redis]]
+=== Spring Data Redis - 2.6
+
+==== M1
+
+See: https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M1[2.6.0-M1 Release Notes]
+
+* Redis 6.2 Command support
+* Redis Cache writer clean performance optimization  https://github.com/spring-projects/spring-data-redis/issues/1721[#1721]
+
+==== M2
+
+See: https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M2[2.6.0-M2 Release Notes]
+
+==== M3
+
+See: https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M3[2.6.0-M3 Release Notes]
+
+* Enable ReactiveRedisTemplate for multi-tenancy usage https://github.com/spring-projects/spring-data-redis/issues/2145[#2145]
+
+[[keyvalue]]
+=== Spring Data KeyValue - 2.6
+
+==== M1
+
+==== M2
+
+[[rest]]
+=== Spring Data REST - 3.6
+
+==== M1
+
+==== M2
+
+[[ldap]]
+=== Spring Data LDAP - 2.6
+
+==== M1
+
+==== M2
+
+[[jdbc]]
+=== Spring Data JDBC - 2.3
+
+==== M1
+
+* https://github.com/spring-projects/spring-data-jdbc/issues/578[[.line-through\]##578#] - Support for streaming large result sets.
+* https://github.com/spring-projects/spring-data-jdbc/issues/974[[.line-through\]##974#] - Better support for `java.time` types.
+* https://github.com/spring-projects/spring-data-jdbc/issues/935[[.line-through\]##935#] - Dialects register database dependent custom conversions.
+* https://github.com/spring-projects/spring-data-jdbc/issues/987[[.line-through\]##987#] - Support for `AggregateReference` in query derivation.
+
+==== M2
+
+* https://github.com/spring-projects/spring-data-jdbc/issues/987[[.line-through\]##920#] - The Postgres dialect now consideres `PGobject` a simple type.
+
+[[r2dbc]]
+=== Spring Data R2DBC - 1.4
+
+==== M1
+
+==== M2
+
+[[envers]]
+=== Spring Data Envers - 2.6
+
+==== M1
+
+==== M2
