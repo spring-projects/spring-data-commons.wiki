@@ -26,7 +26,7 @@
 
 == New and Noteworthy
 
-. <<build>>
+. Spring Data Build - 2.6
 . <<commons>>
 . <<jpa>>
 . <<mongodb>>
@@ -42,9 +42,6 @@
 . <<jdbc>>
 . <<r2dbc>>
 . <<envers>>
-
-[[build]]
-=== Spring Data Build - 2.6
 
 [[commons]]
 === Spring Data Commons - 2.6
@@ -73,12 +70,12 @@ RxJava 2 support is now deprecated for removal with Spring Data 3.0. RxJava 2 is
 
 ===== M3
 
-* https://github.com/spring-projects/spring-data-commons/issues/2438[[.line-through\]###2438#] - Support jMolecules' `@Identity` as ID annotation.
-* https://github.com/spring-projects/spring-data-commons/issues/2448[[.line-through\]###2448#] - Publish delete events by repository methods `deleteInBatch` and `deleteAllInBatch` methods.
+* https://github.com/spring-projects/spring-data-commons/issues/2438[[.line-through\]##2438#] - Support jMolecules' `@Identity` as ID annotation.
+* https://github.com/spring-projects/spring-data-commons/issues/2448[[.line-through\]##2448#] - Publish delete events by repository methods `deleteInBatch` and `deleteAllInBatch` methods.
 
 ===== RC1
 
-* https://github.com/spring-projects/spring-data-commons/issues/2228[[.line-through\]###2228#] - Add support for QueryDSL and Query by Example projections through a fluent API in repositories.
+* https://github.com/spring-projects/spring-data-commons/issues/2228[[.line-through\]##2228#] - Add support for QueryDSL and Query by Example projections through a fluent API in repositories.
 * https://github.com/spring-projects/spring-data-commons/issues/2470[[.line-through\]##2470#] - Deprecate support for RxJava 2.
 * https://github.com/spring-projects/spring-data-commons/issues/2471[[.line-through\]##2471#] - Add Smallrye Mutiny support.
 
