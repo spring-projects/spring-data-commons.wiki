@@ -1,4 +1,4 @@
-== General Themes
+= General Themes
 
 * Upgrade to Querydsl 5.0
 * Improved jMolecules`' `@Identity` ID annotation support
@@ -9,7 +9,7 @@
 * Support for streaming large result sets in Spring Data JDBC, SQL Builder refinements around conditions, ``JOIN``s and `SELECT` projections
 * Support for cyclic mapping in Neo4j projections and support for Querydsl in Neo4j
 
-== Participating Modules
+= Participating Modules
 
 [%collapsible]
 ====
@@ -31,12 +31,10 @@
 * <<envers>>
 ====
 
-== Upgrading from Spring Data 2021.0
-
-== New and Noteworthy
+= New and Noteworthy
 
 [[commons]]
-=== Spring Data Commons - 2.6
+== Spring Data Commons - 2.6
 
 ==== Support jMolecules' `@Identity` Annotation for Identifiers
 
@@ -76,7 +74,7 @@ RxJava 2 support is now deprecated for removal with Spring Data 3.0. RxJava 2 is
 ====
 
 [[jpa]]
-=== Spring Data JPA - 2.6
+== Spring Data JPA - 2.6
 
 ==== M1
 
@@ -85,7 +83,7 @@ RxJava 2 support is now deprecated for removal with Spring Data 3.0. RxJava 2 is
 ==== M2
 
 [[mongodb]]
-=== Spring Data MongoDB - 3.3
+== Spring Data MongoDB - 3.3
 
 ==== Add support for creating Time-Series Collection 
 
