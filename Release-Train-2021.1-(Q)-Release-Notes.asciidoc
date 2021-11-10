@@ -2,8 +2,8 @@
 
 * Upgrade to Querydsl 5.0
 * <<support-jmolecules-identity-annotation-for-identifiers>>
+* <<fluent-query-api-for-querydsl-and-query-by-example,Fluent Query API for Querydsl and Query-by-Example>>
 * Deprecated RxJava 2 support in preparation for removal
-* Fluent Query API for Querydsl and Query-by-Example
 * MongoDB `@DocumentReference`, schema derivation for encrypted fields, MongoDB 5.0 Time Series support
 * Redis 6.2 support
 * Support for streaming large result sets in Spring Data JDBC, SQL Builder refinements around conditions, ``JOIN``s and `SELECT` projections
