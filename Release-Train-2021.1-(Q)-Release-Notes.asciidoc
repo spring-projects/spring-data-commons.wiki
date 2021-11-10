@@ -1,7 +1,7 @@
 = General Themes
 
 * Upgrade to Querydsl 5.0
-* Improved jMolecules`' `@Identity` ID annotation support
+* <<support-jmolecules-identity-annotation-for-identifiers>>
 * Deprecated RxJava 2 support in preparation for removal
 * Fluent Query API for Querydsl and Query-by-Example
 * MongoDB `@DocumentReference`, schema derivation for encrypted fields, MongoDB 5.0 Time Series support
@@ -36,6 +36,7 @@
 [[commons]]
 == Spring Data Commons - 2.6
 
+[[support-jmolecules-identity-annotation-for-identifiers]]
 ==== Support jMolecules' `@Identity` Annotation for Identifiers
 
 Domain models can now use jMolecules' `@Identity` annotation to denote the identifier property of an aggregate root to improve developer experience when using jMolecules.
