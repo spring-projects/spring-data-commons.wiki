@@ -6,8 +6,7 @@
 * Fluent Query API for Querydsl and Query-by-Example
 * MongoDB `@DocumentReference`, schema derivation for encrypted fields, MongoDB 5.0 Time Series support
 * Redis 6.2 support
-* Support for streaming large result sets in Spring Data JDBC
-* Spring Data JDBC SQL Builder refinements around conditions, ``JOIN``s and `SELECT` projections
+* Support for streaming large result sets in Spring Data JDBC, SQL Builder refinements around conditions, ``JOIN``s and `SELECT` projections
 * Support for cyclic mapping in Neo4j projections and support for Querydsl in Neo4j
 
 == Participating Modules
