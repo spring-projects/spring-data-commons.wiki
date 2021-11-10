@@ -3,9 +3,9 @@
 * Upgrade to Querydsl 5.0
 * <<support-jmolecules-identity-annotation-for-identifiers>>
 * <<fluent-query-api-for-querydsl-and-query-by-example,Fluent Query API for Querydsl and Query-by-Example>>
-* Deprecated RxJava 2 support in preparation for removal
-* MongoDB `@DocumentReference`, schema derivation for encrypted fields, MongoDB 5.0 Time Series support
-* Redis 6.2 support
+* <<deprecated-rxjava-2-support>>
+* <<mongo.document-references,MongoDB `@DocumentReference`>>, <<mongo.schema-derivation,schema derivation for encrypted fields>>, <<mongo.timeseries,MongoDB 5.0 Time Series support>>
+* <<support-for-redis-62-commands,Redis 6.2 support>>
 * Support for streaming large result sets in Spring Data JDBC, SQL Builder refinements around conditions, ``JOIN``s and `SELECT` projections
 * Support for cyclic mapping in Neo4j projections and support for Querydsl in Neo4j
 
@@ -37,23 +37,23 @@
 == Spring Data Commons - 2.6
 
 [[support-jmolecules-identity-annotation-for-identifiers]]
-==== Support jMolecules' `@Identity` Annotation for Identifiers
+=== Support jMolecules' `@Identity` Annotation for Identifiers
 
 Domain models can now use jMolecules' `@Identity` annotation to denote the identifier property of an aggregate root to improve developer experience when using jMolecules.
 
-==== Fluent Query API for Querydsl and Query-by-Example
+=== Fluent Query API for Querydsl and Query-by-Example
 
 `QuerydslPredicateExecutor`, `QueryByExampleExecutor` and their reactive variants now define with `findBy(…)` a query method that allows fluent definition of queries. The fluent API allows customization of projections, sort properties and various terminal methods introducing consumption of results as `Stream` and other return types. Support for the fluent API is available in all store modules that already support Querydsl or Query by Example.
 
-==== Publish Delete Events by Repository methods `deleteInBatch` and `deleteAllInBatch`
+=== Publish Delete Events by Repository methods `deleteInBatch` and `deleteAllInBatch`
 
 Repositories that support `deleteInBatch` and `deleteAllInBatch` methods now publish `@DomainEvents` when deleting multiple aggregates using batch functionality. From Spring Data's core modules JPA is now supporting this functionality.
 
-==== Support for Smallrye Mutiny
+=== Support for Smallrye Mutiny
 
 Repositories can now make use of https://smallrye.io/smallrye-mutiny/[Smallrye Mutiny] types such as `Uni` and `Multi` in repository query methods. These types serve also as markers to detect whether a repository is a reactive one.
 
-==== Deprecated RxJava 2 Support
+=== Deprecated RxJava 2 Support
 
 RxJava 2 support is now deprecated for removal with Spring Data 3.0. RxJava 2 is end-of-life as of February 28, 2021 and we recommend using RxJava 3 instead.
 
@@ -77,16 +77,31 @@ RxJava 2 support is now deprecated for removal with Spring Data 3.0. RxJava 2 is
 [[jpa]]
 == Spring Data JPA - 2.6
 
-==== M1
+=== Introduction `JpaRepositoryFactory.getRepositoryFragments(…)` for easier customization of fragments
+
+`JpaRepositoryFactory.getRepositoryFragments(RepositoryMetadata, EntityManager, EntityPathResolver, CrudMethodMetadata)` allows customization of fragments providing more contextual information without requiring reflective access to fields. The https://github.com/spring-projects/spring-data-jpa/issues/2202[related ticket] contains additional information.
+
+
+.Tickets
+[%collapsible]
+====
+**M1**
 
 * https://github.com/spring-projects/spring-data-jpa/issues/1959[[.line-through\]##1959#] - `REF_CURSOR` support for stored procedures.
+* https://github.com/spring-projects/spring-data-jpa/issues/2202[[.line-through\]##2202#] - Introduce template method for easier customization of fragments.
 
-==== M2
+====
 
 [[mongodb]]
 == Spring Data MongoDB - 3.3
 
-==== Add support for creating Time-Series Collection 
+[[mongo.document-references]]
+=== Flexible document references
+
+tbd.
+
+[[mongo.timeseries]]
+=== Add support for creating Time-Series Collection 
 
 MongoDB 5.0 introduced https://docs.mongodb.com/manual/core/timeseries-collections/[Time Series collections] that are optimized to efficiently store documents over time such as measurements or events. Those collections need to be created as such before inserting any data. Collections can be created by either running the `createCollection` command, defining time series collection options or extracting options from a `@TimeSeries` annotation used on domain classes.
 
@@ -102,16 +117,17 @@ public class Measurement {
 
 See the https://docs.spring.io/spring-data/mongodb/docs/3.3.0-RC1/reference/html/#time-series[Spring Data MongoDB documentation] for further reference.
 
-==== Support for Wildcard Indexes
+=== Support for Wildcard Indexes
 
 Wildcard indexes can be created programatically or declaratively. The annotation-driven declaration style covers various use-cases such as full-document indexes or indexes for maps. Consult the
 https://docs.spring.io/spring-data/mongodb/docs/3.3.0-RC1/reference/html/#mapping-usage-indexes.wildcard-index[documentation for wildcard indexes] to learn about the details.
 
-==== Inclusion/Exclusion of `null` properties on write
+=== Inclusion/Exclusion of `null` properties on write
 
 Properties whose values is `null` were skipped when writing a `Document` from an entity. `@Field(write=…)` can now be used to control whether to skip (default) such properties or whether to force a `null` property to be written to the `Document`.
 
-==== Schema Derivation for Encrypted Properties
+[[mongo.schema-derivation]]
+=== Schema Derivation for Encrypted Properties
 
 MongoDB's Client-Side Field-Level Encryption requires a schema map to let the driver transparently encrypt and decrypt fields of a document.To simplify the configuration. properties in the domain model can be annotated with `@Encrypted`. `MongoJsonSchemaCreator` can create the schema map for Mongo's `AutoEncryptionSettings` based on the domain model. Schema generation considers the algorithm and key identifiers. 
 
@@ -152,7 +168,11 @@ See: https://github.com/spring-projects/spring-data-mongodb/releases/tag/3.3.0-M
 [[elasticsearch]]
 === Spring Data Elasticsearch - 4.3
 
-==== M1
+.Tickets
+[%collapsible]
+====
+
+**M1**
 
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/1767[[.line-through\]##1767#] - DynamicMapping annotation should be applicable to any object field.
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/1454[[.line-through\]##1454#] - Allow disabling TypeHints.
@@ -166,15 +186,13 @@ See: https://github.com/spring-projects/spring-data-mongodb/releases/tag/3.3.0-M
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/1862[[.line-through\]##1862#] - Add native support for range field types by using a range object.
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/1864[[.line-through\]##1864#] - Upgrade to Elasticsearch 7.13.3.
 
-==== M2
-
-==== M3
+**M3**
 
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/1917[[.line-through\]##1917#] - Fix @Query method implementation for unpaged queries.
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/1926[[.line-through\]##1926#] - Change mapping of connectionRequestTimeout to ConnPool leaseTimeout.
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/1892[[.line-through\]##1892#] - Upgrade to Elasticsearch 7.14.
 
-==== RC1
+**RC1**
 
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/1938[[.line-through\]##1938#] - Add @QueryAnnotation meta annotation to @Query.
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/1941[[.line-through\]##1941#] - Upgrade to Elasticsearch 7.15.0.
@@ -184,25 +202,39 @@ See: https://github.com/spring-projects/spring-data-mongodb/releases/tag/3.3.0-M
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/1911[[.line-through\]##1911#] - Supply a custom Sort.Order providing Elasticsearch specific parameters.
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/769[[.line-through\]##769#] - Support for field exclusion from source.
 
-==== GA
+**GA**
 
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/1971[[.line-through\]##1971#] - Add possibility to define runtime fields in a search request.
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/1974[[.line-through\]##1974#] - Query setScrollTime not working on reactive search.
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/1978[[.line-through\]##1978#] - Set RefreshPolicy parameter to the ElasticRestTemplate copy.
+====
 
 [[couchbase]]
-=== Spring Data Couchbase - 4.3
+== Spring Data Couchbase - 4.3
 
-==== M1
+=== M1
 
-==== M2
+=== M2
 
 [[cassandra]]
-=== Spring Data for Apache Cassandra - 3.3
+== Spring Data for Apache Cassandra - 3.3
 
-==== M1
+=== Refined `IN` querie bind marker computation
 
-==== M2
+Queries using the `IN` relation in combination with bind markers use now a single parameter bind marker for efficient statement reuse when using prepared statements. Using a single bind marker avoids unrolling bound collections into multiple bind markers which make prepared statement caching depending on the actual parameters. This lead previously to increased memory usage.
+
+=== Allow Java 16 records to be used for `@PrimaryKeyClass`
+
+`PrimaryKeyClassEntityMetadataVerifier` which verifies mapping metadata for primary key types now no longer requires that primary key types subclass only `java.lang.Object`. Records use `java.lang.Record` as superclass so the subclass check is no longer applied. We encourage using records as composite primary keys for partitioning primary keys as those are not updateable in Cassandra itself.
+
+=== Add overloads to `CassandraBatchOperations.insert(…)` accepting `WriteOptions`
+
+It's now possible to specify write options when using batch operations so you can customize TTL, timestamp and other options during batch writes.
+
+=== Support configurable batch types for batch operations
+
+Batch operations can be now configured for usage of Logged, Unlogged, or Counter batches by specifying the `BatchType` when obtaining `CassandraBatchOperations`. Previously, only Logged batches could be used.
+
 
 [[geode]]
 === Spring Data for Apache Geode - 2.6
@@ -212,24 +244,52 @@ See: https://github.com/spring-projects/spring-data-mongodb/releases/tag/3.3.0-M
 ==== M2
 
 [[redis]]
-=== Spring Data Redis - 2.6
+== Spring Data Redis - 2.6
 
-==== M1
+=== Support for Redis 6.2 commands
+
+As of this version, you can use a wide range of Redis 6.2 commands such as `LMOVE`/`BLMOVE`, `ZMSCORE`, `ZRANDMEMBER`, `HRANDFIELD`, and many more. Refer to the  https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M1[2.6.0-M1 Release Notes] for a full list of introduced commands.
+
+=== `RedisURI`-based configuration of `LettuceConnectionFactory`
+
+`LettuceConnectionFactory` can now be configured by using a Lettuce `RedisURI`. This method creates a `RedisConfiguration` that can be then used to create `LettuceConnectionFactory`.
+
+=== Configurable batching strategy for `RedisCache`
+
+It's now possible to configure a `BatchStrategy` for `RedisCache`. The batch strategy supports for now cache clearing using either `KEYS` or `SCAN` with a configurable batch size.
+
+For example, the following will configure a non-locking `CacheWriter` with a `SCAN` batching strategy:
+
+[code,java]
+----
+RedisCacheManagerBuilder.fromCacheWriter(RedisCacheWriter.nonLockingRedisCacheWriter(connectionFactory, BatchStrategies.scan(42)));
+----
+
+=== Refined `MessageListener` allowing to listen for subscribed/unsubscribed events 
+
+Support for `SubscriptionListener` when using `MessageListener` for subscription confirmation callbacks. `ReactiveRedisMessageListenerContainer` and `ReactiveRedisOperations` provide `receiveLater(…)` and `listenToLater(…)` methods to await until Redis acknowledges the subscription.
+
+.Tickets
+[%collapsible]
+====
+**M1**
 
 See: https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M1[2.6.0-M1 Release Notes]
 
 * Redis 6.2 Command support
 * Redis Cache writer clean performance optimization  https://github.com/spring-projects/spring-data-redis/issues/1721[#1721]
 
-==== M2
+**M2**
 
 See: https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M2[2.6.0-M2 Release Notes]
 
-==== M3
+**M3**
 
 See: https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M3[2.6.0-M3 Release Notes]
 
 * Enable ReactiveRedisTemplate for multi-tenancy usage https://github.com/spring-projects/spring-data-redis/issues/2145[#2145]
+
+====
 
 [[keyvalue]]
 === Spring Data KeyValue - 2.6
@@ -288,3 +348,5 @@ See: https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M3[
 * M3 - Sept 17, 2021
 * RC1 - Oct 14, 2021
 * GA - Nov 12, 2021
+* OSS Support until: May 2023
+* End of Life: tbd.
