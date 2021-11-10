@@ -1,13 +1,4 @@
-
-== Release Dates
-
-* M1 - Jul 16, 2021
-* M2 - Aug 13, 2021
-* M3 - Sept 17, 2021
-* RC1 - Oct 14, 2021
-* GA - Nov 12, 2021
-
-== Core themes
+== General Themes
 
 * Upgrade to Querydsl 5.0
 * Improved jMolecules`' `@Identity` ID annotation support
@@ -15,10 +6,10 @@
 * Fluent Query API for Querydsl and Query-by-Example
 * MongoDB `@DocumentReference`
 * MongoDB schema derivation for encrypted fields
+* MongoDB 5.0 Time Series support
 * Redis 6.2 support
 * Support for streaming large result sets in Spring Data JDBC
 * Spring Data JDBC SQL Builder refinements around conditions, ``JOIN``s and `SELECT` projections
-* MongoDB 5.0 Time Series support
 * Support for cyclic mapping in Neo4j projections
 * Support for Querydsl in Neo4j
 
@@ -293,3 +284,12 @@ See: https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M3[
 ==== M1
 
 ==== M2
+
+
+== Release Dates
+
+* M1 - Jul 16, 2021
+* M2 - Aug 13, 2021
+* M3 - Sept 17, 2021
+* RC1 - Oct 14, 2021
+* GA - Nov 12, 2021
