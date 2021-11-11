@@ -39,23 +39,23 @@
 [[support-jmolecules-identity-annotation-for-identifiers]]
 === Support jMolecules' `@Identity` Annotation for Identifiers
 
-Domain models can now use jMolecules' `@Identity` annotation to denote the identifier property of an aggregate root to improve developer experience when using jMolecules.
+Domain models can now use the `@Identity` annotation of jMolecules to denote the identifier property of an aggregate root, to improve developer experience when using jMolecules.
 
 === Fluent Query API for Querydsl and Query-by-Example
 
-`QuerydslPredicateExecutor`, `QueryByExampleExecutor` and their reactive variants now define with `findBy(…)` a query method that allows fluent definition of queries. The fluent API allows customization of projections, sort properties and various terminal methods introducing consumption of results as `Stream` and other return types. Support for the fluent API is available in all store modules that already support Querydsl or Query by Example.
+`QuerydslPredicateExecutor`, `QueryByExampleExecutor` and their reactive variants now define (with `findBy(…)`) a query method that allows fluent definition of queries. The fluent API allows customization of projections, sort properties, and various terminal methods, introducing consumption of results as `Stream` and other return types. Support for the fluent API is available in all store modules that already support Querydsl or Query by Example.
 
 === Publish Delete Events by Repository methods `deleteInBatch` and `deleteAllInBatch`
 
-Repositories that support `deleteInBatch` and `deleteAllInBatch` methods now publish `@DomainEvents` when deleting multiple aggregates using batch functionality. From Spring Data's core modules JPA is now supporting this functionality.
+Repositories that support `deleteInBatch` and `deleteAllInBatch` methods now publish `@DomainEvents` when deleting multiple aggregates by using batch functionality. From Spring Data's core modules, JPA now supports this functionality.
 
 === Support for Smallrye Mutiny
 
-Repositories can now make use of https://smallrye.io/smallrye-mutiny/[Smallrye Mutiny] types such as `Uni` and `Multi` in repository query methods. These types serve also as markers to detect whether a repository is a reactive one.
+Repositories can now make use of https://smallrye.io/smallrye-mutiny/[Smallrye Mutiny] types, such as `Uni` and `Multi`, in repository query methods. These types serve also as markers to detect whether a repository is a reactive one.
 
 === Deprecated RxJava 2 Support
 
-RxJava 2 support is now deprecated for removal with Spring Data 3.0. RxJava 2 is end-of-life as of February 28, 2021 and we recommend using RxJava 3 instead.
+RxJava 2 support is now deprecated for removal with Spring Data 3.0. RxJava 2 is end-of-life as of February 28, 2021, and we recommend using RxJava 3 instead.
 
 .Tickets
 [%collapsible]
@@ -77,9 +77,9 @@ RxJava 2 support is now deprecated for removal with Spring Data 3.0. RxJava 2 is
 [[jpa]]
 == Spring Data JPA - 2.6
 
-=== Introduction `JpaRepositoryFactory.getRepositoryFragments(…)` for easier customization of fragments
+=== Introduction of `JpaRepositoryFactory.getRepositoryFragments(…)` for Easier Customization of Fragments
 
-`JpaRepositoryFactory.getRepositoryFragments(RepositoryMetadata, EntityManager, EntityPathResolver, CrudMethodMetadata)` allows customization of fragments providing more contextual information without requiring reflective access to fields. The https://github.com/spring-projects/spring-data-jpa/issues/2202[related ticket] contains additional information.
+`JpaRepositoryFactory.getRepositoryFragments(RepositoryMetadata, EntityManager, EntityPathResolver, CrudMethodMetadata)` allows customization of fragments, providing more contextual information without requiring reflective access to fields. The https://github.com/spring-projects/spring-data-jpa/issues/2202[related ticket] contains additional information.
 
 
 .Tickets
@@ -96,9 +96,9 @@ RxJava 2 support is now deprecated for removal with Spring Data 3.0. RxJava 2 is
 == Spring Data MongoDB - 3.3
 
 [[mongo.document-references]]
-=== Flexible document references
+=== Flexible Document References
 
-Using `@DocumentReference` offers a flexible way of referencing entities in MongoDB. Document references, do not follow a specific format. They can be literally anything, a single value, an entire document, basically everything that can be stored in MongoDB. By default, the mapping layer will use the referenced entities id value for storage and retrieval, like in the sample below:
+Using `@DocumentReference` offers a flexible way to reference entities in MongoDB. Document references do not follow a specific format. They can be literally anything: a single value, an entire document, or basically everything that can be stored in MongoDB. By default, the mapping layer uses the referenced entities id value for storage and retrieval, as in the following sample:
 
 [source,java]
 ----
@@ -114,12 +114,12 @@ class Person {
 }
 ----
 
-Document references allow customizing lookup queries, the target database and collection name and much more. The https://docs.spring.io/spring-data/mongodb/docs/3.3.0-RC1/reference/html/#mapping-usage.document-references[reference documentation on document references] explains how to use references in greater detail.
+Document references allow customizing lookup queries, the target database and collection name, and much more. The https://docs.spring.io/spring-data/mongodb/docs/3.3.0-RC1/reference/html/#mapping-usage.document-references[reference documentation on document references] explains how to use references in greater detail.
 
 [[mongo.timeseries]]
-=== Add support for creating Time-Series Collection 
+=== Add Support for Creating Time-Series Collections
 
-MongoDB 5.0 introduced https://docs.mongodb.com/manual/core/timeseries-collections/[Time Series collections] that are optimized to efficiently store documents over time such as measurements or events. Those collections need to be created as such before inserting any data. Collections can be created by either running the `createCollection` command, defining time series collection options or extracting options from a `@TimeSeries` annotation used on domain classes.
+MongoDB 5.0 introduced https://docs.mongodb.com/manual/core/timeseries-collections/[Time Series collections] that are optimized to efficiently store documents (such as measurements or events) over time. Those collections need to be created before any data can be inserted. Collections can be created by either running the `createCollection` command, defining time series collection options, or extracting options from a `@TimeSeries` annotation (which is used on domain classes).
 
 [source,java]
 ----
@@ -135,17 +135,17 @@ See the https://docs.spring.io/spring-data/mongodb/docs/3.3.0-RC1/reference/html
 
 === Support for Wildcard Indexes
 
-Wildcard indexes can be created programatically or declaratively. The annotation-driven declaration style covers various use-cases such as full-document indexes or indexes for maps. Consult the
+Wildcard indexes can be created programmatically or declaratively. The annotation-driven declaration style covers various use cases, such as full-document indexes or indexes for maps. See the
 https://docs.spring.io/spring-data/mongodb/docs/3.3.0-RC1/reference/html/#mapping-usage-indexes.wildcard-index[documentation for wildcard indexes] to learn about the details.
 
-=== Inclusion/Exclusion of `null` properties on write
+=== Inclusion/Exclusion of `null` Properties on Write
 
-Properties whose values is `null` were skipped when writing a `Document` from an entity. `@Field(write=…)` can now be used to control whether to skip (default) such properties or whether to force a `null` property to be written to the `Document`.
+Properties whose values are `null` were skipped when writing a `Document` from an entity. `@Field(write=…)` can now be used to control whether to skip (the default) such properties or whether to force a `null` property to be written to the `Document`.
 
 [[mongo.schema-derivation]]
 === Schema Derivation for Encrypted Properties
 
-MongoDB's Client-Side Field-Level Encryption requires a schema map to let the driver transparently encrypt and decrypt fields of a document.To simplify the configuration. properties in the domain model can be annotated with `@Encrypted`. `MongoJsonSchemaCreator` can create the schema map for Mongo's `AutoEncryptionSettings` based on the domain model. Schema generation considers the algorithm and key identifiers. 
+MongoDB's client-side field-level encryption requires a schema map to let the driver transparently encrypt and decrypt fields of a document. To simplify the configuration. properties in the domain model can be annotated with `@Encrypted`. `MongoJsonSchemaCreator` can create the schema map for Mongo's `AutoEncryptionSettings`, based on the domain model. Schema generation considers the algorithm and key identifiers. 
 
 The https://docs.spring.io/spring-data/mongodb/docs/3.3.0-RC1/reference/html/#mongo.jsonSchema.encrypted-fields[documentation on Encrypted Fields] explains the configuration in detail.
 
@@ -181,19 +181,19 @@ See: https://github.com/spring-projects/spring-data-mongodb/releases/tag/3.3.0-M
 === Impersonation
 
 When using the new Neo4j 4.4 driver together with the Neo4j 4.4 database, the same mechanism that allows dynamic database selection supports impersonation. The feature is available in both imperative and reactive variants.
-That feature allows having only one driver instance using a technical user and elevating its permissions to a tenant that may be derived from e.g. a Spring Security context, eliminating the need for several connections.
+That feature allows having only one driver instance for a technical user and elevating its permissions to a tenant that may be derived from (for example) a Spring Security context, eliminating the need for several connections.
 
 [[neo4j.querydsl]]
 === Support for Querydsl
 
-It is now possible to use Querydsl ``Predicate``s to run Cypher queries through `QuerydslPredicateExecutor` and its reactive variant `ReactiveQuerydslPredicateExecutor`. Querydsl predicates are translated to Cypher by leveraging the Cypher DSL API.
+It is now possible to use Querydsl `Predicate` instances to run Cypher queries through `QuerydslPredicateExecutor` and its reactive variant, `ReactiveQuerydslPredicateExecutor`. Querydsl predicates are translated to Cypher by using the Cypher DSL API.
 
 === Miscellaneous
 Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
 
 * Better projections
 * Possibility to mark single properties as read-only
-* Using Spring beans as converter for attributes. Also, converters can now be applied to whole collection attributes and not only to each member of a collection attribute individually.
+* Using Spring beans as converter for attributes. Also, converters can now be applied to whole collection attributes, not only to each member of a collection attribute individually.
 
 [[elasticsearch]]
 === Spring Data Elasticsearch - 4.3
@@ -250,51 +250,51 @@ tbd.
 
 === Refined `IN` query bind marker computation
 
-Queries using the `IN` relation in combination with bind markers use now a single parameter bind marker for efficient statement reuse when using prepared statements. Using a single bind marker avoids unrolling bound collections into multiple bind markers which make prepared statement caching depending on the actual parameters. This lead previously to increased memory usage.
+Queries using the `IN` relation in combination with bind markers now use a single parameter bind marker for efficient statement reuse when using prepared statements. Using a single bind marker avoids unrolling bound collections into multiple bind markers that make prepared statement caching depending on the actual parameters. Previously, this led to increased memory usage.
 
-=== Allow Java 16 records to be used for `@PrimaryKeyClass`
+=== Allow Java 16 Records to be Used for `@PrimaryKeyClass`
 
-`PrimaryKeyClassEntityMetadataVerifier` which verifies mapping metadata for primary key types now no longer requires that primary key types subclass only `java.lang.Object`. Records use `java.lang.Record` as superclass so the subclass check is no longer applied. We encourage using records as composite primary keys for partitioning primary keys as those are not updateable in Cassandra itself.
+`PrimaryKeyClassEntityMetadataVerifier`, which verifies mapping metadata for primary key types, now no longer requires that primary key types subclass only `java.lang.Object`. Records use `java.lang.Record` as the superclass so that the subclass check is no longer applied. We encourage using records as composite primary keys for partitioning primary keys, as those are not updatable in Cassandra itself.
 
-=== Add overloads to `CassandraBatchOperations.insert(…)` accepting `WriteOptions`
+=== Add Overloads to `CassandraBatchOperations.insert(…)` accepting `WriteOptions`
 
-It's now possible to specify write options when using batch operations so you can customize TTL, timestamp and other options during batch writes.
+It is now possible to specify write options when using batch operations so that you can customize TTL, timestamp, and other options during batch writes.
 
-=== Support configurable batch types for batch operations
+=== Support Configurable Batch Types for Batch Operations
 
-Batch operations can be now configured for usage of Logged, Unlogged, or Counter batches by specifying the `BatchType` when obtaining `CassandraBatchOperations`. Previously, only Logged batches could be used.
+Batch operations can be now configured to use Logged, Unlogged, or Counter batches by specifying the `BatchType` when obtaining `CassandraBatchOperations`. Previously, only Logged batches could be used.
 
 
 [[geode]]
 === Spring Data for Apache Geode - 2.6
 
-tbd.
+To be determined.
 
 [[redis]]
 == Spring Data Redis - 2.6
 
-=== Support for Redis 6.2 commands
+=== Support for Redis 6.2 Commands
 
-As of this version, you can use a wide range of Redis 6.2 commands such as `LMOVE`/`BLMOVE`, `ZMSCORE`, `ZRANDMEMBER`, `HRANDFIELD`, and many more. Refer to the  https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M1[2.6.0-M1 Release Notes] for a full list of introduced commands.
+As of this version, you can use a wide range of Redis 6.2 commands, such as `LMOVE`/`BLMOVE`, `ZMSCORE`, `ZRANDMEMBER`, `HRANDFIELD`, and many more. See the  https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M1[2.6.0-M1 Release Notes] for a full list of introduced commands.
 
 === `RedisURI`-based configuration of `LettuceConnectionFactory`
 
-`LettuceConnectionFactory` can now be configured by using a Lettuce `RedisURI`. This method creates a `RedisConfiguration` that can be then used to create `LettuceConnectionFactory`.
+`LettuceConnectionFactory` can now be configured by using a Lettuce `RedisURI`. This method creates a `RedisConfiguration` that can then be used to create `LettuceConnectionFactory`.
 
-=== Configurable batching strategy for `RedisCache`
+=== Configurable Batching Strategy for `RedisCache`
 
-It's now possible to configure a `BatchStrategy` for `RedisCache`. The batch strategy supports for now cache clearing using either `KEYS` or `SCAN` with a configurable batch size.
+It is now possible to configure a `BatchStrategy` for `RedisCache`. For now, the batch strategy supports cache clearing by using either `KEYS` or `SCAN` with a configurable batch size.
 
-For example, the following will configure a non-locking `CacheWriter` with a `SCAN` batching strategy:
+For example, the following example configures a non-locking `CacheWriter` with a `SCAN` batching strategy:
 
 [source,java]
 ----
 RedisCacheManagerBuilder.fromCacheWriter(RedisCacheWriter.nonLockingRedisCacheWriter(connectionFactory, BatchStrategies.scan(42)));
 ----
 
-=== Refined `MessageListener` allowing to listen for subscribed/unsubscribed events 
+=== Refined `MessageListener` Can Listen for Subscribed or Unsubscribed Events 
 
-Support for `SubscriptionListener` when using `MessageListener` for subscription confirmation callbacks. `ReactiveRedisMessageListenerContainer` and `ReactiveRedisOperations` provide `receiveLater(…)` and `listenToLater(…)` methods to await until Redis acknowledges the subscription.
+This release includes support for `SubscriptionListener` when using `MessageListener` for subscription confirmation callbacks. `ReactiveRedisMessageListenerContainer` and `ReactiveRedisOperations` provide `receiveLater(…)` and `listenToLater(…)` methods to await until Redis acknowledges the subscription.
 
 .Tickets
 [%collapsible]
@@ -321,9 +321,9 @@ See: https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M3[
 [[keyvalue]]
 == Spring Data KeyValue - 2.6
 
-=== Extract `QuerydslKeyValuePredicateExecutor` to its own fragment
+=== Extract `QuerydslKeyValuePredicateExecutor` to Its Own Fragment
 
-As a housekeeping task, we extracted `QuerydslKeyValuePredicateExecutor` into its own fragment. `QuerydslKeyValueRepository`, which subclasses `SimpleKeyValueRepository` and therefore limits composition flexibility is now deprecated. You should not be affected by this change unless you apply further customizations on Key-Value Querydsl support or you're using `QuerydslKeyValueRepository` directly.
+As a housekeeping task, we extracted `QuerydslKeyValuePredicateExecutor` into its own fragment. `QuerydslKeyValueRepository`, which subclasses `SimpleKeyValueRepository` and therefore limits composition flexibility, is now deprecated. You should not be affected by this change unless you apply further customizations on Key-Value Querydsl support or you use `QuerydslKeyValueRepository` directly.
 
 [[rest]]
 === Spring Data REST - 3.6
@@ -332,13 +332,13 @@ As a housekeeping task, we extracted `QuerydslKeyValuePredicateExecutor` into it
 [[ldap]]
 == Spring Data LDAP - 2.6
 
-=== Add support for projection and `Stream` queries
+=== Add Support for Projection and `Stream` Queries
 
-LDAP repository query methods can now return `Stream` as return type and interface and DTO projections to be consistent with the remaining Spring Data portfolio.
+LDAP repository query methods can now return `Stream` as the return type and interface and DTO projections to be consistent with the remaining Spring Data portfolio.
 
 === Extract `QuerydslLdapPredicateExecutor` to its own fragment
 
-As a housekeeping task, we extracted `QuerydslPredicateExecutor` into its own fragment. `QuerydslLdapRepository`, which subclasses `SimpleLdapRepository` and therefore limits composition flexibility is now deprecated. You should not be affected by this change unless you apply further customizations on Key-Value Querydsl support or you're using `QuerydslLdapRepository` directly.
+As a housekeeping task, we extracted `QuerydslPredicateExecutor` into its own fragment. `QuerydslLdapRepository`, which subclasses `SimpleLdapRepository` and therefore limits composition flexibility is now deprecated. You should not be affected by this change unless you apply further customizations on Key-Value Querydsl support or you use `QuerydslLdapRepository` directly.
 
 [[jdbc]]
 == Spring Data JDBC - 2.3
@@ -346,7 +346,7 @@ As a housekeeping task, we extracted `QuerydslPredicateExecutor` into its own fr
 [[jdbc.streaming]]
 === Streaming large result sets
 
-JDBC repository query methods can now return `Stream` to stream large result sets directly from a `ResultSet` instead of collecting results into a `List` to reduce memory pressure and latency until the first result.
+JDBC repository query methods can now return `Stream` to stream large result sets directly from a `ResultSet`, instead of collecting results into a `List. This change reduces memory pressure and latency until the first result.
 
 [source,java]
 ----
@@ -358,13 +358,13 @@ interface PersonRepository extends CrudRepository<Person, Long> {
 ----
 
 [[jdbc.projections]]
-=== Projection support
+=== Projection Support
 
-Repository query methods now can return projections using either interface- or DTO projections including dynamic projections. Note that projections cannot be used when specifying a custom `RowMapper`.
+Repository query methods can now return projections by using either interface or DTO projections, including dynamic projections. Note that projections cannot be used when specifying a custom `RowMapper`.
 
-=== Driver-specific simple types
+=== Driver-specific Simple Types
 
-It is now possible to use driver-specific types in domain objects that are translated to SQL values. Simple types are not translated to entities, instead their value is passed on as-is for both, reading and writing. As of this release, you can use `PGobject` with the Postgres driver and register your own types through dialects if you wish to do so.
+It is now possible to use driver-specific types in domain objects that are translated to SQL values. Simple types are not translated to entities. Instead, their value is passed on as-is for both reading and writing. As of this release, you can use `PGobject` with the Postgres driver and register your own types through dialects if you wish to do so.
 
 [[jdbc.sqlbuilder]]
 === SQL Builder refinements
@@ -373,7 +373,7 @@ The SQL builder usage is growing beyond its intended goal to serve as internal S
 
 === Deprecation of `AfterLoadEvent` in favor of `AfterConvertEvent`
 
-In the Spring Data portfolio, after load describes when data is loaded from the database but is not yet converted into an entity. Spring Data JDBC used `AfterLoadEvent` as signal after materializing the entity. To address this deviation, we deprecated `AfterLoadEvent` in favor of `AfterConvertEvent`. Please switch to `AfterConvertEvent` if you're using `AfterLoadEvent` in your application.
+In the Spring Data portfolio, "after load" describes when data is loaded from the database but is not yet converted into an entity. Spring Data JDBC used `AfterLoadEvent` as a signal after materializing the entity. To address this deviation, we deprecated `AfterLoadEvent` in favor of `AfterConvertEvent`. Please switch to `AfterConvertEvent` if you use `AfterLoadEvent` in your application.
 
 .Tickets
 [%collapsible]
