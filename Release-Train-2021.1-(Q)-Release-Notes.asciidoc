@@ -6,8 +6,8 @@
 * <<deprecated-rxjava-2-support>>
 * <<mongo.document-references,MongoDB `@DocumentReference`>>, <<mongo.schema-derivation,schema derivation for encrypted fields>>, <<mongo.timeseries,MongoDB 5.0 Time Series support>>
 * <<support-for-redis-62-commands,Redis 6.2 support>>
-* Support for streaming large result sets in Spring Data JDBC, SQL Builder refinements around conditions, ``JOIN``s and `SELECT` projections
-* Support for cyclic mapping in Neo4j projections and support for Querydsl in Neo4j
+* <<jdbc.streaming,Support for streaming large result sets in Spring Data JDBC>>, <<jdbc.projections,Projections>, <<jdbc.sqlbuilder,and SQL Builder refinements around conditions, ``JOIN``s and `SELECT` projections>>
+* Support for <<neo4j.projections,cyclic mapping in Neo4j projections>> and <<neo4j.querydsl,support for Querydsl in Neo4j>>
 
 = Participating Modules
 
@@ -98,14 +98,30 @@ RxJava 2 support is now deprecated for removal with Spring Data 3.0. RxJava 2 is
 [[mongo.document-references]]
 === Flexible document references
 
-tbd.
+Using `@DocumentReference` offers a flexible way of referencing entities in MongoDB. Document references, do not follow a specific format. They can be literally anything, a single value, an entire document, basically everything that can be stored in MongoDB. By default, the mapping layer will use the referenced entities id value for storage and retrieval, like in the sample below:
+
+[source,java]
+----
+class Account {
+  @Id String id;
+}
+
+class Person {
+
+  @Id String id;
+
+  @DocumentReference List<Account> accounts;
+}
+----
+
+Document references allow customizing lookup queries, the target database and collection name and much more. The https://docs.spring.io/spring-data/mongodb/docs/3.3.0-RC1/reference/html/#mapping-usage.document-references[reference documentation on document references] explains how to use references in greater detail.
 
 [[mongo.timeseries]]
 === Add support for creating Time-Series Collection 
 
 MongoDB 5.0 introduced https://docs.mongodb.com/manual/core/timeseries-collections/[Time Series collections] that are optimized to efficiently store documents over time such as measurements or events. Those collections need to be created as such before inserting any data. Collections can be created by either running the `createCollection` command, defining time series collection options or extracting options from a `@TimeSeries` annotation used on domain classes.
 
-[code,java]
+[source,java]
 ----
 @TimeSeries(collection = "weather", timeField = "timestamp")
 public class Measurement {
@@ -159,14 +175,23 @@ See: https://github.com/spring-projects/spring-data-mongodb/releases/tag/3.3.0-M
 
 
 [[neo4j]]
-=== Spring Data Neo4j - 6.2
+== Spring Data Neo4j - 6.2
 
-==== M1
 
-==== M2
+[[neo4j.projections]]
+=== Support for cyclic mapping in projections
+
+tbd.
+
+[[neo4j.querydsl]]
+=== Support for Querydsl
+
+It is now possible to use Querydsl ``Predicate``s to run Cypher queries through `QuerydslPredicateExecutor` and its reactive variant `ReactiveQuerydslPredicateExecutor`. Querydsl predicates are translated to Cypher by leveraging the Cypher DSL API.
 
 [[elasticsearch]]
 === Spring Data Elasticsearch - 4.3
+
+tbd.
 
 .Tickets
 [%collapsible]
@@ -212,9 +237,6 @@ See: https://github.com/spring-projects/spring-data-mongodb/releases/tag/3.3.0-M
 [[couchbase]]
 == Spring Data Couchbase - 4.3
 
-=== M1
-
-=== M2
 
 [[cassandra]]
 == Spring Data for Apache Cassandra - 3.3
@@ -239,9 +261,7 @@ Batch operations can be now configured for usage of Logged, Unlogged, or Counter
 [[geode]]
 === Spring Data for Apache Geode - 2.6
 
-==== M1
-
-==== M2
+tbd.
 
 [[redis]]
 == Spring Data Redis - 2.6
@@ -260,7 +280,7 @@ It's now possible to configure a `BatchStrategy` for `RedisCache`. The batch str
 
 For example, the following will configure a non-locking `CacheWriter` with a `SCAN` batching strategy:
 
-[code,java]
+[source,java]
 ----
 RedisCacheManagerBuilder.fromCacheWriter(RedisCacheWriter.nonLockingRedisCacheWriter(connectionFactory, BatchStrategies.scan(42)));
 ----
@@ -292,11 +312,11 @@ See: https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M3[
 ====
 
 [[keyvalue]]
-=== Spring Data KeyValue - 2.6
+== Spring Data KeyValue - 2.6
 
-==== M1
+=== Extract `QuerydslKeyValuePredicateExecutor` to its own fragment
 
-==== M2
+As a housekeeping task, we extracted `QuerydslKeyValuePredicateExecutor` into its own fragment. `QuerydslKeyValueRepository`, which subclasses `SimpleKeyValueRepository` and therefore limits composition flexibility is now deprecated. You should not be affected by this change unless you apply further customizations on Key-Value Querydsl support or you're using `QuerydslKeyValueRepository` directly.
 
 [[rest]]
 === Spring Data REST - 3.6
@@ -306,39 +326,72 @@ See: https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M3[
 ==== M2
 
 [[ldap]]
-=== Spring Data LDAP - 2.6
+== Spring Data LDAP - 2.6
 
-==== M1
+=== Add support for projection and `Stream` queries
 
-==== M2
+LDAP repository query methods can now return `Stream` as return type and interface and DTO projections to be consistent with the remaining Spring Data portfolio.
+
+=== Extract `QuerydslLdapPredicateExecutor` to its own fragment
+
+As a housekeeping task, we extracted `QuerydslPredicateExecutor` into its own fragment. `QuerydslLdapRepository`, which subclasses `SimpleLdapRepository` and therefore limits composition flexibility is now deprecated. You should not be affected by this change unless you apply further customizations on Key-Value Querydsl support or you're using `QuerydslLdapRepository` directly.
 
 [[jdbc]]
 === Spring Data JDBC - 2.3
 
-==== M1
+[[jdbc.streaming]]
+==== Streaming large result sets
+
+JDBC repository query methods can now return `Stream` to stream large result sets directly from a `ResultSet` instead of collecting results into a `List` to reduce memory pressure and latency until the first result.
+
+[source,java]
+----
+interface PersonRepository extends CrudRepository<Person, Long> {
+
+	@Query("SELECT * FROM person WHERE name  < :upper and name > :lower")
+	Stream<Person> findAsStream(String lower, String upper);
+}
+----
+
+[[jdbc.projections]]
+==== Projection support
+
+Repository query methods now can return projections using either interface- or DTO projections including dynamic projections. Note that projections cannot be used when specifying a custom `RowMapper`.
+
+==== Driver-specific simple types
+
+It is now possible to use driver-specific types in domain objects that are translated to SQL values. Simple types are not translated to entities, instead their value is passed on as-is for both, reading and writing. As of this release, you can use `PGobject` with the Postgres driver and register your own types through dialects if you wish to do so.
+
+[[jdbc.sqlbuilder]]
+==== SQL Builder refinements
+
+The SQL builder usage is growing beyond its intended goal to serve as internal SQL abstraction for Spring Data JDBC and R2DBC. Based on that demand, `Conditions` can now be used in `JOIN` expressions and `SELECT` projections. The `JOIN` builder also now accepts subselects for select-based joining of rows.
+
+==== Deprecation of `AfterLoadEvent` in favor of `AfterConvertEvent`
+
+In the Spring Data portfolio, after load describes when data is loaded from the database but is not yet converted into an entity. Spring Data JDBC used `AfterLoadEvent` as signal after materializing the entity. To address this deviation, we deprecated `AfterLoadEvent` in favor of `AfterConvertEvent`. Please switch to `AfterConvertEvent` if you're using `AfterLoadEvent` in your application.
+
+.Tickets
+[%collapsible]
+====
+**M1**
 
 * https://github.com/spring-projects/spring-data-jdbc/issues/578[[.line-through\]##578#] - Support for streaming large result sets.
 * https://github.com/spring-projects/spring-data-jdbc/issues/974[[.line-through\]##974#] - Better support for `java.time` types.
 * https://github.com/spring-projects/spring-data-jdbc/issues/935[[.line-through\]##935#] - Dialects register database dependent custom conversions.
 * https://github.com/spring-projects/spring-data-jdbc/issues/987[[.line-through\]##987#] - Support for `AggregateReference` in query derivation.
 
-==== M2
+**M2**
 
 * https://github.com/spring-projects/spring-data-jdbc/issues/987[[.line-through\]##920#] - The Postgres dialect now consideres `PGobject` a simple type.
+====
 
 [[r2dbc]]
 === Spring Data R2DBC - 1.4
 
-==== M1
-
-==== M2
 
 [[envers]]
 === Spring Data Envers - 2.6
-
-==== M1
-
-==== M2
 
 
 == Release Dates
@@ -348,5 +401,5 @@ See: https://github.com/spring-projects/spring-data-redis/releases/tag/2.6.0-M3[
 * M3 - Sept 17, 2021
 * RC1 - Oct 14, 2021
 * GA - Nov 12, 2021
-* OSS Support until: May 2023
+* OSS Support until: Nov 2022
 * End of Life: tbd.
