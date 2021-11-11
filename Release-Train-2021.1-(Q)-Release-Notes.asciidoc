@@ -7,7 +7,7 @@
 * <<mongo.document-references,MongoDB `@DocumentReference`>>, <<mongo.schema-derivation,schema derivation for encrypted fields>>, <<mongo.timeseries,MongoDB 5.0 Time Series support>>
 * <<support-for-redis-62-commands,Redis 6.2 support>>
 * <<jdbc.streaming,Support for streaming large result sets in Spring Data JDBC>>, <<jdbc.projections,Projections>, <<jdbc.sqlbuilder,and SQL Builder refinements around conditions, ``JOIN``s and `SELECT` projections>>
-* Support for <<neo4j.projections,cyclic mapping in Neo4j projections>> and <<neo4j.querydsl,support for Querydsl in Neo4j>>
+* Support for <<neo4j.impersonation,Impersonation>> and <<neo4j.querydsl,support for Querydsl in Neo4j>>
 
 = Participating Modules
 
@@ -177,16 +177,23 @@ See: https://github.com/spring-projects/spring-data-mongodb/releases/tag/3.3.0-M
 [[neo4j]]
 == Spring Data Neo4j - 6.2
 
+[[neo4j.impersonation]]
+=== Impersonation
 
-[[neo4j.projections]]
-=== Support for cyclic mapping in projections
-
-tbd.
+When using the new Neo4j 4.4 driver together with the Neo4j 4.4 database, the same mechanism that allows dynamic database selection supports impersonation. The feature is available in both imperative and reactive variants.
+That feature allows having only one driver instance using a technical user and elevating its permissions to a tenant that may be derived from e.g. a Spring Security context, eliminating the need for several connections.
 
 [[neo4j.querydsl]]
 === Support for Querydsl
 
 It is now possible to use Querydsl ``Predicate``s to run Cypher queries through `QuerydslPredicateExecutor` and its reactive variant `ReactiveQuerydslPredicateExecutor`. Querydsl predicates are translated to Cypher by leveraging the Cypher DSL API.
+
+=== Miscellaneous
+Apart from the changes listed above, there have also been lots of minor tweaks and improvements including:
+
+* Better projections
+* Possibility to mark single properties as read-only
+* Using Spring beans as converter for attributes. Also, converters can now be applied to whole collection attributes and not only to each member of a collection attribute individually.
 
 [[elasticsearch]]
 === Spring Data Elasticsearch - 4.3
