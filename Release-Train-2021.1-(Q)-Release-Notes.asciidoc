@@ -321,9 +321,6 @@ As a housekeeping task, we extracted `QuerydslKeyValuePredicateExecutor` into it
 [[rest]]
 === Spring Data REST - 3.6
 
-==== M1
-
-==== M2
 
 [[ldap]]
 == Spring Data LDAP - 2.6
@@ -337,10 +334,10 @@ LDAP repository query methods can now return `Stream` as return type and interfa
 As a housekeeping task, we extracted `QuerydslPredicateExecutor` into its own fragment. `QuerydslLdapRepository`, which subclasses `SimpleLdapRepository` and therefore limits composition flexibility is now deprecated. You should not be affected by this change unless you apply further customizations on Key-Value Querydsl support or you're using `QuerydslLdapRepository` directly.
 
 [[jdbc]]
-=== Spring Data JDBC - 2.3
+== Spring Data JDBC - 2.3
 
 [[jdbc.streaming]]
-==== Streaming large result sets
+=== Streaming large result sets
 
 JDBC repository query methods can now return `Stream` to stream large result sets directly from a `ResultSet` instead of collecting results into a `List` to reduce memory pressure and latency until the first result.
 
@@ -354,20 +351,20 @@ interface PersonRepository extends CrudRepository<Person, Long> {
 ----
 
 [[jdbc.projections]]
-==== Projection support
+=== Projection support
 
 Repository query methods now can return projections using either interface- or DTO projections including dynamic projections. Note that projections cannot be used when specifying a custom `RowMapper`.
 
-==== Driver-specific simple types
+=== Driver-specific simple types
 
 It is now possible to use driver-specific types in domain objects that are translated to SQL values. Simple types are not translated to entities, instead their value is passed on as-is for both, reading and writing. As of this release, you can use `PGobject` with the Postgres driver and register your own types through dialects if you wish to do so.
 
 [[jdbc.sqlbuilder]]
-==== SQL Builder refinements
+=== SQL Builder refinements
 
 The SQL builder usage is growing beyond its intended goal to serve as internal SQL abstraction for Spring Data JDBC and R2DBC. Based on that demand, `Conditions` can now be used in `JOIN` expressions and `SELECT` projections. The `JOIN` builder also now accepts subselects for select-based joining of rows.
 
-==== Deprecation of `AfterLoadEvent` in favor of `AfterConvertEvent`
+=== Deprecation of `AfterLoadEvent` in favor of `AfterConvertEvent`
 
 In the Spring Data portfolio, after load describes when data is loaded from the database but is not yet converted into an entity. Spring Data JDBC used `AfterLoadEvent` as signal after materializing the entity. To address this deviation, we deprecated `AfterLoadEvent` in favor of `AfterConvertEvent`. Please switch to `AfterConvertEvent` if you're using `AfterLoadEvent` in your application.
 
@@ -387,11 +384,11 @@ In the Spring Data portfolio, after load describes when data is loaded from the 
 ====
 
 [[r2dbc]]
-=== Spring Data R2DBC - 1.4
+== Spring Data R2DBC - 1.4
 
 
 [[envers]]
-=== Spring Data Envers - 2.6
+== Spring Data Envers - 2.6
 
 
 == Release Dates
