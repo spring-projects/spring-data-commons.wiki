@@ -248,7 +248,7 @@ tbd.
 [[cassandra]]
 == Spring Data for Apache Cassandra - 3.3
 
-=== Refined `IN` querie bind marker computation
+=== Refined `IN` query bind marker computation
 
 Queries using the `IN` relation in combination with bind markers use now a single parameter bind marker for efficient statement reuse when using prepared statements. Using a single bind marker avoids unrolling bound collections into multiple bind markers which make prepared statement caching depending on the actual parameters. This lead previously to increased memory usage.
 
