@@ -8,7 +8,7 @@ link:Release-Trains[**Release Trains**]
 
 ## Release Notes
 
-link:Release-Train-2021.1-(Q)[**2021.1 (Q, preview)**]
+link:Release-Train-2021.1-(Q)-Release-Notes[**2021.1 (Q, preview)**]
 
 link:Release-Train-2021.0-(Pascal)[**2021.0 (Pascal)**]
 
