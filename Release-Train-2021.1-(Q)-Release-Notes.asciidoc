@@ -266,9 +266,14 @@ Batch operations can be now configured to use Logged, Unlogged, or Counter batch
 
 
 [[geode]]
-=== Spring Data for Apache Geode - 2.6
+== Spring Data for Apache Geode - 2.6
 
-To be determined.
+With the release of Java 17, Spring Data for Apache Geode (SDG) 2.6/Q now https://github.com/spring-projects/spring-data-geode/blob/2.6.0-RC1/Jenkinsfile#L79[builds on OpenJDK 17].
+
+Additionally, SDG was https://github.com/spring-projects/spring-data-geode/blob/2.6.0-RC1/spring-data-geode/pom.xml#L25[rebased on] Apache Geode `1.14.0`.
+
+Support for Eviction and Expiration configuration via SDG's `@EnableEviction` and `@EnableExpiration` was added to Regions configured via `@EnableCachingDefinedRegions` when using Spring Data for Apache Geode as a caching provider in Spring's Cache Abstractions. More information can be found in Issue https://github.com/spring-projects/spring-data-geode/issues/518[#518] and https://github.com/spring-projects/spring-data-geode/issues/519[#519], respectively.
+
 
 [[redis]]
 == Spring Data Redis - 2.6
