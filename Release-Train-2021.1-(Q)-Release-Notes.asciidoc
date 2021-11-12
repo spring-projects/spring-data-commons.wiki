@@ -6,7 +6,7 @@
 * <<deprecated-rxjava-2-support>>
 * <<mongo.document-references,MongoDB `@DocumentReference`>>, <<mongo.schema-derivation,schema derivation for encrypted fields>>, <<mongo.timeseries,MongoDB 5.0 Time Series support>>
 * <<support-for-redis-62-commands,Redis 6.2 support>>
-* <<jdbc.streaming,Support for streaming large result sets in Spring Data JDBC>>, <<jdbc.projections,Projections>, <<jdbc.sqlbuilder,and SQL Builder refinements around conditions, ``JOIN``s and `SELECT` projections>>
+* <<jdbc.streaming,Support for streaming large result sets in Spring Data JDBC>>, <<jdbc.projections,Projections>>, <<jdbc.sqlbuilder,and SQL Builder refinements around conditions, ``JOIN``s and `SELECT` projections>>
 * Support for <<neo4j.impersonation,Impersonation>> and <<neo4j.querydsl,support for Querydsl in Neo4j>>
 
 = Participating Modules
