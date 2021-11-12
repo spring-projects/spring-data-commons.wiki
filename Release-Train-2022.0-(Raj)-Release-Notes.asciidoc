@@ -67,8 +67,7 @@
 == Spring Data KeyValue - 2.7
 
 [[rest]]
-=== Spring Data REST - 3.7
-
+== Spring Data REST - 3.7
 
 [[ldap]]
 == Spring Data LDAP - 2.7
