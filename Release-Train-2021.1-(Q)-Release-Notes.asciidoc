@@ -196,9 +196,78 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 * Using Spring beans as converter for attributes. Also, converters can now be applied to whole collection attributes, not only to each member of a collection attribute individually.
 
 [[elasticsearch]]
-=== Spring Data Elasticsearch - 4.3
+== Spring Data Elasticsearch - 4.3
 
-tbd.
+=== Allow disabling type hints
+
+When Spring Data Elasticsearch stores an entity in Elasticsearch it automatically adds a field to the document that is named `_class` (See https://docs.spring.io/spring-data/elasticsearch/docs/4.3.0/reference/html/#elasticsearch.mapping.meta-model.rules[Type Hints] in the documentation).
+
+This can lead to problems when Spring Data Elasticsearch writes data to in index that was not created by Spring Data Elasticsearch, that therefore does not have the mapping for this field defined and when the user is not allowed to add new fields to the index mapping.
+
+In these cases it will be necessary to disable the type hints.
+This can be done for the whole application of for single indices, for details see the section "Disabling Type Hints" in the documentation linked above.
+
+=== Support for runtime fields
+
+Since version 7.12 Elasticsearch has _runtime fields_, this is a field that is evaluated at query time and can be used in the query itself (in contrary to scripted fields that only are created on the search result).
+
+Spring Data Elasticsearch supports runtime fields from version 4.3.0 on, please refer to https://docs.spring.io/spring-data/elasticsearch/docs/4.3.0/reference/html/#elasticsearch.misc.runtime-fields[the Runtime Fields section] in the reference documentation.
+
+=== Enable custom converters for single fields
+
+Spring Data Elasticsearch already had the possibility for the user to register custom converters that can be used to convert a property of a given type to a values that Elasticsearch understands (like a String or a Map) and back.
+Such a converter is then used for **every** property of this type regardless in which entity it appears.
+
+In the case where a converter is needed for a dedicated property of just one entity, this can now be done with a custom property value converter.
+
+The following code shows a (pretty simple) example.
+Let's assume that there is an entity where one String property should be stored in reverse in Elasticsearch.
+All other Strings should be unmodified.
+First the user needs to define the converter:
+
+[source,java]
+----
+private static class ReverseStringValueConverter implements PropertyValueConverter {
+
+	@Override
+	public Object write(Object value) {
+		return reverse(value);
+	}
+
+	@Override
+	public Object read(Object value) {
+		return reverse(value);
+	}
+}
+
+private static String reverse(Object o) {
+
+	Assert.notNull(o, "o must not be null");
+
+	return new StringBuilder().append(o.toString()).reverse().toString();
+}
+
+----
+
+In the next step, this converter will be defined on a property:
+
+[source,java]
+----
+@Document(...)
+class EntityWithCustomValueConverters {
+    @Id
+    private String id;
+    @ValueConverter(ReverseStringValueConverter.class)
+    private String convert;
+    private String dontConvert;
+    // getter, setter ...
+}
+----
+The `convert` property will be reversed when stored in and retrieved from Elasticsearch, the other ones (`dontConvert`) will not.
+
+=== Bugfixes
+
+Besides the new features, a couple of bugs were fixed and minor additions were made, check the full list of resolved tickets:
 
 .Tickets
 [%collapsible]
