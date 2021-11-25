@@ -19,3 +19,5 @@ link:Release-Train-Ockham-(2020.0.0)[**2020.0 (Ockham)**]
 link:Developer-guide[**Developer Guide**]
 
 https://github.com/spring-projects/spring-data-build/wiki[**Build Status**]
+
+link:Upgrading-to-JDK-17[**Upgrading to JDK 17**]
