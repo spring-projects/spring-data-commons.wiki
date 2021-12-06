@@ -216,6 +216,6 @@
 * M4 - Jul 14, 2022
 * M5 - Sept 16, 2022
 * RC1 - Oct 14, 2022
-* GA - Nov 18, 2021
+* GA - Nov 18, 2022
 * OSS Support until: tbd
 * End of Life: tbd.
