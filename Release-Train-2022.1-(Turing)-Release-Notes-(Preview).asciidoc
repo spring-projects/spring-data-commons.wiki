@@ -3,6 +3,7 @@
 * Upgrade to Java 17 baseline
 * Upgrade to Spring Framework 6
 * Upgrade to Jakarta EE 9
+* Refine repository interface arrangement
 * Merge of Spring Data Envers into Spring Data JPA repository
 * Merge of Spring Data R2DBC into Spring Data Relational repository
 
