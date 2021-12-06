@@ -8,6 +8,8 @@ link:Release-Trains[**Release Trains**]
 
 ## Release Notes
 
+link:Release-Train-2022.1-(Turing)-Release-Notes-(Preview)[**2022.1 (Turing, Preview)**]
+
 link:Release-Train-2022.0-(Raj)-Release-Notes-(Preview)[**2022.0 (Raj, Preview)**]
 
 link:Release-Train-2021.1-(Q)-Release-Notes[**2021.1 (Q)**]
