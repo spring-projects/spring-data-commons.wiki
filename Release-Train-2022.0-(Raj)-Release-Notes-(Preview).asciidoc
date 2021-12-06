@@ -1,0 +1,243 @@
+= General Themes
+
+* …
+
+= Participating Modules
+
+[%collapsible]
+====
+* Spring Data Build - 2.7
+* <<commons>>
+* <<jpa>>
+* <<mongodb>>
+* <<neo4j>>
+* <<elasticsearch>>
+* <<couchbase>>
+* <<cassandra>>
+* <<geode>>
+* <<redis>>
+* <<rest>>
+* <<keyvalue>>
+* <<ldap>>
+* <<jdbc>>
+* <<r2dbc>>
+* <<envers>>
+====
+
+= New and Noteworthy
+
+[[commons]]
+== Spring Data Commons - 2.7
+
+.Tickets
+[%collapsible]
+====
+
+**M1**
+
+* …
+
+====
+
+[[jpa]]
+== Spring Data JPA - 2.7
+
+.Tickets
+[%collapsible]
+====
+
+**M1**
+
+* …
+
+====
+
+[[mongodb]]
+== Spring Data MongoDB - 3.4
+
+
+.Tickets
+[%collapsible]
+====
+
+**M1**
+
+* …
+
+====
+
+
+[[neo4j]]
+== Spring Data Neo4j - 6.3
+
+[[neo4j.impersonation]]
+=== Impersonation
+
+.Tickets
+[%collapsible]
+====
+
+**M1**
+
+* …
+
+====
+
+
+[[elasticsearch]]
+== Spring Data Elasticsearch - 4.4
+
+.Tickets
+[%collapsible]
+====
+
+**M1**
+
+* …
+
+====
+
+[[couchbase]]
+== Spring Data Couchbase - 4.4
+
+.Tickets
+[%collapsible]
+====
+
+**M1**
+
+* …
+
+====
+
+
+[[cassandra]]
+== Spring Data for Apache Cassandra - 3.4
+
+.Tickets
+[%collapsible]
+====
+
+**M1**
+
+* …
+
+====
+
+[[geode]]
+== Spring Data for Apache Geode - 2.7
+
+.Tickets
+[%collapsible]
+====
+
+**M1**
+
+* …
+
+====
+
+[[redis]]
+== Spring Data Redis - 2.7
+
+
+
+.Tickets
+[%collapsible]
+====
+
+**M1**
+
+* …
+
+====
+
+[[keyvalue]]
+== Spring Data KeyValue - 2.7
+
+.Tickets
+[%collapsible]
+====
+
+**M1**
+
+* …
+
+====
+
+[[rest]]
+=== Spring Data REST - 3.7
+
+.Tickets
+[%collapsible]
+====
+
+**M1**
+
+* …
+
+====
+
+[[ldap]]
+== Spring Data LDAP - 2.7
+
+.Tickets
+[%collapsible]
+====
+
+**M1**
+
+* …
+
+====
+
+[[jdbc]]
+== Spring Data JDBC - 2.4
+
+.Tickets
+[%collapsible]
+====
+
+**M1**
+
+* …
+
+====
+
+[[r2dbc]]
+== Spring Data R2DBC - 1.5
+
+.Tickets
+[%collapsible]
+====
+
+**M1**
+
+* …
+
+====
+
+
+[[envers]]
+== Spring Data Envers - 2.7
+
+.Tickets
+[%collapsible]
+====
+
+**M1**
+
+* …
+
+====
+
+
+== Release Dates
+
+* M1 - Jan 14, 2022
+* M2 - Feb 18, 2022
+* M3 - Mar 18, 2022
+* RC1 - Apr 14, 2021
+* GA - May 13, 2021
+* OSS Support until: May 2023
+* End of Life: Aug 2024.
