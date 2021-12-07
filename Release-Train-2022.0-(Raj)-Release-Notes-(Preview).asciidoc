@@ -200,7 +200,8 @@
 
 **M1**
 
-* …
+* https://github.com/spring-projects/spring-data-jdbc/issues/1065 Geometry Postgres data types are now supported.
+* https://github.com/spring-projects/spring-data-jdbc/issues/777 Inserts for Id only properties, including those that only contain collections, are now supported for all databases
 
 ====
 
