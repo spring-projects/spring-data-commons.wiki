@@ -93,7 +93,14 @@
 
 **M1**
 
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1995[[.line-through\]##1995#] - RestStatusException detail in v4.3.0.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1997[[.line-through\]##1997#] - IndexOutOfBoundsException when try to map inner hits with no results returned.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/2015[[.line-through\]##2015#] - Totalhits support for ReactiveSearchOperations.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/2000[[.line-through\]##2000#] - Migrate off SLF4J to Spring JCL.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/2004[[.line-through\]##2004#] - Add support for stored fields.
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/2020[[.line-through\]##2020#] - Upgrade to Elasticsearch 7.16.0.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/2024[[.line-through\]##2024#] - Fix mapping of FieldType.TokenCount.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/2030[[.line-through\]##2030#] - Upgrade to Elasticsearch 7.16.1.
 
 ====
 
