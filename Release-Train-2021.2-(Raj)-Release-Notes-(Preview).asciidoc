@@ -101,6 +101,7 @@
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/2020[[.line-through\]##2020#] - Upgrade to Elasticsearch 7.16.0.
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/2024[[.line-through\]##2024#] - Fix mapping of FieldType.TokenCount.
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/2030[[.line-through\]##2030#] - Upgrade to Elasticsearch 7.16.1.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/2009[[.line-through\]##2009#] - Add AfterLoad callback.
 
 ====
 
