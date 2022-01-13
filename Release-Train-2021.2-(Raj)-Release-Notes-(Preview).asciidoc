@@ -164,6 +164,9 @@ The projection support through `CassandraTemplate` and its reactive variant are 
 [[redis]]
 == Spring Data Redis - 2.7
 
+=== ACL support for Sentinel Configuration
+
+When using Redis 6, you can now authenticate with Redis Sentinel using ACL authentication by providing the username in addition to the Sentinel password. Both clients, Jedis and Lettuce, will use the ACL authentication method when the username is configured.
 
 
 .Tickets
