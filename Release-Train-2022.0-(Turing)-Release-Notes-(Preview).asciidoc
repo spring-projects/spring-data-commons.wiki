@@ -32,6 +32,14 @@
 [[commons]]
 == Spring Data Commons - 3.0
 
+=== Upgrade Java baseline to Java 17
+
+Spring Data now requires Java 17 as baseline. All code is being compiled using Java 17 bytecode.
+
+=== Upgrade Jakarta baseline to Jakarta EE 9.
+
+Spring Data now compiles against Jakarta EE 9 and the `jakarta.*` packages instead of `javax.*` (e.g. `jakarta.persistence` instead of `javax.persistence`).
+
 .Tickets
 [%collapsible]
 ====
