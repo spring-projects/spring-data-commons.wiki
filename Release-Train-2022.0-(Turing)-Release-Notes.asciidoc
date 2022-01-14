@@ -1,1 +1,1 @@
-See link:Release-Train-2022.0-%28Turing%29-Release-Notes-%28Preview%29[Release Train 2022.0 (Turing) Release Notes (Preview)]
+See link:Release-Train-2021.2-%28Raj%29-Release-Notes-%28Preview%29[Release Train 2022.0 (Turing) Release Notes (Preview)]
