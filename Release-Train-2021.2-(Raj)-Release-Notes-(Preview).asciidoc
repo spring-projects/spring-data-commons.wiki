@@ -114,6 +114,10 @@ The projection support through `MongoTemplate` and its reactive variant are refi
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/2030[[.line-through\]##2030#] - Upgrade to Elasticsearch 7.16.1.
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/2034[[.line-through\]##2034#] - Upgrade to Elasticsearch 7.16.2.
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/2009[[.line-through\]##2009#] - Add AfterLoad callback.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/1529[[.line-through\]##1529#] - Implement support for reindex API.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/2075[[.line-through\]##2075#] - RequestFactory.toElasticsearchIndicesOptions fails on empty options or wildcard states.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/2077[[.line-through\]##2077#] - Upgrade to Elasticsearch 7.17.0.
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/2043[[.line-through\]##2043#] - Allow to index documents to different indices in a bulk request.
 
 ====
 
