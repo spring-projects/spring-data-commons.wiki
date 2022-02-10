@@ -102,7 +102,7 @@ Methods on the `MongoTemplate` API allowing streaming-oriented result consumptio
 
 [source,java]
 ----
-try(Stream<Person> stream = mongoTemplate.stream(query, Person.class)) {
+try (Stream<Person> stream = mongoTemplate.stream(query, Person.class)) {
   // consume stream
 }
 ----
