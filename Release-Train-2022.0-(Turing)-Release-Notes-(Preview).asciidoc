@@ -96,6 +96,17 @@ API that was removed:
 [[mongodb]]
 == Spring Data MongoDB - 4.0
 
+=== Revise `MongoTemplate` Stream API
+
+Methods on the `MongoTemplate` API allowing streaming-oriented result consumption for `find` and `aggregate` operations now return a Java 8 `Stream` to simplify result consumption as a stream. Previously, these methods returned `CloseableIterator`. Note that the returned `Stream` must be closed so consumption with `try-with-resources` can be used in these cases:
+
+[source,java]
+----
+try(Stream<Person> stream = mongoTemplate.stream(query, Person.class)) {
+  // consume stream
+}
+----
+
 
 .Tickets
 [%collapsible]
