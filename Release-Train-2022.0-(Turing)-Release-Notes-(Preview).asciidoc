@@ -40,6 +40,30 @@ Spring Data now requires Java 17 as baseline. All code is being compiled using J
 
 Spring Data now compiles against Jakarta EE 9 and the `jakarta.*` packages instead of `javax.*` (e.g. `jakarta.persistence` instead of `javax.persistence`).
 
+=== New CRUD repository interfaces that return List instead of Iterable
+
+Spring Data offers new variants of the CRUD repositories.
+These return a List for methods that return multiple entities:
+
+* `ListCrudRepository` 
+* `ListQuerydslPredicateExecutor`
+* `ListQueryByExampleExecutor` 
+
+They can be used as a drop in replacement for the interfaces of same name but without the `List` prefix.
+
+=== Sorting repositories no longer inherit from CRUD repositories.
+
+Sorting repositories no longer extend their respective CRUD repository.
+If one requires the old behaviour one must extend not only the sorting repository, but also the respective CRUD repository explicitly.
+This was done so the sorting support can easily be combined with the List repositories introduced above.
+
+The affected interfaces are:
+
+* `PagingAndSortingRepository` no longer extends `CrudRepository`
+* `ReactiveSortingRepository` no longer extends `ReactiveCrudRepository`
+* `CoroutineSortingRepository` no longer extends `CoroutineCrudRepository`
+* `RxJavaSortingRepository` no longer extends `RxJavaCrudRepository`
+
 === Removal of Joda Time and ThreeTenBackport support
 
 Joda Time and ThreeTenBackport are no longer supported for temporal type conversions and general operations such as auditing. Please use Java's built-in JSR-310 time types from the `java.time` package.
