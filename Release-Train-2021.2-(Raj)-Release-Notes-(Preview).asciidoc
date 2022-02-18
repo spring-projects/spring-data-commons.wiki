@@ -50,15 +50,18 @@
 [[jpa]]
 == Spring Data JPA - 2.7
 
-.Tickets
-[%collapsible]
-====
+=== Add support for DTO projections on derived query methods.
 
-**M1**
+In case a derived query uses a DTO, we now create a select clause that uses a constructor expression for the DTO type. This wasn't supported before and expected either an interface-based projection or an explicit query using a constructor expression.
 
-* …
+=== `JpaRepository.getReferenceById` replaces `JpaRepository.getById`
+We introduced `JpaRepository.getReferenceById` as a replacement for `JpaRepository.getById`, which should make the difference to `JpaRepository.findById` more obvious.
 
-====
+=== Ignore fields with Optional.empty when performing Query by Example.
+
+=== Improved support for `IdClass` by fixing corner cases that failed in the past.
+
+Entity classes with an `IdClass` for primary key caused problems with the latest Hibernate versions and also did not work with `deleteAllByIdInBatch`. Both issues are now fixed.
 
 [[mongodb]]
 == Spring Data MongoDB - 3.4
@@ -84,16 +87,6 @@ long findAndIncrementVisitsViaPipelineByLastname(String lastname, int increment)
 long updateAllByLastname(String lastname, int increment);
 ----
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
-
 
 [[neo4j]]
 == Spring Data Neo4j - 6.3
@@ -101,23 +94,9 @@ long updateAllByLastname(String lastname, int increment);
 [[neo4j.impersonation]]
 === Impersonation
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
-
 
 [[elasticsearch]]
 == Spring Data Elasticsearch - 4.4
-
-.Tickets
-[%collapsible]
-====
 
 **M1**
 
@@ -136,20 +115,9 @@ long updateAllByLastname(String lastname, int increment);
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/2077[[.line-through\]##2077#] - Upgrade to Elasticsearch 7.17.0.
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/2043[[.line-through\]##2043#] - Allow to index documents to different indices in a bulk request.
 
-====
 
 [[couchbase]]
 == Spring Data Couchbase - 4.4
-
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 
 [[cassandra]]
@@ -159,28 +127,10 @@ long updateAllByLastname(String lastname, int increment);
 
 The projection support through `CassandraTemplate` and its reactive variant are refined supporting nested projections directly on the converter-level allowing to avoid superfluous and partial entity creation as interface projections are backed by a map. DTO projections are read directly into the DTO type.
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 [[geode]]
 == Spring Data for Apache Geode - 2.7
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 [[redis]]
 == Spring Data Redis - 2.7
@@ -195,68 +145,83 @@ With this release we rewrote the internals of `RedisMessageListenerContainer` co
 
 The previous implementation suffered from potential race conditions if the container was starting up and concurrently listeners were registered. The race can no longer happen as the `start()` method is guarded against concurrent calls from multiple threads and the `start()` method returns once the container is fully started. As consequence, when using `RedisMessageListenerContainer` within a Spring context, the context startup/shutdown phase may take a bit longer due to the prolonged synchronization.
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 [[keyvalue]]
 == Spring Data KeyValue - 2.7
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 [[rest]]
-=== Spring Data REST - 3.7
+== Spring Data REST - 3.7
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 [[ldap]]
 == Spring Data LDAP - 2.7
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 [[jdbc]]
 == Spring Data JDBC - 2.4
 
-.Tickets
-[%collapsible]
-====
+=== Support for Postgres Geometry Data Types.
 
-**M1**
+You may now use the proprietary geometry data types `PGpoint`, PGbox`, `PGcircle`, `PGline`, `PGpath`, `PGpolygon`, and `PGlseg` offered by Postgres and they will be passed directly to the JDBC driver.
 
-* https://github.com/spring-projects/spring-data-jdbc/issues/1065 Geometry Postgres data types are now supported.
-* https://github.com/spring-projects/spring-data-jdbc/issues/777 Inserts for Id only properties, including those that only contain collections, are now supported for all databases
+=== Full Support for Id only entities.
 
-====
+Aggregate roots that only contain an id plus collections or direct references map to a table with just the id column.
+In the past those couldn't be handled by some databases. 
+They now work with all supported databases.
+ 
+Inserts for Id only properties, including those that only contain collections, are now supported for all supported databases.
+
+If you are maintaining a `Dialect` for other databases you might take a look at the https://github.com/spring-projects/spring-data-jdbc/commit/7551cbd763422e1152a9d1eeab2108fd296fed78#diff-be837dd7f3c488298d6bbb7437654616edfff68a6d2cfb2b621bcf265f5bfa16R157[`SqlServerDialect`] for an example how to implement that.
+
+=== `@Lock` for derived queries
+
+For derived queries you may now provide a `@Lock` annotation in order to obtain pessimistic locks when executing the query.
+A method declaration like this one:
+
+```java
+interface UserRepository extends CrudRepository<User, Long> {
+
+  @Lock(LockMode.PESSIMISTIC_READ)
+  List<User> findByLastname(String lastname);
+}
+```
+
+will result in a SQL query similar to this one being generated.
+
+```sql
+Select * from user u where u.lastname = lastname LOCK IN SHARE MODE
+```
+
+The exact syntax of the query will depend on the dialect.
+Requesting a `PESSIMISTIC_READ` lock might for some databases result in a `PESSIMISRIC_WRITE` lock.
+
+=== Null Precedence. 
+
+Null precedence (`NULLS_FIRST`, `NULLS_LAST`) is now supported if the underlying database supports it.
+You may now supply a `Sort` like this `Sort.by(new Sort.Order(Sort.Direction.ASC, "name", Sort.NullHandling.NULLS_LAST))` to any method that accepts a `Sort` and expect the result being properly sorted. 
+This includes providing such a `Sort` as a part of a `Pageable`. 
+
+=== Support for H2 version 2.0.202.
+
+=== Specify a schema in a `@Table` annotation.	
+
+The `@Table` annotation now offers an attribute to specify a schema where the table resides.
+
+```java
+@Table(schema = "MY_SCHEMA")
+static class EntityWithSchemaFromNamingStrategy {
+    @Id private Long id;
+}
+```
+This works with or without an explicitly specified table name.
+```java
+@Table(schema = "MY_SCHEMA", name = "A_TABLE_NAME")
+static class EntityWithExplicitSchema {
+    @Id private Long id;
+}
+```
 
 [[r2dbc]]
 == Spring Data R2DBC - 1.5
@@ -264,6 +229,7 @@ The previous implementation suffered from potential race conditions if the conta
 === Compatibility with R2DBC 0.9
 
 Spring Data R2DBC can be used with R2DBC 0.9. To use R2DBC 0.9 you require an R2DBC 0.9-compatible driver and you need to upgrade the specification interface to `0.9.0.RELEASE`. When using Maven, your `pom.xml` could contain the following dependencies:
+
 
 [source,xml]
 ----
@@ -284,32 +250,14 @@ Spring Data R2DBC can be used with R2DBC 0.9. To use R2DBC 0.9 you require an R2
 </dependencies>
 ----
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 
 [[envers]]
 == Spring Data Envers - 2.7
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 
-== Release Dates
+= Release Dates
 
 * M1 - Jan 14, 2022
 * M2 - Feb 18, 2022
