@@ -163,7 +163,7 @@ The previous implementation suffered from potential race conditions if the conta
 
 === Support for Postgres Geometry Data Types.
 
-You may now use the proprietary geometry data types `PGpoint`, PGbox`, `PGcircle`, `PGline`, `PGpath`, `PGpolygon`, and `PGlseg` offered by Postgres and they will be passed directly to the JDBC driver.
+You may now use the proprietary geometry data types `PGpoint`, `PGbox`, `PGcircle`, `PGline`, `PGpath`, `PGpolygon`, and `PGlseg` offered by Postgres and they will be passed directly to the JDBC driver.
 
 === Full Support for Id only entities.
 
