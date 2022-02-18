@@ -172,6 +172,11 @@ The projection support through `CassandraTemplate` and its reactive variant are 
 
 When using Redis 6, you can now authenticate with Redis Sentinel using ACL authentication by providing the username in addition to the Sentinel password. Both clients, Jedis and Lettuce, will use the ACL authentication method when the username is configured.
 
+=== Revised `RedisMessageListenerContainer`
+
+With this release we rewrote the internals of `RedisMessageListenerContainer` concerning subscriptions and lifecycle state transitioning behavior. Essentially, `start()` and `stop()` methods are now blocking until subscriptions are fully established and on shutdown until subscriptions are unregistered.
+
+The previous implementation suffered from potential race conditions if the container was starting up and concurrently listeners were registered. The race can no longer happen as the `start()` method is guarded against concurrent calls from multiple threads and the `start()` method returns once the container is fully started. As consequence, when using `RedisMessageListenerContainer` within a Spring context, the context startup/shutdown phase may take a bit longer due to the prolonged synchronization.
 
 .Tickets
 [%collapsible]
