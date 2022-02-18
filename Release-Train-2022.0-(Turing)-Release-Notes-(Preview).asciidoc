@@ -81,41 +81,14 @@ API that was removed:
 * Removal (or encapsulation) of various deprecated methods or constructors, such as `Lazy` constructor, methods on `ReactiveWrappers` and others.
 
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 [[jpa]]
 == Spring Data JPA - 3.0
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 [[relational]]
 == Spring Data Relational - 3.0
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 [[mongodb]]
 == Spring Data MongoDB - 4.0
@@ -132,15 +105,6 @@ try (Stream<Person> stream = mongoTemplate.stream(query, Person.class)) {
 ----
 
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 
 [[neo4j]]
@@ -149,127 +113,41 @@ try (Stream<Person> stream = mongoTemplate.stream(query, Person.class)) {
 [[neo4j.impersonation]]
 === Impersonation
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
-
 
 [[elasticsearch]]
 == Spring Data Elasticsearch - 5.0
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 [[couchbase]]
 == Spring Data Couchbase - 5.0
-
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 
 [[cassandra]]
 == Spring Data for Apache Cassandra - 4.0
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 [[geode]]
 == Spring Data for Apache Geode - 3.0
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 [[redis]]
 == Spring Data Redis - 3.0
 
 
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
-
 [[keyvalue]]
 == Spring Data KeyValue - 3.0
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 [[rest]]
-=== Spring Data REST - 4.0
+== Spring Data REST - 4.0
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 [[ldap]]
 == Spring Data LDAP - 3.0
 
-.Tickets
-[%collapsible]
-====
 
-**M1**
-
-* …
-
-====
-
-
-
-== Release Dates
+= Release Dates
 
 * M1 - Jan 14, 2022
 * M2 - Mar 18, 2022
