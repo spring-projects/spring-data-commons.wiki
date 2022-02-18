@@ -37,15 +37,6 @@
 
 `EntityProjection` provides an API to introspect projection types in the context of an entity to determine which property paths to consider during loading.
 
-.Tickets
-[%collapsible]
-====
-
-**M1**
-
-* …
-
-====
 
 [[jpa]]
 == Spring Data JPA - 2.7
