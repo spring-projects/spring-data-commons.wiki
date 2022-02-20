@@ -115,6 +115,8 @@ long updateAllByLastname(String lastname, int increment);
 
 **M4**
 
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/2025[[.line-through\]##2025#] - Potential throwing of the blocking exception.
+
 [[couchbase]]
 == Spring Data Couchbase - 4.4
 
