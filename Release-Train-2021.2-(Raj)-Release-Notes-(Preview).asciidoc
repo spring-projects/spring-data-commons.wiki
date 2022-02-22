@@ -54,6 +54,10 @@ We introduced `JpaRepository.getReferenceById` as a replacement for `JpaReposito
 
 Entity classes with an `IdClass` for primary key caused problems with the latest Hibernate versions and also did not work with `deleteAllByIdInBatch`. Both issues are now fixed.
 
+=== `exists` method in `JpaSpecificationExecutor`
+
+You can now check for the existence of entities specified by a `Specification` using `JpaSpecificationExecutor.exists`.
+
 [[mongodb]]
 == Spring Data MongoDB - 3.4
 
