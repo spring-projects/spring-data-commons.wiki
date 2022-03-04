@@ -132,6 +132,14 @@ long updateAllByLastname(String lastname, int increment);
 
 The projection support through `CassandraTemplate` and its reactive variant are refined supporting nested projections directly on the converter-level allowing to avoid superfluous and partial entity creation as interface projections are backed by a map. DTO projections are read directly into the DTO type.
 
+=== CQL Preparation Method Changed
+
+We now use `prepare(String)` to prepare CQL statements to prevent cache pollution with bind values. The Cassandra driver holds 
+`SimpleStatement` as a cache key so that all associated bind values are kept in the prepared statement cache. 
+
+As statement options (page size, paging state, consistency level) are not retained in the `PreparedStatement` when preparing plain CQL, statement options are copied during the `bind` operation from the source statement to `BoundStatement`.
+
+If you wish to use the `prepare(Statement)` method, then subclass the `CassandraTemplate` (or its asynchronous and reactive variants) class, override the `createPreparedStatementHandler(…)` hook method and provide your customized `PreparedStatementHandler` to prepare statements.
 
 [[geode]]
 == Spring Data for Apache Geode - 2.7
