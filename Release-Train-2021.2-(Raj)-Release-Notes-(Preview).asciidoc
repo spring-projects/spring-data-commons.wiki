@@ -37,6 +37,18 @@
 
 `EntityProjection` provides an API to introspect projection types in the context of an entity to determine which property paths to consider during loading.
 
+=== Infrastructure to support property specific value converters
+
+Property based converters allow to specify conversion instructions on a per property basis either declarative, via `@ValueConverter`, or programmatically by registering a `PropertyValueConverter` for a specific field.
+
+[source,java]
+----
+public class Person {
+  // ...
+  @ValueConverter(EncryptingValueConverter.class)
+  String ssn;
+}
+----
 
 [[jpa]]
 == Spring Data JPA - 2.7
@@ -80,6 +92,20 @@ long findAndIncrementVisitsViaPipelineByLastname(String lastname, int increment)
 @Query("{ 'lastname' : ?0 }")
 @Update("{ '$inc' : { 'visits' : ?1 } }")
 long updateAllByLastname(String lastname, int increment);
+----
+
+=== Property specific converters
+
+The MongoDB Data module leverages the commons infrastructure to provide a store specific value conversion implementation via `MongoValueConverter` and the `MongoConversionContext`.
+Next to the declarative approach using `@ValueConverter`, `MongoCustomConversions` allows programmatic registration of converter implementations that are only applied to defined properties.
+
+[source,java]
+---- 
+MongoCustomConversions.create(it -> {
+  it.configurePropertyConversions(registrar -> {
+    registrar.registerConverter(Person.class, "ssn", new MongoValueConverter<>() { ... });
+  })
+})
 ----
 
 
