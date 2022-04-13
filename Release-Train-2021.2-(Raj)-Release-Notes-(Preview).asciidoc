@@ -152,6 +152,10 @@ MongoCustomConversions.create(it -> {
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/2025[[.line-through\]##2025#] - Potential throwing of the blocking exception.
 * https://github.com/spring-projects/spring-data-elasticsearch/issues/2108[[.line-through\]##2108#] - Upgrade to Elasticsearch 7.17.1.
 
+**RC1**
+
+* https://github.com/spring-projects/spring-data-elasticsearch/issues/2130[[.line-through\]##2130#] - Upgrade to Elasticsearch 7.17.2.
+
 [[couchbase]]
 == Spring Data Couchbase - 4.4
 
