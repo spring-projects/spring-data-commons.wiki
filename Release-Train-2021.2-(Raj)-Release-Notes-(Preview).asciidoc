@@ -1,6 +1,7 @@
 = General Themes
 
 * Direct projections
+* Property-specific converters
 
 = Participating Modules
 
@@ -37,9 +38,9 @@
 
 `EntityProjection` provides an API to introspect projection types in the context of an entity to determine which property paths to consider during loading.
 
-=== Infrastructure to support property specific value converters
+=== Infrastructure to support property-specific value converters
 
-Property based converters allow to specify conversion instructions on a per property basis either declarative, via `@ValueConverter`, or programmatically by registering a `PropertyValueConverter` for a specific field.
+Property-based converters allow to specify conversion instructions on a per property basis either declarative, via `@ValueConverter`, or programmatically by registering a `PropertyValueConverter` for a specific field.
 
 [source,java]
 ----
