@@ -153,10 +153,10 @@ try (Stream<Person> stream = mongoTemplate.stream(query, Person.class)) {
 = Release Dates
 
 * M1 - Jan 14, 2022
-* M2 - Mar 18, 2022
-* M3 - May 13, 2022
-* M4 - Jul 14, 2022
-* M5 - Sept 16, 2022
+* M2/M3 - Mar 18, 2022
+* M4 - May 13, 2022
+* M5 - Jul 14, 2022
+* M6 - Sept 16, 2022
 * RC1 - Oct 14, 2022
 * GA - Nov 18, 2022
 * OSS Support until: tbd
