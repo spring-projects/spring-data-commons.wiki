@@ -12,6 +12,7 @@ Spring Data [[2020.0 (Ockham)|Release-Train-Ockham-(2020.0.0)]] and [[2021.0 (Pa
 
 See the following release notes for upgrade instructions and new and noteworthy features:
 
+* [[Release Train 2021.2 (Raj)|Release-Train-2021.2-(Raj)-Release-Notes]]
 * [[Release Train 2021.1 (Q)|Release-Train-2021.1-(Q)-Release-Notes]]
 * [[Release Train 2021.0 (Pascal)|Release-Train-2021.0-(Pascal)]]
 
