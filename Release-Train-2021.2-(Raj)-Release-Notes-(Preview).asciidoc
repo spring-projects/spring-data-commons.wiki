@@ -177,6 +177,12 @@ As statement options (page size, paging state, consistency level) are not retain
 
 If you wish to use the `prepare(Statement)` method, then subclass the `CassandraTemplate` (or its asynchronous and reactive variants) class, override the `createPreparedStatementHandler(…)` hook method and provide your customized `PreparedStatementHandler` to prepare statements.
 
+== Allow suspending schema metadata while performing `SchemaAction`
+
+Schema metadata can be now suspended through `SessionFactoryFactoryBean` when performing schema actions (creation of tables, drops of tables) within the lifecycle methods. Suspending the metadata delays schema refreshes until after finishing schema actions to avoid schema agreement and therefore to speed up the schema changes.
+
+Also, the schema refresh is now tied to whether schema metadata is enabled through the driver configuration to skip schema refresh if it is not enabled.
+
 [[geode]]
 == Spring Data for Apache Geode - 2.7
 
