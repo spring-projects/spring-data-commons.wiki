@@ -10,7 +10,7 @@ link:Release-Trains[**Release Trains**]
 
 link:Release-Train-2022.0-(Turing)-Release-Notes-(Preview)[**2022.0 (Turing, Preview)**]
 
-link:Release-Train-2021.2-(Raj)-Release-Notes-(Preview)[**2021.2 (Raj, Preview)**]
+link:Release-Train-2021.2-(Raj)-Release-Notes[**2021.2 (Raj**]
 
 link:Release-Train-2021.1-(Q)-Release-Notes[**2021.1 (Q)**]
 
