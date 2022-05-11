@@ -92,6 +92,10 @@ When you use an `ignoreCase` operator, whether that's with standard finders, JSq
 [[relational]]
 == Spring Data Relational - 3.0
 
+=== Spring Data JDBC
+
+With the introduction of `BeforeConvertCallback` and `BeforeConvertEvent` those should have been used for Id generation for new aggregates which don't get an id from the database. By accident it was still possible to use `BeforeSaveCallback` or the respective event for this purpose. We from now on only support `BeforeConvertCallback` and `BeforeConvertEvent` for this purpose.
+
 
 [[mongodb]]
 == Spring Data MongoDB - 4.0
