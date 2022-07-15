@@ -1,0 +1,1 @@
+See link:Spring-Data-2022.0-%28Turing%29-Release-Notes-%28Preview%29[Spring Data 2022.0 (Turing) Release Notes (Preview)]
