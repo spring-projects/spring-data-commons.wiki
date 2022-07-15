@@ -1,1 +1,1 @@
-See link:Release-Train-2021.2-%28Raj%29-Release-Notes[Release Train 2021.2 (Raj) Release Notes]
+Moved to link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2021.2-(Raj)-Release-Notes[Spring Data 2021.2 (Raj) Release Notes]
