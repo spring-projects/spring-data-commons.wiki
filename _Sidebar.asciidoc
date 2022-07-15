@@ -8,7 +8,7 @@ link:Release-Trains[**Release Trains**]
 
 ## Release Notes
 
-link:Release-Train-2022.0-(Turing)-Release-Notes-(Preview)[**2022.0 (Turing, Preview)**]
+link:Spring-Data-2022.0-(Turing)-Release-Notes-(Preview)[**2022.0 (Turing, Preview)**]
 
 link:Release-Train-2021.2-(Raj)-Release-Notes[**2021.2 (Raj)**]
 
