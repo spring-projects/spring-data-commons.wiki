@@ -1,1 +1,1 @@
-Moved to link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2022.0-(3.0,-Turing)-Release-Notes-(Preview)[Spring Data 2022.0 (3.0, Turing) Release Notes]
+Moved to link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2022.0-(Turing)-Release-Notes-(Preview)[Spring Data 2022.0 (3.0, Turing) Release Notes]
