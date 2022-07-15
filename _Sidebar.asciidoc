@@ -10,9 +10,9 @@ link:Release-Trains[**Release Trains**]
 
 link:Spring-Data-2022.0-(Turing)-Release-Notes-(Preview)[**2022.0 (Turing, Preview)**]
 
-link:Release-Train-2021.2-(Raj)-Release-Notes[**2021.2 (Raj)**]
+link:Spring-Data-2021.2-(Raj)-Release-Notes[**2021.2 (Raj)**]
 
-link:Release-Train-2021.1-(Q)-Release-Notes[**2021.1 (Q)**]
+link:Spring-Data-2021.1-(Q)-Release-Notes[**2021.1 (Q)**]
 
 link:Release-Train-2021.0-(Pascal)[**2021.0 (Pascal)**]
 
