@@ -107,6 +107,12 @@ With the introduction of `BeforeConvertCallback` and `BeforeConvertEvent` those 
 
 Since at the time of the M4 release only snapshot releases of mybatis-spring 2.1 are available we decided to downgrade to 2.0.7. for the M4 release. Unfortunately that release is not compatible with the current milestone of Spring Framework and therefore the MyBatis integration is broken. If you want to use MyBatis with this release, manually add a dependency to mybatis-spring 2.1.0-SNAPSHOT.
 
+=== Spring Data R2DBC
+
+==== Upgrade to R2DBC 1.0
+
+Spring Data R2DBC has upgraded to R2DBC `1.0.0.RELEASE` and is compatible with R2DBC 1.0 drivers only. Due to API incompatibilities, R2DBC 0.8 and 0.9 drivers cannot be used. Driver usage requires an upgraded driver that complies with R2DBC 1.0.
+
 [[mongodb]]
 == Spring Data MongoDB - 4.0
 
