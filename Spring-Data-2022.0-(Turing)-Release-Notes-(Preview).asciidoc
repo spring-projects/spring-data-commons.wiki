@@ -157,7 +157,27 @@ The `CassandraMappingContext` bean is now renamed to `cassandraMappingContext` f
 [[redis]]
 == Spring Data Redis - 3.0
 
+=== Provide read/write customization hooks for `GenericJackson2JsonRedisSerializer` and `Jackson2JsonRedisSerializer`
 
+Both Jackson serializers can now be customized with reading and write functions to allow for improved serialization behavior. A use-case for customization is to use JSON views for serialization to limit the properties to serialize.
+
+```java
+GenericJackson2JsonRedisSerializer serializer = new GenericJackson2JsonRedisSerializer(new ObjectMapper(),
+		JacksonObjectReader.create(), (mapper, source) -> {
+			return mapper.writerWithView(…).writeValueAsBytes(source);
+		});
+```
+
+=== Upgrade to Jedis 4
+
+We've upgraded to Jedis 4 as part of the dependency revision. Jedis 4 has reorganized its package structure, so an upgrade required breaking changes within the Jedis integration components.
+Jedis 4 imposes a limitation: Pipelining can no longer be used together with transactions. Code can either use pipelining or transactions but not both. The documentation contains details regarding https://docs.spring.io/spring-data/redis/docs/3.0.0-M5/reference/html/#redis:connectors:overview[Feature Availability across Redis Connectors].
+
+=== Deprecations and Removals
+
+For quite a while we planned to deprecate our own `org.springframework.data.redis.connection.RedisZSetCommands.Range` type in favor of Spring Data Commons' `Range` type to avoid code duplications. We also had several types such as `Aggregate` or `Tuple` that were heavily bound to `RedisZSetCommands` while these were also used in other parts of the framework. We https://docs.spring.io/spring-data/redis/docs/3.0.0-M5/reference/html/#upgrading.2-to-3[refactored some of the types to top-level types] and updated existing method signatures.
+
+We also removed long-deprecated code such as `LettucePool`, the `Version` type, and `AuthenticatingRedisClient`. You can find details about the deprecated classes and their replacement in the link:https://docs.spring.io/spring-data/redis/docs/3.0.0-M5/reference/html/#upgrading.2-to-3[reference documentation].
 
 [[keyvalue]]
 == Spring Data KeyValue - 3.0
