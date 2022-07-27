@@ -73,6 +73,10 @@ Joda Time and ThreeTenBackport are no longer supported for temporal type convers
 
 RxJava 1 and 2 types are no longer supported when declaring reactive repository declarations. Please use either Project Reactor of RxJava 3 instead.
 
+=== Refine `@PageableDefault` and `@SortDefault` annotations
+
+`@SortDefault` is now repeatable and can be used multiple times without container annotation. Annotation attributes are evaluated through `MergedAnnotations` allowing the usage of meta-annotations and leveraging attribute aliasing.
+
 === Removal of deprecated public API
 
 API that was removed: 
@@ -80,8 +84,6 @@ API that was removed:
 * `EntityInstantiator` in the `o.s.d.convert` package. Use the entity instantiators in the `o.s.d.mapping.model` as replacement.
 * `PageableExecutionUtils` in the `o.s.d.repository.support` package. The utility was moved into the `o.s.d.support` package.
 * Removal (or encapsulation) of various deprecated methods or constructors, such as `Lazy` constructor, methods on `ReactiveWrappers` and others.
-
-
 
 [[jpa]]
 == Spring Data JPA - 3.0
