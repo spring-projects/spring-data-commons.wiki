@@ -152,6 +152,10 @@ try (Stream<Person> stream = mongoTemplate.stream(query, Person.class)) {
 
 The `CassandraMappingContext` bean is now renamed to `cassandraMappingContext` from previously `cassandraMapping` for a consistent naming scheme across all Spring Data modules. This change is also reflected when using the XML Namespace configuration.
 
+=== Introduce `CompletableFuture` Template API variant
+
+We now provide a ``CompletableFuture``-based asynchronous Template API for CQL and entity operations. The ``ListenableFuture``-future API is now deprecated and moved to `legacy` subpackages for easier migration.
+
 [[geode]]
 == Spring Data for Apache Geode - 3.0
 
