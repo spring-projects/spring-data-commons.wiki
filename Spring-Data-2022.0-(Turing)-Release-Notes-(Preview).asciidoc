@@ -88,7 +88,11 @@ API that was removed:
 [[jpa]]
 == Spring Data JPA - 3.0
 
-=== ignoreCase operators now use `lower()` functions across the board
+=== Upgrade to Hibernate 6
+
+Spring Data JPA is now built against Hibernate 6. For issues to expect, have a look at https://github.com/spring-projects/spring-data-jpa/issues/2423[this ticket].
+
+=== ignoreCase operators now consistently use `lower()` functions
 
 When you use an `ignoreCase` operator, whether that's with standard finders, JSqlParser, Querydsl, or Query by Example, all will `lower` the selected column, so you only need to maintain one index. If you currently have an index built for `upper`, you can either remove it or replace it with a proper one.
 
