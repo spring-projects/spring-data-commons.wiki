@@ -144,6 +144,9 @@ try (Stream<Person> stream = mongoTemplate.stream(query, Person.class)) {
 [[elasticsearch]]
 == Spring Data Elasticsearch - 5.0
 
+=== Use the new Elasticsearch client
+
+Spring Data Elasticsearch now uses the new Elasticsearch client that was released in December 2021. The old implementation using the deprecated `RestHighLevelClient` is still optional (and deprecated) available. 
 
 [[couchbase]]
 == Spring Data Couchbase - 5.0
