@@ -122,6 +122,10 @@ Spring Data R2DBC has upgraded to R2DBC `1.0.0.RELEASE` and is compatible with R
 [[mongodb]]
 == Spring Data MongoDB - 4.0
 
+=== Upgrade to MongoDB Server 6.0
+
+The build now verifies compatibility against MongoDB Server 6.0 using MongoDB Driver 4.7.
+
 === Revise `MongoTemplate` Stream API
 
 Methods on the `MongoTemplate` API allowing streaming-oriented result consumption for `find` and `aggregate` operations now return a Java 8 `Stream` to simplify result consumption as a stream. Previously, these methods returned `CloseableIterator`. Note that the returned `Stream` must be closed so consumption with `try-with-resources` can be used in these cases:
