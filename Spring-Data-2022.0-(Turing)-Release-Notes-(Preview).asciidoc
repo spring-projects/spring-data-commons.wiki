@@ -65,6 +65,16 @@ The affected interfaces are:
 * `CoroutineSortingRepository` no longer extends `CoroutineCrudRepository`
 * `RxJavaSortingRepository` no longer extends `RxJavaCrudRepository`
 
+=== Consistent behavior of delete methods that fail to delete anything
+
+In the past the behavior of delete methods that did affect zero rows was different in different modules.
+We made the behavior consistent following these rules:
+
+* `deleteById(ID id)` should not throw an exception when no entity gets deleted.
+* `delete(T t)` should throw a `OptimisticLockingException` exactly if nothing was deleted and the entity has a version property and no exception otherwise.
+
+The behavior of the various modules should get adopted for the 3.0 release.
+
 === Removal of Joda Time and ThreeTenBackport support
 
 Joda Time and ThreeTenBackport are no longer supported for temporal type conversions and general operations such as auditing. Please use Java's built-in JSR-310 time types from the `java.time` package.
@@ -100,6 +110,22 @@ When you use an `ignoreCase` operator, whether that's with standard finders, JSq
 == Spring Data Relational - 3.0
 
 === Spring Data JDBC
+
+==== Consistent behavior of DML operations that do affect zero rows.
+
+This behavior was modified to match that of other Spring Data modules.
+
+Delete operations that receive a version attribute throw an `OptimisticFailureException` when they delete zero rows.
+Otherwise, the NOOP delete gets silently ignored.
+
+Save operations that receive a version attribute throw an `OptimisticFailureException` when they affect zero rows.
+
+These exceptions are no longer wrapped in a `DbActionExecutionException`. 
+
+Note that save operations that are determined to be an update because the aggregate is not new will still throw an `IncorrectUpdateSemanticsDataAccessException` if they fail to update any row.
+This is somewhat asymmetric to the delete-behavior.
+But with a delete the intended result is achieved: the aggregate is gone from the database.
+For save operations the intended result is not achieved, hence the exception.
 
 ==== Query By Example Support
 
