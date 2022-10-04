@@ -37,7 +37,7 @@
 
 Spring Data now requires Java 17 as a baseline. All code is being compiled using Java 17 bytecode.
 
-=== Upgrade Jakarta baseline to Jakarta EE 9.
+=== Upgrade Jakarta baseline to Jakarta EE 9
 
 Spring Data now compiles against Jakarta EE 9 and the `jakarta.*` packages instead of `javax.*` (e.g. `jakarta.persistence` instead of `javax.persistence`).
 
@@ -50,13 +50,13 @@ These return a List for methods that return multiple entities:
 * `ListQuerydslPredicateExecutor`
 * `ListQueryByExampleExecutor` 
 
-They can be used as a drop in replacement for the interfaces of same name but without the `List` prefix.
+They can be used as a drop-in replacement for the interfaces of same name but without the `List` prefix.
 
 === Sorting repositories no longer inherit from CRUD repositories.
 
 Sorting repositories no longer extend their respective CRUD repository.
-If one requires the old behaviour one must extend not only the sorting repository, but also the respective CRUD repository explicitly.
-This was done so the sorting support can easily be combined with the List repositories introduced above.
+If one requires the old behavior one must extend not only the sorting repository, but also the respective CRUD repository explicitly.
+This was done so the sorting support could easily be combined with the List repositories introduced above.
 
 The affected interfaces are:
 
@@ -67,13 +67,17 @@ The affected interfaces are:
 
 === Consistent behavior of delete methods that fail to delete anything
 
-In the past the behavior of delete methods that did affect zero rows was different in different modules.
+In the past, the behavior of delete methods that did affect zero rows was different in different modules.
 We made the behavior consistent following these rules:
 
 * `deleteById(ID id)` should not throw an exception when no entity gets deleted.
 * `delete(T t)` should throw a `OptimisticLockingException` exactly if nothing was deleted and the entity has a version property and no exception otherwise.
 
 The behavior of the various modules should get adopted for the 3.0 release.
+
+=== Revised constructor discovery for Java Records
+
+We fall back to the canonical constructor when using Java Records, and we cannot disambiguate which constructor to use. This approach aligns with the primary constructor resolution scheme when using Kotlin data classes.
 
 === Removal of Joda Time and ThreeTenBackport support
 
