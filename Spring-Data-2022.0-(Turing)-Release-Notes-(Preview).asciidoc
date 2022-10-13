@@ -237,7 +237,7 @@ of the _Spring Data for Apache Geode_ project.
 Finally, _Spring Data for VMware Tanzu GemFire_ (SDG) project will be the successor for the _Spring Data for Apache Geode_ project
 and restored as an externally managed and community-led project. SD GemFire will not be part of the Spring Data BOM, will not be released as part of the Spring Data release train and will not be maintained by the Spring (Data) team any longer. It will be solely managed and maintained by the VMware GemFire team in the VMware data org as an externally managed, community-led module.
 
-Specifics of the _Spring Data for VMware Tanzu GemFire_ project and effort are beyond the scope of these release notes, but more details will be provided in a blog post (pending review and approval) and on the [Spring Data for VMware Tanzu GemFire] project page at https://spring.io[spring.io].
+Specifics of the _Spring Data for VMware Tanzu GemFire_ project and effort are beyond the scope of these release notes, but more details will be provided in a blog post (pending review and approval) and on the https://spring.io/projects/spring-data-gemfire[Spring Data for VMware Tanzu GemFire] project page at https://spring.io[spring.io].
 
 A quick summary of the changes in SDG `3.0` include, but are not limited to:
 
