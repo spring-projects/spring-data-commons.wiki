@@ -239,6 +239,18 @@ and restored as an externally managed and community-led project. SD GemFire will
 
 Specifics of the _Spring Data for VMware Tanzu GemFire_ project and effort are beyond the scope of these release notes, but more details will be provided in a blog post (pending review and approval) and on the [Spring Data for VMware Tanzu GemFire] project page at https://spring.io[spring.io].
 
+A quick summary of the changes in SDG `3.0` include, but are not limited to:
+
+* Enhanced support of Locator Security; https://github.com/spring-projects/spring-data-geode/issues/621[Issue #621].
+* Enables users to explicitly declare and register types when using PDX serialization; https://github.com/spring-projects/spring-data-geode/issues/619[Issue #619].
+* Upgrades to a Java 17 baseline.
+* Upgrades to a Jakarta EE 9 baseline; https://github.com/spring-projects/spring-data-geode/issues/539[Issue #539].
+* Upgrades to Apache Geode `1.15`; https://github.com/spring-projects/spring-data-geode/issues/604[Issue #604].
+* Upgrades to Apache Shiro `1.9.1`; https://github.com/spring-projects/spring-data-geode/issues/605[Issue #605].
+* Upgrades to Micrometer `1.10`; https://github.com/spring-projects/spring-data-geode/issues/607[Issue #607].
+
+All these features will be present in the new SDG `2.8` version.
+
 
 [[redis]]
 == Spring Data Redis - 3.0
