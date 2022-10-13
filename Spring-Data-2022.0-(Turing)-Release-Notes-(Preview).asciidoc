@@ -172,6 +172,18 @@ try (Stream<Person> stream = mongoTemplate.stream(query, Person.class)) {
 }
 ----
 
+=== Enhanced Aggregation Framework Support
+
+The release provides support for in MongoDB 6 newly added aggregation operators and closes the gap for some missing ones targeting the 5.2 server generation. Operators like `$bottom`, `$bottomN`, `$firstN`, `$lastN`, `$top` as well as pipeline stages like `$densify` and many more are available via dedicated builders in the java API.
+
+[source,java]
+----
+DensifyOperation.builder()
+    .densify("ts")
+    .range(Range.bounded("2022-08-01", "2021-08-02")
+    .incrementBy(1)
+    .unit(HOUR)).build();
+----
 
 [[neo4j]]
 == Spring Data Neo4j - 7.0
