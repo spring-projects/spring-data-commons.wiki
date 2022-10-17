@@ -241,7 +241,7 @@ Specifics of the _Spring Data for VMware Tanzu GemFire_ project and effort are b
 
 A quick summary of the changes in SDG `3.0` include, but are not limited to:
 
-* Enhanced support of Locator Security; https://github.com/spring-projects/spring-data-geode/issues/621[Issue #621].
+* Enhanced support for Locator Security; https://github.com/spring-projects/spring-data-geode/issues/621[Issue #621].
 * Enables users to explicitly declare and register types when using PDX serialization; https://github.com/spring-projects/spring-data-geode/issues/619[Issue #619].
 * Upgrades to a Java 17 baseline.
 * Upgrades to a Jakarta EE 9 baseline; https://github.com/spring-projects/spring-data-geode/issues/539[Issue #539].
