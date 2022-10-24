@@ -185,6 +185,12 @@ DensifyOperation.builder()
     .unit(HOUR)).build();
 ----
 
+=== Observability instrumentation
+
+Getting insights from an application component about its operations, timing, and relation to application code is crucial to understand latency.
+Spring Data MongoDB ships with a Micrometer instrumentation for the MongoDB driver to collect observations during MongoDB interaction.
+Once the integration is set up, Micrometer will create meters and spans (for distributed tracing) for each MongoDB operation.
+
 [[neo4j]]
 == Spring Data Neo4j - 7.0
 
@@ -254,6 +260,12 @@ All these features will be present in the new SDG `2.8` version.
 
 [[redis]]
 == Spring Data Redis - 3.0
+
+=== Observability instrumentation for Lettuce driver
+
+Getting insights from an application component about its operations, timing, and relation to application code is crucial to understand latency.
+Spring Data Redis ships with a Micrometer instrumentation for the Lettuce driver to collect observations during Redis interaction.
+Once the integration is set up, Micrometer will create meters and spans (for distributed tracing) for each Redis command.
 
 === Provide read/write customization hooks for `GenericJackson2JsonRedisSerializer` and `Jackson2JsonRedisSerializer`
 
