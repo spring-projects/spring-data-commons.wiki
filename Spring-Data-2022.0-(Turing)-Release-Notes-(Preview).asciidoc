@@ -233,8 +233,7 @@ We now provide a ``CompletableFuture``-based asynchronous Template API for CQL a
 As of Spring Data `2022.0.0-RC1` (_Turing_-RC1) / `3.0.0-RC1`, the _Spring Data for Apache Geode_ (SDG) module has been removed from
 the Spring Data BOM and Spring Data release train. SDG will no longer continue in the `3.0` generation from this point forward.
 
-See the https://github.com/spring-projects/spring-data-geode#notice[NOTICE] on the Spring Data for Apache Geode (SDG) project page
-on GitHub for more details.
+See the https://github.com/spring-projects/spring-data-geode#notice[NOTICE] posted on the Spring Data for Apache Geode (SDG) GitHub project page for more details.
 
 The following summarizes the changes in SDG `3.0`, which include, but is not limited to:
 
