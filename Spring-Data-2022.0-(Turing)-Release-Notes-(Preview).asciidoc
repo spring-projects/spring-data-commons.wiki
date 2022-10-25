@@ -227,6 +227,12 @@ The `CassandraMappingContext` bean is now renamed to `cassandraMappingContext` f
 
 We now provide a ``CompletableFuture``-based asynchronous Template API for CQL and entity operations. The ``ListenableFuture``-future API is now deprecated and moved to `legacy` subpackages for easier migration.
 
+=== Observability instrumentation
+
+Getting insights from an application component about its operations, timing, and relation to application code is crucial to understand latency.
+Spring Data Cassandra ships with a Micrometer instrumentation for the Cassandra driver to collect observations during Cassandra interaction.
+Once the integration is set up, Micrometer will create meters and spans (for distributed tracing) for each Cassandra query.
+
 [[geode]]
 == Spring Data for Apache Geode - 3.0
 
