@@ -6,12 +6,13 @@ Favors convention over configuration and is designed to get you up and running a
 See [spring.io/projects/spring-data](https://spring.io/projects/spring-data) for details.
 
 ## Supported Versions
-Spring Data [[2021.2 (Raj)|Spring-Data-2021.2-(Raj)-Release-Notes]] and [[2021.1 (Q)|Spring-Data-2021.1-(Q)-Release-Notes]] are the actively maintained versions. See the version pages for further details and EOL dates.
+Spring Data [[2022.0 (Turing)|Spring-Data-2022.0-(Turing)-Release-Notes]], [[2021.2 (Raj)|Spring-Data-2021.2-(Raj)-Release-Notes]] and [[2021.1 (Q)|Spring-Data-2021.1-(Q)-Release-Notes]] are the actively maintained versions. See the version pages for further details and EOL dates.
 
 ## Release Notes
 
 See the following release notes for upgrade instructions and new and noteworthy features:
 
+* [[Spring Data 2022.0 (Turing) Release Notes|Spring-Data-2022.0-(Turing)-Release-Notes]]
 * [[Spring Data 2021.2 (Raj) Release Notes|Spring-Data-2021.2-(Raj)-Release-Notes]]
 * [[Spring Data 2021.1 (Q) Release Notes|Spring-Data-2021.1-(Q)-Release-Notes]]
 * [[Spring Data 2021.0 (Pascal) Release Notes|Release-Train-2021.0-(Pascal)]]
