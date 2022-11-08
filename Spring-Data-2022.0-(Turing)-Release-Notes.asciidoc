@@ -1,15 +1,21 @@
 = General Themes
 
-* Direct projections
-* Property-specific converters
+* Upgrade to Java 17 baseline
+* Upgrade to Spring Framework 6
+* Upgrade to Jakarta EE 10
+* Ship Ahead-of-Time processing and reflection hints for Graal Native Image compilation
+* Refine repository interface arrangement
+* Merge of Spring Data Envers into Spring Data JPA repository
+* Merge of Spring Data R2DBC into Spring Data Relational repository
 
 = Participating Modules
 
 [%collapsible]
 ====
-* Spring Data Build - 2.7
+* Spring Data Build - 3.0
 * <<commons>>
 * <<jpa>>
+* <<relational>>
 * <<mongodb>>
 * <<neo4j>>
 * <<elasticsearch>>
@@ -20,311 +26,285 @@
 * <<rest>>
 * <<keyvalue>>
 * <<ldap>>
-* <<jdbc>>
-* <<r2dbc>>
-* <<envers>>
 ====
 
 = New and Noteworthy
 
 [[commons]]
-== Spring Data Commons - 2.7
+== Spring Data Commons - 3.0
 
-=== Configuration of class loader in `SimpleTypeInformationMapper`
+=== Upgrade Java baseline to Java 17
 
-`SimpleTypeInformationMapper` now accepts a `ClassLoader` to ensure class visibility from the type mapper when resolving a class name into a class. Arrangements without a configured class loader fall back to the context or system class loader which might not have access to a custom class loader (such as Spring Boot's AppClassLoader) and that can lead to non-resolvable type hints when reading an entity on e.g. the `ForkJoinPool`.
+Spring Data now requires Java 17 as a baseline. All code is being compiled using Java 17 bytecode.
 
-=== Infrastructure to introspect a projection type
+=== Upgrade Jakarta baseline to Jakarta EE 10
 
-`EntityProjection` provides an API to introspect projection types in the context of an entity to determine which property paths to consider during loading.
+Spring Data now compiles against Jakarta EE 10 and the `jakarta.*` packages instead of `javax.*` (e.g. `jakarta.persistence` instead of `javax.persistence`).
 
-=== Infrastructure to support property-specific value converters
+=== New CRUD repository interfaces that return List instead of Iterable
 
-Property-based converters allow to specify conversion instructions on a per property basis either declarative, via `@ValueConverter`, or programmatically by registering a `PropertyValueConverter` for a specific field.
+Spring Data offers new variants of the CRUD repositories.
+These return a List for methods that return multiple entities:
 
-[source,java]
-----
-public class Person {
-  // ...
-  @ValueConverter(EncryptingValueConverter.class)
-  String ssn;
-}
-----
+* `ListCrudRepository` 
+* `ListQuerydslPredicateExecutor`
+* `ListQueryByExampleExecutor` 
+
+They can be used as a drop-in replacement for the interfaces of same name but without the `List` prefix.
+
+=== Sorting repositories no longer inherit from CRUD repositories.
+
+Sorting repositories no longer extend their respective CRUD repository.
+If one requires the old behavior one must extend not only the sorting repository, but also the respective CRUD repository explicitly.
+This was done so the sorting support could easily be combined with the List repositories introduced above.
+
+The affected interfaces are:
+
+* `PagingAndSortingRepository` no longer extends `CrudRepository`
+* `ReactiveSortingRepository` no longer extends `ReactiveCrudRepository`
+* `CoroutineSortingRepository` no longer extends `CoroutineCrudRepository`
+* `RxJavaSortingRepository` no longer extends `RxJavaCrudRepository`
+
+=== Consistent behavior of delete methods that fail to delete anything
+
+In the past, the behavior of delete methods that did affect zero rows was different in different modules.
+We made the behavior consistent following these rules:
+
+* `deleteById(ID id)` should not throw an exception when no entity gets deleted.
+* `delete(T t)` should throw a `OptimisticLockingException` exactly if nothing was deleted and the entity has a version property and no exception otherwise.
+
+The behavior of the various modules should get adopted for the 3.0 release.
+
+=== Revised constructor discovery for Java Records
+
+We fall back to the canonical constructor when using Java Records, and we cannot disambiguate which constructor to use. This approach aligns with the primary constructor resolution scheme when using Kotlin data classes.
+
+=== Removal of Joda Time and ThreeTenBackport support
+
+Joda Time and ThreeTenBackport are no longer supported for temporal type conversions and general operations such as auditing. Please use Java's built-in JSR-310 time types from the `java.time` package.
+
+=== Removal of RxJava 1 and 2 support
+
+RxJava 1 and 2 types are no longer supported when declaring reactive repository declarations. Please use either Project Reactor of RxJava 3 instead.
+
+=== Refine `@PageableDefault` and `@SortDefault` annotations
+
+`@SortDefault` is now repeatable and can be used multiple times without container annotation. Annotation attributes are evaluated through `MergedAnnotations` allowing the usage of meta-annotations and leveraging attribute aliasing.
+
+=== Removal of deprecated public API
+
+API that was removed: 
+
+* `EntityInstantiator` in the `o.s.d.convert` package. Use the entity instantiators in the `o.s.d.mapping.model` as replacement.
+* `PageableExecutionUtils` in the `o.s.d.repository.support` package. The utility was moved into the `o.s.d.support` package.
+* Removal (or encapsulation) of various deprecated methods or constructors, such as `Lazy` constructor, methods on `ReactiveWrappers` and others.
 
 [[jpa]]
-== Spring Data JPA - 2.7
+== Spring Data JPA - 3.0
 
-=== Add support for DTO projections on derived query methods.
+=== Upgrade to Hibernate 6
 
-In case a derived query uses a DTO, we now create a select clause that uses a constructor expression for the DTO type. This wasn't supported before and expected either an interface-based projection or an explicit query using a constructor expression.
+Spring Data JPA is now built against Hibernate 6. For issues to expect, have a look at https://github.com/spring-projects/spring-data-jpa/issues/2423[this ticket].
 
-=== `JpaRepository.getReferenceById` replaces `JpaRepository.getById`
-We introduced `JpaRepository.getReferenceById` as a replacement for `JpaRepository.getById`, which should make the difference to `JpaRepository.findById` more obvious.
-
-=== Ignore fields with Optional.empty when performing Query by Example.
-
-=== Improved support for `IdClass` by fixing corner cases that failed in the past.
-
-Entity classes with an `IdClass` for primary key caused problems with the latest Hibernate versions and also did not work with `deleteAllByIdInBatch`. Both issues are now fixed.
-
-=== `exists` method in `JpaSpecificationExecutor`
-
-You can now check for the existence of entities specified by a `Specification` using `JpaSpecificationExecutor.exists`.
-
-=== `ignoreCase` operators now use `lower()` functions across the board
+=== ignoreCase operators now consistently use `lower()` functions
 
 When you use an `ignoreCase` operator, whether that's with standard finders, JSqlParser, Querydsl, or Query by Example, all will `lower` the selected column, so you only need to maintain one index. If you currently have an index built for `upper`, you can either remove it or replace it with a proper one.
 
+[[relational]]
+== Spring Data Relational - 3.0
+
+=== Spring Data JDBC
+
+==== Consistent behavior of DML operations that do affect zero rows.
+
+This behavior was modified to match that of other Spring Data modules.
+
+Delete operations that receive a version attribute throw an `OptimisticFailureException` when they delete zero rows.
+Otherwise, the NOOP delete gets silently ignored.
+
+Save operations that receive a version attribute throw an `OptimisticFailureException` when they affect zero rows.
+
+These exceptions are no longer wrapped in a `DbActionExecutionException`. 
+
+Note that save operations that are determined to be an update because the aggregate is not new will still throw an `IncorrectUpdateSemanticsDataAccessException` if they fail to update any row.
+This is somewhat asymmetric to the delete-behavior.
+But with a delete the intended result is achieved: the aggregate is gone from the database.
+For save operations the intended result is not achieved, hence the exception.
+
+==== Query By Example Support
+
+Spring Data JDBC now supports Query By Example.
+
+==== Events and Callbacks
+
+With the introduction of `BeforeConvertCallback` and `BeforeConvertEvent` those should have been used for Id generation for new aggregates which don't get an id from the database. By accident it was still possible to use `BeforeSaveCallback` or the respective event for this purpose. We from now on only support `BeforeConvertCallback` and `BeforeConvertEvent` for this purpose.
+
+==== SpEL support
+
+Spring Data JDBC now does support SpEL expressions in `@Query` annotations and named queries.
+It works just as for Spring Data JPA so you can refer to https://spring.io/blog/2014/07/15/spel-support-in-spring-data-jpa-query-definitions for more details how to use this feature.
+
+==== Change in Naming for Foreign Key Relationships
+
+Before 3.0. references from entity tables back to their owning entity where based on the entity name, although on might expect the table name to be used.
+Starting with 3.0. Spring Data JDBC does indeed use the table name, which might be specified in a `@Table` annotation as default.
+
+You may control this behaviour by https://docs.spring.io/spring-data/jdbc/docs/3.0.0-RC1/api/org/springframework/data/relational/core/mapping/DefaultNamingStrategy.html#setForeignKeyNaming(org.springframework.data.relational.core.mapping.ForeignKeyNaming)[setting the `ForeignKeyNaming` in the `DefaultNamingStrategy`].
+
+==== Mybatis integration
+
+Since at the time of the M4 release only snapshot releases of mybatis-spring 2.1 are available we decided to downgrade to 2.0.7. for the M4 release. Unfortunately that release is not compatible with the current milestone of Spring Framework and therefore the MyBatis integration is broken. If you want to use MyBatis with this release, manually add a dependency to mybatis-spring 2.1.0-SNAPSHOT or later.
+
+=== Spring Data R2DBC
+
+==== Upgrade to R2DBC 1.0
+
+Spring Data R2DBC has upgraded to R2DBC `1.0.0.RELEASE` and is compatible with R2DBC 1.0 drivers only. Due to API incompatibilities, R2DBC 0.8 and 0.9 drivers cannot be used. Driver usage requires an upgraded driver that complies with R2DBC 1.0.
+
 [[mongodb]]
-== Spring Data MongoDB - 3.4
+== Spring Data MongoDB - 4.0
 
-=== Direct projections
+=== Upgrade to MongoDB Server 6.0
 
-The projection support through `MongoTemplate` and its reactive variant are refined supporting nested projections directly on the converter-level allowing to avoid superfluous and partial entity creation as interface projections are backed by a map. DTO projections are read directly into the DTO type.
+The build now verifies compatibility against MongoDB Server 6.0 using MongoDB Driver 4.7.
 
-=== Repository Update Methods
+=== Revise `MongoTemplate` Stream API
 
-Modifying documents is supported via the `@Update` annotation that, when added to a repository finder method, will run the defined expression against all matching documents, returning the number of updated ones.
+Methods on the `MongoTemplate` API allowing streaming-oriented result consumption for `find` and `aggregate` operations now return a Java 8 `Stream` to simplify result consumption as a stream. Previously, these methods returned `CloseableIterator`. Note that the returned `Stream` must be closed so consumption with `try-with-resources` can be used in these cases:
+
+[source,java]
+----
+try (Stream<Person> stream = mongoTemplate.stream(query, Person.class)) {
+  // consume stream
+}
+----
+
+=== Enhanced Aggregation Framework Support
+
+The release provides support for in MongoDB 6 newly added aggregation operators and closes the gap for some missing ones targeting the 5.2 server generation. Operators like `$bottom`, `$bottomN`, `$firstN`, `$lastN`, `$top` as well as pipeline stages like `$densify` and many more are available via dedicated builders in the java API.
 
 [source,java]
 ----
-@Update("{ '$inc' : { 'visits' : ?1 } }")
-long findAndIncrementVisitsByLastname(String lastname, int increment);
-
-@Update(pipeline = {"{ '$set' : { 'visits' : { '$add' : [ '$visits', ?1 ] } } }"})
-long findAndIncrementVisitsViaPipelineByLastname(String lastname, int increment);
-
-@Query("{ 'lastname' : ?0 }")
-@Update("{ '$inc' : { 'visits' : ?1 } }")
-long updateAllByLastname(String lastname, int increment);
+DensifyOperation.builder()
+    .densify("ts")
+    .range(Range.bounded("2022-08-01", "2021-08-02")
+    .incrementBy(1)
+    .unit(HOUR)).build();
 ----
 
-=== Property specific converters
+=== Observability instrumentation
 
-The MongoDB Data module leverages the commons infrastructure to provide a store specific value conversion implementation via `MongoValueConverter` and the `MongoConversionContext`.
-Next to the declarative approach using `@ValueConverter`, `MongoCustomConversions` allows programmatic registration of converter implementations that are only applied to defined properties.
-
-[source,java]
----- 
-MongoCustomConversions.create(it -> {
-  it.configurePropertyConversions(registrar -> {
-    registrar.registerConverter(Person.class, "ssn", new MongoValueConverter<>() { ... });
-  })
-})
-----
-
+Getting insights from an application component about its operations, timing, and relation to application code is crucial to understand latency.
+Spring Data MongoDB ships with a Micrometer instrumentation for the MongoDB driver to collect observations during MongoDB interaction.
+Once the integration is set up, Micrometer will create meters and spans (for distributed tracing) for each MongoDB operation.
 
 [[neo4j]]
-== Spring Data Neo4j - 6.3
+== Spring Data Neo4j - 7.0
 
 [[neo4j.impersonation]]
 === Impersonation
 
 
 [[elasticsearch]]
-== Spring Data Elasticsearch - 4.4
+== Spring Data Elasticsearch - 5.0
 
-**M1**
+=== Use the new Elasticsearch client
 
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/1995[[.line-through\]##1995#] - RestStatusException detail in v4.3.0.
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/1997[[.line-through\]##1997#] - IndexOutOfBoundsException when try to map inner hits with no results returned.
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/2015[[.line-through\]##2015#] - Totalhits support for ReactiveSearchOperations.
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/2000[[.line-through\]##2000#] - Migrate off SLF4J to Spring JCL.
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/2004[[.line-through\]##2004#] - Add support for stored fields.
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/2020[[.line-through\]##2020#] - Upgrade to Elasticsearch 7.16.0.
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/2024[[.line-through\]##2024#] - Fix mapping of FieldType.TokenCount.
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/2030[[.line-through\]##2030#] - Upgrade to Elasticsearch 7.16.1.
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/2034[[.line-through\]##2034#] - Upgrade to Elasticsearch 7.16.2.
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/2009[[.line-through\]##2009#] - Add AfterLoad callback.
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/1529[[.line-through\]##1529#] - Implement support for reindex API.
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/2075[[.line-through\]##2075#] - RequestFactory.toElasticsearchIndicesOptions fails on empty options or wildcard states.
-
-**M2**
-
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/2059[[.line-through\]##2059#] - Upgrade to Elasticsearch 7.16.2.
-
-**M3**
-
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/2077[[.line-through\]##2077#] - Upgrade to Elasticsearch 7.17.0.
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/2043[[.line-through\]##2043#] - Allow to index documents to different indices in a bulk request.
-
-**M4**
-
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/2025[[.line-through\]##2025#] - Potential throwing of the blocking exception.
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/2108[[.line-through\]##2108#] - Upgrade to Elasticsearch 7.17.1.
-
-**RC1**
-
-* https://github.com/spring-projects/spring-data-elasticsearch/issues/2130[[.line-through\]##2130#] - Upgrade to Elasticsearch 7.17.2.
+Spring Data Elasticsearch now uses the new Elasticsearch client that was released in December 2021. The old implementation using the deprecated `RestHighLevelClient` is still optional (and deprecated) available. 
 
 [[couchbase]]
-== Spring Data Couchbase - 4.4
+== Spring Data Couchbase - 5.0
 
 
 [[cassandra]]
-== Spring Data for Apache Cassandra - 3.4
+== Spring Data for Apache Cassandra - 4.0
 
-=== Direct projections
+=== Rename `CassandraMappingContext` bean name
 
-The projection support through `CassandraTemplate` and its reactive variant are refined supporting nested projections directly on the converter-level allowing to avoid superfluous and partial entity creation as interface projections are backed by a map. DTO projections are read directly into the DTO type.
+The `CassandraMappingContext` bean is now renamed to `cassandraMappingContext` from previously `cassandraMapping` for a consistent naming scheme across all Spring Data modules. This change is also reflected when using the XML Namespace configuration.
 
-=== CQL Preparation Method Changed
+=== Introduce `CompletableFuture` Template API variant
 
-We now use `prepare(String)` to prepare CQL statements to prevent cache pollution with bind values. The Cassandra driver holds 
-`SimpleStatement` as a cache key so that all associated bind values are kept in the prepared statement cache. 
+We now provide a ``CompletableFuture``-based asynchronous Template API for CQL and entity operations. The ``ListenableFuture``-future API is now deprecated and moved to `legacy` subpackages for easier migration.
 
-As statement options (page size, paging state, consistency level) are not retained in the `PreparedStatement` when preparing plain CQL, statement options are copied during the `bind` operation from the source statement to `BoundStatement`.
+=== Observability instrumentation
 
-If you wish to use the `prepare(Statement)` method, then subclass the `CassandraTemplate` (or its asynchronous and reactive variants) class, override the `createPreparedStatementHandler(…)` hook method and provide your customized `PreparedStatementHandler` to prepare statements.
-
-=== Allow suspending schema metadata while performing `SchemaAction`
-
-Schema metadata can be now suspended through `SessionFactoryFactoryBean` when performing schema actions (creation of tables, drops of tables) within the lifecycle methods. Suspending the metadata delays schema refreshes until after finishing schema actions to avoid schema agreement and therefore to speed up the schema changes.
-
-Also, the schema refresh is now tied to whether schema metadata is enabled through the driver configuration to skip schema refresh if it is not enabled.
+Getting insights from an application component about its operations, timing, and relation to application code is crucial to understand latency.
+Spring Data Cassandra ships with a Micrometer instrumentation for the Cassandra driver to collect observations during Cassandra interaction.
+Once the integration is set up, Micrometer will create meters and spans (for distributed tracing) for each Cassandra query.
 
 [[geode]]
-== Spring Data for Apache Geode - 2.7
+== Spring Data for Apache Geode - 3.0
+
+As of Spring Data `2022.0.0-RC1` (_Turing_-RC1) / `3.0.0-RC1`, the _Spring Data for Apache Geode_ (SDG) module has been removed from
+the Spring Data BOM and Spring Data release train. SDG will no longer continue in the `3.0` generation from this point forward.
+
+See the https://github.com/spring-projects/spring-data-geode#notice[NOTICE] posted on the Spring Data for Apache Geode (SDG) GitHub project page for more details.
+
+The following summarizes the changes in SDG `3.0`, which include, but is not limited to:
+
+* Enhanced support for Locator Security; https://github.com/spring-projects/spring-data-geode/issues/621[Issue #621].
+* Enables users to explicitly declare and register types when using PDX serialization; https://github.com/spring-projects/spring-data-geode/issues/619[Issue #619].
+* Upgrades to a Java 17 baseline.
+* Upgrades to a Jakarta EE 9 baseline; https://github.com/spring-projects/spring-data-geode/issues/539[Issue #539].
+* Upgrades to Apache Geode `1.15`; https://github.com/spring-projects/spring-data-geode/issues/604[Issue #604].
+* Upgrades to Apache Shiro `1.9.1`; https://github.com/spring-projects/spring-data-geode/issues/605[Issue #605].
+* Upgrades to Micrometer `1.10`; https://github.com/spring-projects/spring-data-geode/issues/607[Issue #607].
+
+All these features will be present in the new SDG `2.8` version.
 
 
 [[redis]]
-== Spring Data Redis - 2.7
+== Spring Data Redis - 3.0
 
-=== ACL support for Sentinel Configuration
+=== Observability instrumentation for Lettuce driver
 
-When using Redis 6, you can now authenticate with Redis Sentinel using ACL authentication by providing the username in addition to the Sentinel password. Both clients, Jedis and Lettuce, will use the ACL authentication method when the username is configured.
+Getting insights from an application component about its operations, timing, and relation to application code is crucial to understand latency.
+Spring Data Redis ships with a Micrometer instrumentation for the Lettuce driver to collect observations during Redis interaction.
+Once the integration is set up, Micrometer will create meters and spans (for distributed tracing) for each Redis command.
 
-=== Revised `RedisMessageListenerContainer`
+=== Provide read/write customization hooks for `GenericJackson2JsonRedisSerializer` and `Jackson2JsonRedisSerializer`
 
-With this release we rewrote the internals of `RedisMessageListenerContainer` concerning subscriptions and lifecycle state transitioning behavior. Essentially, `start()` and `stop()` methods are now blocking until subscriptions are fully established and on shutdown until subscriptions are unregistered.
+Both Jackson serializers can now be customized with reading and write functions to allow for improved serialization behavior. A use-case for customization is to use JSON views for serialization to limit the properties to serialize.
 
-The previous implementation suffered from potential race conditions if the container was starting up and concurrently listeners were registered. The race can no longer happen as the `start()` method is guarded against concurrent calls from multiple threads and the `start()` method returns once the container is fully started. As consequence, when using `RedisMessageListenerContainer` within a Spring context, the context startup/shutdown phase may take a bit longer due to the prolonged synchronization.
+```java
+GenericJackson2JsonRedisSerializer serializer = new GenericJackson2JsonRedisSerializer(new ObjectMapper(),
+		JacksonObjectReader.create(), (mapper, source) -> {
+			return mapper.writerWithView(…).writeValueAsBytes(source);
+		});
+```
 
+=== Upgrade to Jedis 4
+
+We've upgraded to Jedis 4 as part of the dependency revision. Jedis 4 has reorganized its package structure, so an upgrade required breaking changes within the Jedis integration components.
+Jedis 4 imposes a limitation: Pipelining can no longer be used together with transactions. Code can either use pipelining or transactions but not both. The documentation contains details regarding https://docs.spring.io/spring-data/redis/docs/3.0.0-M5/reference/html/#redis:connectors:overview[Feature Availability across Redis Connectors].
+
+=== Deprecations and Removals
+
+For quite a while we planned to deprecate our own `org.springframework.data.redis.connection.RedisZSetCommands.Range` type in favor of Spring Data Commons' `Range` type to avoid code duplications. We also had several types such as `Aggregate` or `Tuple` that were heavily bound to `RedisZSetCommands` while these were also used in other parts of the framework. We https://docs.spring.io/spring-data/redis/docs/3.0.0-M5/reference/html/#upgrading.2-to-3[refactored some of the types to top-level types] and updated existing method signatures.
+
+We also removed long-deprecated code such as `LettucePool`, the `Version` type, and `AuthenticatingRedisClient`. You can find details about the deprecated classes and their replacement in the link:https://docs.spring.io/spring-data/redis/docs/3.0.0-M5/reference/html/#upgrading.2-to-3[reference documentation].
 
 [[keyvalue]]
-== Spring Data KeyValue - 2.7
+== Spring Data KeyValue - 3.0
 
 
 [[rest]]
-== Spring Data REST - 3.7
+== Spring Data REST - 4.0
 
 
 [[ldap]]
-== Spring Data LDAP - 2.7
-
-
-[[jdbc]]
-== Spring Data JDBC - 2.4
-
-=== Multiple inserts for a single aggregate get batched.
-
-When an aggregate contains a one to many relationship the inserts for the referenced entity now get executed using JDBC batch operations.
-Batch operations are only enabled when the no ids need to get generated by the database or when the database supports returning multiple ids for batched statements.
-
-Note that some database drivers need special directives in order to benefit from batch operations. Please, check your database documentation.
-
-=== Support for Postgres Geometry Data Types.
-
-You may now use the proprietary geometry data types `PGpoint`, `PGbox`, `PGcircle`, `PGline`, `PGpath`, `PGpolygon`, and `PGlseg` offered by Postgres and they will be passed directly to the JDBC driver.
-
-=== Full Support for Id only entities.
-
-Aggregate roots that only contain an id plus collections or direct references map to a table with just the id column.
-In the past those couldn't be handled by some databases. 
-They now work with all supported databases.
- 
-Inserts for Id only properties, including those that only contain collections, are now supported for all supported databases.
-
-If you are maintaining a `Dialect` for other databases you might take a look at the https://github.com/spring-projects/spring-data-jdbc/commit/7551cbd763422e1152a9d1eeab2108fd296fed78#diff-be837dd7f3c488298d6bbb7437654616edfff68a6d2cfb2b621bcf265f5bfa16R157[`SqlServerDialect`] for an example how to implement that.
-
-=== `@Lock` for derived queries
-
-For derived queries you may now provide a `@Lock` annotation in order to obtain pessimistic locks when executing the query.
-A method declaration like this one:
-
-```java
-interface UserRepository extends CrudRepository<User, Long> {
-
-  @Lock(LockMode.PESSIMISTIC_READ)
-  List<User> findByLastname(String lastname);
-}
-```
-
-will result in a SQL query similar to this one being generated.
-
-```sql
-Select * from user u where u.lastname = lastname LOCK IN SHARE MODE
-```
-
-The exact syntax of the query will depend on the dialect.
-Requesting a `PESSIMISTIC_READ` lock might for some databases result in a `PESSIMISRIC_WRITE` lock.
-
-=== Null Precedence. 
-
-Null precedence (`NULLS_FIRST`, `NULLS_LAST`) is now supported if the underlying database supports it.
-You may now supply a `Sort` like this `Sort.by(new Sort.Order(Sort.Direction.ASC, "name", Sort.NullHandling.NULLS_LAST))` to any method that accepts a `Sort` and expect the result being properly sorted. 
-This includes providing such a `Sort` as a part of a `Pageable`. 
-
-=== Support for H2 version 2.0.202.
-
-=== Specify a schema in a `@Table` annotation.	
-
-The `@Table` annotation now offers an attribute to specify a schema where the table resides.
-
-```java
-@Table(schema = "MY_SCHEMA")
-static class EntityWithSchemaFromNamingStrategy {
-    @Id private Long id;
-}
-```
-This works with or without an explicitly specified table name.
-```java
-@Table(schema = "MY_SCHEMA", name = "A_TABLE_NAME")
-static class EntityWithExplicitSchema {
-    @Id private Long id;
-}
-```
-
-[[r2dbc]]
-== Spring Data R2DBC - 1.5
-
-=== Compatibility with R2DBC 0.9
-
-Spring Data R2DBC can be used with R2DBC 0.9. To use R2DBC 0.9 you require an R2DBC 0.9-compatible driver and you need to upgrade the specification interface to `0.9.0.RELEASE`. When using Maven, your `pom.xml` could contain the following dependencies:
-
-
-[source,xml]
-----
-<dependencies>
-
-  <dependency>
-    <groupId>io.r2dbc</groupId>
-    <artifactId>r2dbc-spi</artifactId>
-    <version>0.9.0.RELEASE</version>
-  </dependency>
-
-  <dependency>
-    <groupId>org.postgresql</groupId>
-    <artifactId>r2dbc-postgresql</artifactId>
-    <version>0.9.0.RELEASE</version>
-  </dependency>
-
-</dependencies>
-----
-
-
-
-[[envers]]
-== Spring Data Envers - 2.7
-
+== Spring Data LDAP - 3.0
 
 
 = Release Dates
 
 * M1 - Jan 14, 2022
-* M2 - Feb 18, 2022
-* M3 - Mar 18, 2022
-* RC1 - Apr 14, 2022
-* GA - May 13, 2022
-* OSS Support until: May 2023
-* End of Life: Aug 2024.
+* M2/M3 - Mar 18, 2022
+* M4 - May 13, 2022
+* M5 - Jul 15, 2022
+* M6 - Sept 16, 2022
+* RC1 - Oct 14, 2022
+* GA - Nov 18, 2022
+* OSS Support until: tbd
+* End of Life: tbd.
