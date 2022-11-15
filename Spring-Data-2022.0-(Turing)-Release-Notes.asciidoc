@@ -3,7 +3,7 @@
 * Upgrade to Java 17 baseline
 * Upgrade to Spring Framework 6
 * Upgrade to Jakarta EE 10
-* Ship Ahead-of-Time processing and reflection hints for Graal Native Image compilation
+* Ahead-of-Time processing and reflection hints for Graal Native Image compilation
 * Refine repository interface arrangement
 * Merge of Spring Data Envers into Spring Data JPA repository
 * Merge of Spring Data R2DBC into Spring Data Relational repository
