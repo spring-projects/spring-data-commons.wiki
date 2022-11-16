@@ -152,6 +152,15 @@ Starting with 3.0. Spring Data JDBC does indeed use the table name, which might 
 
 You may control this behaviour by https://docs.spring.io/spring-data/jdbc/docs/3.0.0-RC1/api/org/springframework/data/relational/core/mapping/DefaultNamingStrategy.html#setForeignKeyNaming(org.springframework.data.relational.core.mapping.ForeignKeyNaming)[setting the `ForeignKeyNaming` in the `DefaultNamingStrategy`].
 
+==== `@InsertOnlyProperty`.
+
+You may now annotate properties of the aggregate root with `@InsertOnlyProperty`.
+Properties annotated in such way will be written to the database only during insert operations, but they will not be updated afterwards. 
+
+==== Batch operations.
+
+Spring Data JDBC now tries to batch SQL operations. If supported by the JDBC driver this should result in fewer roundtrips to the database and therefore better performance for write operations.
+
 ==== Mybatis integration
 
 Since at the time of the M4 release only snapshot releases of mybatis-spring 2.1 are available we decided to downgrade to 2.0.7. for the M4 release. Unfortunately that release is not compatible with the current milestone of Spring Framework and therefore the MyBatis integration is broken. If you want to use MyBatis with this release, manually add a dependency to mybatis-spring 2.1.0-SNAPSHOT or later.
