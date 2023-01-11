@@ -326,5 +326,5 @@ Spring Data R2DBC can be used with R2DBC 0.9. To use R2DBC 0.9 you require an R2
 * M3 - Mar 18, 2022
 * RC1 - Apr 14, 2022
 * GA - May 13, 2022
-* OSS Support until: May 2023
-* End of Life: Aug 2024.
+* OSS Support until: Nov 2023
+* End of Life: Feb 2025
