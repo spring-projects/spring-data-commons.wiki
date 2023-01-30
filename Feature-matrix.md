@@ -87,7 +87,7 @@ The following tables provide a quick overview over the features available in the
         </tr>
         <tr>
             <th>Pagination support</th>
-            <td><code>o</code></td>
+            <td>:o:</td>
             <td>:white_check_mark:</td>
             <td>:white_check_mark:</td>
             <td>:grey_exclamation:</td>
@@ -108,7 +108,7 @@ The following tables provide a quick overview over the features available in the
             <td>:white_check_mark:</td>
             <td>:white_check_mark:</td>
             <td>:white_check_mark:</td>
-            <td><code>o</code></td>
+            <td>:o:</td>
             <td>:white_check_mark:</td>
             <td>:white_check_mark:</td>
         </tr>
