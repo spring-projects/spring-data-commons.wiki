@@ -123,7 +123,7 @@ The following tables provide a quick overview over the features available in the
     <thead>
         <tr>
             <th></th>
-            <th><a href="https://github.com/spring-projects/spring-data-elasticsearch">lasticsearch</a></th>
+            <th><a href="https://github.com/spring-projects/spring-data-elasticsearch">Elasticsearch</a></th>
             <th><a href="https://github.com/spring-projects/spring-data-couchbase">Couchbase</a></th>
             <th><a href="https://github.com/spring-projects/spring-data-neo4j">Neo4j</a></th>
             <th><a href="https://github.com/whirlwind-match/fuzzydb-spring">SD FuzzyDB</a></th>
