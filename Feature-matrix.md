@@ -13,7 +13,7 @@ The following tables provide a quick overview over the features available in the
             <th><a href="https://github.com/spring-projects/spring-data-commons">Commons</a></th>
             <th><a href="https://github.com/spring-projects/spring-data-jpa">JPA</a></th>
             <th><a href="https://github.com/spring-projects/spring-data-mongodb">MongoDB</a></th>
-            <th><a href="https://github.com/spring-projects/spring-gemfire">Gemfire</a></th>
+            <th><a href="https://github.com/spring-projects/spring-data-gemfire">Gemfire</a></th>
             <th><a href="https://github.com/spring-projects/spring-data-redis">Redis</a></th>
             <th><a href="https://github.com/spring-projects/spring-data-cassandra">Cassandra</a></th>
         <tr>
