@@ -1,0 +1,72 @@
+= General Themes
+
+* AOT reflection Hints for Querydsl Q classes
+* Add support for Kotlin Inline classes
+* Add keyset-based pagination for MongoDB and JPA modules
+
+= Participating Modules
+
+[%collapsible]
+====
+* Spring Data Build - 3.1
+* <<commons>>
+* <<jpa>>
+* <<relational>>
+* <<mongodb>>
+* <<neo4j>>
+* <<elasticsearch>>
+* <<couchbase>>
+* <<cassandra>>
+* <<redis>>
+* <<rest>>
+* <<keyvalue>>
+* <<ldap>>
+====
+
+= New and Noteworthy
+
+[[commons]]
+== Spring Data Commons - 3.1
+
+[[jpa]]
+== Spring Data JPA - 3.1
+
+[[relational]]
+== Spring Data Relational - 3.1
+
+[[mongodb]]
+== Spring Data MongoDB - 4.1
+
+[[neo4j]]
+== Spring Data Neo4j - 7.1
+
+[[elasticsearch]]
+== Spring Data Elasticsearch - 5.1
+
+[[couchbase]]
+== Spring Data Couchbase - 5.1
+
+[[cassandra]]
+== Spring Data for Apache Cassandra - 4.1
+
+[[redis]]
+== Spring Data Redis - 3.1
+
+[[keyvalue]]
+== Spring Data KeyValue - 3.1
+
+[[rest]]
+== Spring Data REST - 4.1
+
+[[ldap]]
+== Spring Data LDAP - 3.1
+
+
+= Release Dates
+
+* M1 - Feb 17, 2023
+* M2 - March 17, 2023
+* RC1 - April 14, 2023
+* GA - May 12, 2023
+* OSS Support until: May 2024
+* End of Life: Aug 2025
