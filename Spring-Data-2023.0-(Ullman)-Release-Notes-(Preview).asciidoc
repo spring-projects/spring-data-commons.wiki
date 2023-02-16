@@ -37,6 +37,24 @@
 [[mongodb]]
 == Spring Data MongoDB - 4.1
 
+=== Improved ReadPreference & ReadConcern handling
+
+New API now allows to define both, the `ReadPreference`, how the client routes an operation to members of a replica set, as well as the `ReadConcern`, that controls read consistency and isolation level, for queries, aggregations and geonear operations.
+
+=== Support for `let` and `pipeline` in $lookup aggregation stage
+
+The newly introduced options allow to make use of MongoDB's ability to perform https://www.mongodb.com/docs/upcoming/reference/operator/aggregation/lookup/#correlated-subqueries-using-concise-syntax[correlated-subqueries] which also removes the need for an equality match on the foreign fields.
+
+[source,java]
+----
+Aggregation.lookup().from("restaurants")
+    .localField("restaurant_name")
+    .foreignField("name")
+    .let(newVariable("orders_drink").forField("drink"))
+    .pipeline(match(ctx -> new Document("$expr", new Document("$in", List.of("$$orders_drink", "$beverages")))))
+    .as("matches");
+----
+
 [[neo4j]]
 == Spring Data Neo4j - 7.1
 
