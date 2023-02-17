@@ -82,8 +82,8 @@ Aggregation.lookup().from("restaurants")
 
 = Release Dates
 
-* M1 - Feb 17, 2023
-* M2 - March 17, 2023
+* M1/M2 - Feb 17, 2023
+* M3 - March 17, 2023
 * RC1 - April 14, 2023
 * GA - May 12, 2023
 * OSS Support until: May 2024
