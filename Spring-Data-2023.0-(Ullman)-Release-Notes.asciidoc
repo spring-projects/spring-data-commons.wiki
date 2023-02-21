@@ -74,5 +74,5 @@ If not, it will stay a `204`.
 * M3 - Mar 17, 2022
 * RC1 - Apr 14, 2022
 * GA - May 12, 2022
-* OSS Support until: TBA
-* End of Life: TBA
+* OSS Support until: May 18, 2024
+* End of Life: Aug 18 2025
