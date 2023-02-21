@@ -1,0 +1,78 @@
+= General Themes
+
+* …
+
+= Participating Modules
+
+[%collapsible]
+====
+* Spring Data Build - 3.1
+* <<commons>>
+* <<jpa>>
+* <<relational>>
+* <<mongodb>>
+* <<neo4j>>
+* <<elasticsearch>>
+* <<couchbase>>
+* <<cassandra>>
+* <<geode>>
+* <<redis>>
+* <<rest>>
+* <<keyvalue>>
+* <<ldap>>
+====
+
+= New and Noteworthy
+
+[[commons]]
+== Spring Data Commons - 3.1
+
+[[jpa]]
+== Spring Data JPA - 3.1
+
+[[relational]]
+== Spring Data Relational - 3.1
+
+[[mongodb]]
+== Spring Data MongoDB - 4.1
+
+[[neo4j]]
+== Spring Data Neo4j - 7.1
+
+[[elasticsearch]]
+== Spring Data Elasticsearch - 5.1
+
+[[couchbase]]
+== Spring Data Couchbase - 5.1
+
+[[cassandra]]
+== Spring Data for Apache Cassandra - 4.1
+
+[[redis]]
+== Spring Data Redis - 3.1
+
+[[keyvalue]]
+== Spring Data KeyValue - 3.1
+
+
+[[rest]]
+== Spring Data REST - 4.1
+
+=== Support for returning response bodies when deleting item resources -- https://github.com/spring-projects/spring-data-rest/issues/2225[#2225]
+
+`RepositoryRestConfiguration` now exposes a `….setReturnResponseBodyOnDelete(…)` to forcibly enable or disable a response body written when deleting item resources.
+The default (the option set to `null`) now considers the `Accept` header similar to what we already do for `POST` and `PUT` requests.
+If present, a body will be returned alongside a status code of `200`.
+If not, it will stay a `204`.
+
+[[ldap]]
+== Spring Data LDAP - 3.1
+
+= Release Dates
+
+* M1/M2 - Feb 17, 2023
+* M3 - Mar 17, 2022
+* RC1 - Apr 14, 2022
+* GA - May 12, 2022
+* OSS Support until: TBA
+* End of Life: TBA
