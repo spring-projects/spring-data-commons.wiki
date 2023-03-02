@@ -85,6 +85,10 @@ The default (the option set to `null`) now considers the `Accept` header similar
 If present, a body will be returned alongside a status code of `200`.
 If not, it will stay a `204`.
 
+=== Support for `Slice` as return type of methods backing query method resources -- https://github.com/spring-projects/spring-data-rest/issues/2235[#2235]
+
+Repository methods returning a `Slice` are now properly turned into a Spring HATEOAS `SlicedModel` to then render the corresponding `SliceMetadata` and hypermedia elements to traverse the previous and next slice.
+
 [[ldap]]
 == Spring Data LDAP - 3.1
 
