@@ -32,6 +32,18 @@
 [[jpa]]
 == Spring Data JPA - 3.1
 
+=== Spring Data JPA introduces HQL and JPQL parser!
+
+One of Spring Data JPA's handy features is letting users plugin in custom JPA queries through its `@Query` annotation. This isn't too rigid, because developers are still able to apply `Sort` parameters giving end-users the ability to plugin various sort critiera. On top of that, Spring Data JPA supports paging, which requires the ability to count result sets.
+
+Thus we have allowed supported users by taking their `@Query`-provided queries and applied additional `order by` clauses and `count()` operations to support these mode of operations. Unfortunately, that support has been tricky the more complex custom queries become since for a long time, we only had a regular expression utility to support that.
+
+With https://github.com/spring-projects/spring-data-jpa/issues/2814, we have introduced a parser both for HQL (Hibernate Query Language) as well as spec-defined JPQL (JPA Query Language). Now, anytime you write a query, it is run through a proper parser, and it become much easier to curate the "final" query users need, whether that involves adding additional sort criteria to a query that already has an `order by` clause, or adding a new one should none exist.
+
+We can also proper put the `count()` found in the right place to support `Pageable` queries that have a custom query.
+
+What's especially nice is that you don't have to do anything. Spring Data JPA can detect whether or not Hibernate is on the classpath and switch between HQL or plain old JPQL.
+
 [[relational]]
 == Spring Data Relational - 3.1
 
