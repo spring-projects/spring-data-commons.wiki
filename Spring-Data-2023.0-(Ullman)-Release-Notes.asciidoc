@@ -39,13 +39,22 @@ One of Spring Data JPA's handy features is letting users plugin in custom JPA qu
 ```java
 interface SampleRepository extends CrudRepository<Employee, Long> {
 
-    @Query("select e from Employee e where e.name = ?1")
-    List<Employee> findCustomEmployees(String name, Sort sort);
+    @Query("select e from Employee e where e.firstName = ?1")
+    List<Employee> findCustomEmployees(String firstName, Sort sort);
 
 }
 ```
 
 Thus we have allowed supported users by taking their `@Query`-provided queries and applied additional `order by` clauses and `count()` operations to support these mode of operations. Unfortunately, that support has been tricky the more complex custom queries become since for a long time, we only had a regular expression utility to support that.
+
+The query above with a `Sort.by("lastName")` would turn into:
+
+```
+select e
+from Employee e
+where e.firstName = ?1
+order by e.lastName
+```
 
 With https://github.com/spring-projects/spring-data-jpa/issues/2814, we have introduced a parser both for HQL (Hibernate Query Language) as well as spec-defined JPQL (JPA Query Language). Now, anytime you write a query, it is run through a proper parser, and it become much easier to curate the "final" query users need, whether that involves adding additional sort criteria to a query that already has an `order by` clause, or adding a new one should none exist.
 
