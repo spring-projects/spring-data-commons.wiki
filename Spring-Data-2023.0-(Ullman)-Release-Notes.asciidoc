@@ -68,6 +68,18 @@ What's especially nice is that you don't have to do anything. Spring Data JPA ca
 [[mongodb]]
 == Spring Data MongoDB - 4.1
 
+=== Explicit Client Side Field Level Encryption (CSFLE)
+
+Explicit https://www.mongodb.com/docs/manual/core/csfle/[CSFLE] uses the MongoDB driver's optional encryption library (`org.mongodb:mongodb-crypt`) to perform encryption and decryption tasks during the mapping process of queries, updates and aggregations (`$match` stage). Other than _automatic encryption_ there is no need to provide a Schema with encryption information upfront.
+
+The newly introduced `@ExplicitEncrypted` annotation makes sure to cypher values of annotated properties with a chosen encryption algorithm and Data Encryption Key (DEK) before sending them to the MongoDB server.
+
+[source,java]
+----
+@EncryptedField(algorithm="AEAD_AES_256_CBC_HMAC_SHA_512-Deterministic", altKeyName = "secret-key")
+String ssn;
+----
+
 === Improved `ReadPreference` & `ReadConcern` handling
 
 The new API now allows defining both, the `ReadPreference`, how the client routes an operation to members of a replica set and the `ReadConcern`, that controls read consistency and isolation level, for queries, aggregations and geo-near operations.
