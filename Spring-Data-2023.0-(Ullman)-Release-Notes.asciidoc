@@ -188,7 +188,7 @@ To translate URIs submitted as request parameters into Spring Data aggregate ref
 = Release Dates
 
 * M1/M2 - Feb 17, 2023
-* M3 - Mar 17, 2022
+* M3 - Mar 20, 2022
 * RC1 - Apr 14, 2022
 * GA - May 12, 2022
 * OSS Support until: May 18, 2024
