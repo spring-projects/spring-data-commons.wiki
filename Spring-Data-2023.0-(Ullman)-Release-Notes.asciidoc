@@ -178,6 +178,10 @@ If not, it will stay a `204`.
 
 Repository methods returning a `Slice` are now properly turned into a Spring HATEOAS `SlicedModel` to then render the corresponding `SliceMetadata` and hypermedia elements to traverse the previous and next slice.
 
+=== Support to receive aggregate references as request parameters -- https://github.com/spring-projects/spring-data-rest/issues/2239[#2239]
+
+To translate URIs submitted as request parameters into Spring Data aggregate references, we now provide a `(Association)AggregateReference` type to be used as a handler method parameter. It allows the resolution of aggregate identifiers, the aggregate itself or a jMolecules `Association`.
+
 [[ldap]]
 == Spring Data LDAP - 3.1
 
