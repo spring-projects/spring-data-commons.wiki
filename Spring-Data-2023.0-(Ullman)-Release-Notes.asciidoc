@@ -77,33 +77,32 @@ Scrolling supports two flavors:
 
 === Spring Data JPA introduces HQL and JPQL parser!
 
-One of Spring Data JPA's handy features is letting users plugin in custom JPA queries through its `@Query` annotation. This isn't too rigid, because developers can still apply `Sort` parameters giving end-users the ability to plugin various sort critiera. On top of that, Spring Data JPA supports paging, which requires the ability to count result sets.
+One of Spring Data JPA's handy features is letting users plugin in custom JPA queries through its `@Query` annotation. This isn't too rigid because developers can still apply `Sort` parameters, giving end-users the ability to plugin various sort criteria. Moreover, Spring Data JPA supports paging, which requires the ability to count result sets.
 
 ```java
 interface SampleRepository extends CrudRepository<Employee, Long> {
 
     @Query("select e from Employee e where e.firstName = ?1")
     List<Employee> findCustomEmployees(String firstName, Sort sort);
-
 }
 ```
 
-Thus we have allowed supported users by taking their `@Query`-provided queries and applied additional `order by` clauses and `count()` operations to support these mode of operations. Unfortunately, that support has been tricky the more complex custom queries become since for a long time, we only had a regular expression utility to support that.
+Thus, we have allowed supported users by taking their `@Query`-provided queries and applied additional `order by` clauses and `count()` operations to support these modes of operations. Unfortunately, that support has been tricky the more complex custom queries become since for a long time, we only had a regular expression utility to support that.
 
 The query above with a `Sort.by("lastName")` would turn into:
 
 ```sql
-select e
-from Employee e
-where e.firstName = ?1
+  select e
+    from Employee e
+   where e.firstName = ?1
 order by e.lastName
 ```
 
-With https://github.com/spring-projects/spring-data-jpa/issues/2814[spring-data-jpa#2814], we have introduced a parser both for HQL (Hibernate Query Language) as well as spec-defined JPQL (JPA Query Language). Now, anytime you write a query, it is run through a proper parser, and it become much easier to curate the "final" query users need, whether that involves adding additional sort criteria to a query that already has an `order by` clause, or adding a new one should none exist.
+With https://github.com/spring-projects/spring-data-jpa/issues/2814[spring-data-jpa#2814], we have introduced a parser both for HQL (Hibernate Query Language) and spec-defined JPQL (JPA Query Language). Now, anytime you write a query, it is run through a proper parser, and it becomes much easier to curate the "final" query users need, whether that involves adding additional sort criteria to a query that already has an `order by` clause, or adding a new one should none exist.
 
 We can also proper put the `count()` found in the right place to support `Pageable` queries that have a custom query.
 
-What's especially nice is that you don't have to do anything. Spring Data JPA can detect whether or not Hibernate is on the classpath and switch between HQL or plain old JPQL.
+What's especially nice is that you don't have to do anything. Spring Data JPA can detect whether Hibernate is on the classpath and switch between HQL or plain old JPQL.
 
 [[relational]]
 == Spring Data Relational - 3.1
@@ -111,15 +110,18 @@ What's especially nice is that you don't have to do anything. Spring Data JPA ca
 [[mongodb]]
 == Spring Data MongoDB - 4.1
 
-=== Explicit Client Side Field Level Encryption (CSFLE)
+=== Explicit Client-Side Field Level Encryption (CSFLE)
 
-Explicit https://www.mongodb.com/docs/manual/core/csfle/[CSFLE] uses the MongoDB driver's optional encryption library (`org.mongodb:mongodb-crypt`) to perform encryption and decryption tasks during the mapping process of queries, updates and aggregations (`$match` stage). Other than _automatic encryption_ there is no need to provide a Schema with encryption information upfront.
+Explicit https://www.mongodb.com/docs/manual/core/csfle/[CSFLE] uses the MongoDB driver's optional encryption library (`org.mongodb:mongodb-crypt`) to perform encryption and decryption tasks during the mapping process of queries, updates and aggregations (`$match` stage). Other than _automatic encryption_, there is no need to provide a Schema with encryption information upfront.
 
 The newly introduced `@ExplicitEncrypted` annotation makes sure to cypher values of annotated properties with a chosen encryption algorithm and Data Encryption Key (DEK) before sending them to the MongoDB server.
 
-[source,java]
+[source, java]
 ----
-@EncryptedField(algorithm="AEAD_AES_256_CBC_HMAC_SHA_512-Deterministic", altKeyName = "secret-key")
+@EncryptedField(
+  algorithm = "AEAD_AES_256_CBC_HMAC_SHA_512-Deterministic",
+  altKeyName = "secret-key"
+)
 String ssn;
 ----
 
@@ -163,18 +165,17 @@ As outlined in <<commons, Spring Data Commons>>, Spring Data MongoDB provides su
 [[keyvalue]]
 == Spring Data KeyValue - 3.1
 
-
 [[rest]]
 == Spring Data REST - 4.1
 
 === Support for returning response bodies when deleting item resources -- https://github.com/spring-projects/spring-data-rest/issues/2225[#2225]
 
 `RepositoryRestConfiguration` now exposes a `….setReturnResponseBodyOnDelete(…)` to forcibly enable or disable a response body written when deleting item resources.
-The default (the option set to `null`) now considers the `Accept` header similar to what we already do for `POST` and `PUT` requests.
+The default (the option set to `null`) now considers the `Accept` header, similar to what we already do for `POST` and `PUT` requests.
 If present, a body will be returned alongside a status code of `200`.
 If not, it will stay a `204`.
 
-=== Support for `Slice` as return type of methods backing query method resources -- https://github.com/spring-projects/spring-data-rest/issues/2235[#2235]
+=== Support for `Slice` as return type for methods backing query method resources -- https://github.com/spring-projects/spring-data-rest/issues/2235[#2235]
 
 Repository methods returning a `Slice` are now properly turned into a Spring HATEOAS `SlicedModel` to then render the corresponding `SliceMetadata` and hypermedia elements to traverse the previous and next slice.
 
