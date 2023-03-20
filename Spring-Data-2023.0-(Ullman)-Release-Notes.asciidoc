@@ -92,14 +92,14 @@ Thus we have allowed supported users by taking their `@Query`-provided queries a
 
 The query above with a `Sort.by("lastName")` would turn into:
 
-```
+```sql
 select e
 from Employee e
 where e.firstName = ?1
 order by e.lastName
 ```
 
-With https://github.com/spring-projects/spring-data-jpa/issues/2814, we have introduced a parser both for HQL (Hibernate Query Language) as well as spec-defined JPQL (JPA Query Language). Now, anytime you write a query, it is run through a proper parser, and it become much easier to curate the "final" query users need, whether that involves adding additional sort criteria to a query that already has an `order by` clause, or adding a new one should none exist.
+With https://github.com/spring-projects/spring-data-jpa/issues/2814[spring-data-jpa#2814], we have introduced a parser both for HQL (Hibernate Query Language) as well as spec-defined JPQL (JPA Query Language). Now, anytime you write a query, it is run through a proper parser, and it become much easier to curate the "final" query users need, whether that involves adding additional sort criteria to a query that already has an `order by` clause, or adding a new one should none exist.
 
 We can also proper put the `count()` found in the right place to support `Pageable` queries that have a custom query.
 
