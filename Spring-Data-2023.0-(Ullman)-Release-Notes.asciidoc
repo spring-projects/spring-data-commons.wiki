@@ -58,7 +58,7 @@ while (users.hasNext()) {
 }
 ```
 
-Scrolling can be used through query methods, Querydsl and Query by Example executors through the Fluent Query API:
+Scrolling can be used through query methods, Querydsl, and Query by Example executors through the Fluent Query API:
 
 ```java
 interface PersonRepository extends Repository<Person, Long>, QueryByExampleExecutor<Person> {	
@@ -103,6 +103,10 @@ With https://github.com/spring-projects/spring-data-jpa/issues/2814[spring-data-
 We can also proper put the `count()` found in the right place to support `Pageable` queries that have a custom query.
 
 What's especially nice is that you don't have to do anything. Spring Data JPA can detect whether Hibernate is on the classpath and switch between HQL or plain old JPQL.
+
+=== Support for Keyset-based scrolling
+
+As outlined in <<commons, Spring Data Commons>>, Spring Data JPA provides support for the newly introduced Scroll API for derived query methods, Querydsl, and Query-by-Example usage. Stored procedures and String-based queries cannot be used for keyset-scrolling.
 
 [[relational]]
 == Spring Data Relational - 3.1
