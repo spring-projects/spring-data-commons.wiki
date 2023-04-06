@@ -111,6 +111,17 @@ As outlined in <<commons, Spring Data Commons>>, Spring Data JPA provides suppor
 [[relational]]
 == Spring Data Relational - 3.1
 
+=== MariaDB is back among the supported databases for R2DBC
+
+We mainly added the integration tests back to our code base.
+The important work was done in https://mvnrepository.com/artifact/org.mariadb/r2dbc-mariadb/1.1.3.
+
+=== Embedded properties are now supported in `Sort.by` expressions
+
+Therefore you can no use those for `Pageable` instances.
+
+=== `JdbcAggregateOperations` now offers `insertAll` and `updateAll`.
+
 [[mongodb]]
 == Spring Data MongoDB - 4.1
 
