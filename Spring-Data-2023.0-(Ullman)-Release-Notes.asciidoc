@@ -162,6 +162,37 @@ Aggregation.lookup().from("restaurants")
 
 As outlined in <<commons, Spring Data Commons>>, Spring Data MongoDB provides support for the newly introduced Scroll API.
 
+=== Index `@Hint` annotation
+
+Query methods can be annotated with `@Hint` to provide an index hint to MongoDB.
+
+[source,java]
+----
+@Hint("lastname-idx")
+List<Person> findByLastname(String lastname);
+
+@Query(value = …, hint = "lastname-idx")
+List<Person> findByLastname(String lastname);
+----
+
+=== Using `AggregationUpdate` with bulk operations
+
+We introduced method signatures accepting `UpdateDefinition` to apply https://www.mongodb.com/docs/manual/tutorial/update-documents-with-aggregation-pipeline/[Updates with Aggregation Pipelines] through MongoDB's Bulk Operation API. Signatures of `updateOne` and `updateMulti` accepting `List<Pair<Query, Update>>` are now updated to accept `UpdateDefinition` resulting in a method signature of `List<Pair<Query, UpdateDefinition>>` potentially requiring the adoption of code calling those methods when recompiling your code.
+
+[source,java]
+----
+AggregationUpdate update = AggregationUpdate.update().set("average")
+		.toValue(ArithmeticOperators.valueOf("tests").avg()).set("grade")
+		.toValue(ConditionalOperators
+				.switchCases(CaseOperator.when(Gte.valueOf("average").greaterThanEqualToValue(90)).then("A"),
+						CaseOperator.when(Gte.valueOf("average").greaterThanEqualToValue(80)).then("B"),
+						CaseOperator.when(Gte.valueOf("average").greaterThanEqualToValue(70)).then("C"),
+						CaseOperator.when(Gte.valueOf("average").greaterThanEqualToValue(60)).then("D"))
+				.defaultTo("F"));
+
+bulkOperations.updateOne(where(query("firstname", "Joe")), update).execute();
+----
+
 [[neo4j]]
 == Spring Data Neo4j - 7.1
 
