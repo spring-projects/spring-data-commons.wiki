@@ -193,6 +193,23 @@ AggregationUpdate update = AggregationUpdate.update().set("average")
 bulkOperations.updateOne(where(query("firstname", "Joe")), update).execute();
 ----
 
+=== Support for Reactive Bulk Operations
+
+`ReactiveMongoOperations` now expose an operations interface for bulk operations with the reactive driver. Bulk operations emit entity callbacks for entities, e.g., when inserting or replacing objects.
+
+[source,java]
+----
+ReactiveMongoOperations ops = …
+AggregationUpdate update = …
+
+Mono<BulkWriteResult> bulk = ops.bulkOps(BulkMode.ORDERED, Person.class)
+    .insert(people)
+    .update(where(query("firstname", "Joe")), update)
+    .execute();
+
+// subscribing to bulk will materialize the bulk operation and emit a BulkWriteResult.
+----
+
 [[neo4j]]
 == Spring Data Neo4j - 7.1
 
