@@ -213,16 +213,52 @@ Mono<BulkWriteResult> bulk = ops.bulkOps(BulkMode.ORDERED, Person.class)
 [[neo4j]]
 == Spring Data Neo4j - 7.1
 
-=== Support Neo4j's `elementId`
+=== Support for Keyset-based scrolling
 
-With Neo4j version 5 _element ids_ got introduced. Spring Data Neo4j 7.1 supports those now as it still supports the legacy ids.
-To make use of them, use the `String` type for those.
-In general we still advise to make use of business identifiers or let the values get generated (e.g. using the `UUIDStringGenerator` or `UUIDGenerator`)
+As outlined in <<commons, Spring Data Commons>>, Spring Data Neo4j provides support for the newly introduced Scroll API for derived query methods.
+
+=== Stop using Neo4j's internal `id()` function unless required by the domain model
+
+Neo4j 5 introduced new and more versatile internal identifiers that work safely across multiple, shared Neo4j databases. They are called element ids and can be retrieved with the Cypher function `elementId(n)`. In the process, the `id(n)` Cypher function got deprecated. The latter returned a `long` value identifying nodes and relationships.
+
+Historically, SDN and previously SDN+OGM used this value for both internally tracking objects and as a strategy to fill `@Id @GeneratedValue long id` for entities.
+With SDN 7.1 SDN does not use `id(n)` internally anymore, but always `elementId(n)`. It is still compatible with older Neo4j versions as the Cypher-DSL will translate the new function into a compatible call to the old function.
+Long values are still supported in your domain entities and business model, but be aware that their days are counted in the Neo4j database.
+
+Therefor, you can now use `@Id @GeneratedValue String id` without an additional strategy. This will use the element id as a surrogate key.
+However, we do recommend external generators such as `@GeneratedValue(generatorClass = GeneratedValue.UUIDGenerator.class)` for `UUID` fields or `@GeneratedValue(UUIDStringGenerator.class)` for String fields.‘
 
 ```java
-@Id
-@GeneratedValue
-private String id; // issues elementId(n) calls
+import java.util.UUID;
+
+import org.springframework.data.neo4j.core.schema.GeneratedValue;
+import org.springframework.data.neo4j.core.schema.Id;
+import org.springframework.data.neo4j.core.schema.Node;
+import org.springframework.data.neo4j.core.support.UUIDStringGenerator;
+
+public interface AlternativesForLongIds {
+
+	@Node
+	class UsingElementIds {
+		@Id
+		@GeneratedValue
+		String id;
+	}
+
+	@Node
+	class UsingExternalGeneratedUUIDs {
+		@Id
+		@GeneratedValue(GeneratedValue.UUIDGenerator.class)
+		UUID id;
+	}
+
+	@Node
+	class UsingExternalGeneratedStringUUIDs {
+		@Id
+		@GeneratedValue(UUIDStringGenerator.class)
+		String id;
+	}
+}
 ```
 
 [[elasticsearch]]
