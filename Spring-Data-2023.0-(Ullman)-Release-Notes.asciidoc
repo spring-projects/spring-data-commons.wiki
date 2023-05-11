@@ -213,6 +213,18 @@ Mono<BulkWriteResult> bulk = ops.bulkOps(BulkMode.ORDERED, Person.class)
 [[neo4j]]
 == Spring Data Neo4j - 7.1
 
+=== Support Neo4j's `elementId`
+
+With Neo4j version 5 _element ids_ got introduced. Spring Data Neo4j 7.1 supports those now as it still supports the legacy ids.
+To make use of them, use the `String` type for those.
+In general we still advise to make use of business identifiers or let the values get generated (e.g. using the `UUIDStringGenerator` or `UUIDGenerator`)
+
+```java
+@Id
+@GeneratedValue
+private String id; // issues elementId(n) calls
+```
+
 [[elasticsearch]]
 == Spring Data Elasticsearch - 5.1
 
