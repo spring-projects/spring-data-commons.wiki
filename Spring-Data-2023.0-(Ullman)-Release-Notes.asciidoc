@@ -1,7 +1,6 @@
 = General Themes
 
-* AOT reflection Hints for Querydsl Q classes
-* Add support for Kotlin Inline classes
+* AOT reflection Querydsl Q classes and Kotlin types
 * Add keyset-based scrolling for MongoDB and JPA modules
 
 = Participating Modules
