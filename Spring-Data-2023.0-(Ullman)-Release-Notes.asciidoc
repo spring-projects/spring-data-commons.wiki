@@ -16,7 +16,6 @@
 * <<elasticsearch>>
 * <<couchbase>>
 * <<cassandra>>
-* <<geode>>
 * <<redis>>
 * <<rest>>
 * <<keyvalue>>
