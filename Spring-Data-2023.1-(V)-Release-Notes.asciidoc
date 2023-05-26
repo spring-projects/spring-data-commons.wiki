@@ -1,0 +1,70 @@
+= General Themes
+
+
+= Participating Modules
+
+[%collapsible]
+====
+* Spring Data Build - 3.2
+* <<commons>>
+* <<jpa>>
+* <<relational>>
+* <<mongodb>>
+* <<neo4j>>
+* <<elasticsearch>>
+* <<couchbase>>
+* <<cassandra>>
+* <<geode>>
+* <<redis>>
+* <<rest>>
+* <<keyvalue>>
+* <<ldap>>
+====
+
+= New and Noteworthy
+
+[[commons]]
+== Spring Data Commons - 3.2
+
+[[jpa]]
+== Spring Data JPA - 3.2
+
+[[relational]]
+== Spring Data Relational - 3.2
+
+[[mongodb]]
+== Spring Data MongoDB - 4.2
+
+[[neo4j]]
+== Spring Data Neo4j - 7.2
+
+[[elasticsearch]]
+== Spring Data Elasticsearch - 5.2
+
+[[couchbase]]
+== Spring Data Couchbase - 5.2
+
+[[cassandra]]
+== Spring Data for Apache Cassandra - 4.2
+
+[[redis]]
+== Spring Data Redis - 3.2
+
+[[keyvalue]]
+== Spring Data KeyValue - 3.2
+
+[[rest]]
+== Spring Data REST - 4.2
+
+[[ldap]]
+== Spring Data LDAP - 3.2
+
+= Release Dates
+
+* M1 - Jul 14, 2023
+* M2 - Aug 18, 2023
+* M3 - Sept 15, 2023
+* RC1 - Oct 13, 2023
+* GA - Nov 17, 2023
+* OSS Support until: Nov 17, 2024
+* End of Life: Feb 17 2025
