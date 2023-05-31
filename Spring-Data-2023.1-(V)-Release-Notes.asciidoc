@@ -31,6 +31,22 @@
 [[relational]]
 == Spring Data Relational - 3.2
 
+
+=== SpEL support though `@Table` and `@Column` annotations
+
+Mapping annotations for the table and column name respective mapped collections now accept SpEL expressions to determine table and column names at runtime using expressions.
+
+[source,java]
+----
+@Table("#{myTenantController.getPersonTableName()}")
+static class Person {
+    @Id
+    @Column("#{myTenantController.getIdentifierColumnName()}") Long id;
+}
+----
+
+Expression evaluation leverages Spring Data's `EvaluationContextExtension` mechanism in which extension beans can contribute SpEL functionality. Note that expression results are used as table/column names. These are sanitized through a default `SqlIdentifierSanitizer.words()`, allowing characters and underscores to limit impact of unwanted SQL characters. A different sanitizer can be configured through `RelationalMappingContext`.
+
 [[mongodb]]
 == Spring Data MongoDB - 4.2
 
