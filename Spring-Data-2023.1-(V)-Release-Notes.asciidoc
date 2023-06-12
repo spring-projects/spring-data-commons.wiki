@@ -31,6 +31,31 @@
 [[relational]]
 == Spring Data Relational - 3.2
 
+=== Liquibase ChangeSet Writer
+
+When working with SQL databases, the schema is an essential part.
+Spring Data JDBC supports a wide range of schema options yet when starting with a domain model it can take time to come up with an initial domain model.
+To help you with a code-first approach, Spring Data JDBC ships with an integration to create database changesets using https://www.liquibase.org/[Liquibase].
+
+`LiquibaseChangeSetWriter` is the core class to create change sets. The writer can operate in two modes:
+
+* Initial Schema Creation (without an existing database)
+* Differential Schema Migration (against a database connected via JDBC).
+
+Consider the following example:
+
+[source,java]
+----
+H2Database h2Database = new H2Database();
+h2Database.setConnection(new JdbcConnection(c));
+
+File changelogYml = new File(new File("my/directory"), "changelog.yml");
+
+LiquibaseChangeSetWriter writer = new LiquibaseChangeSetWriter(relationalMappingContext);
+writer.writeChangeSet(new FileSystemResource(changelogYml));
+----
+
+`LiquibaseChangeSetWriter` inspects all known entities in the `RelationalMappingContext` and writes a changeset to an existing (or new) changelog file.
 
 === SpEL support though `@Table` and `@Column` annotations
 
