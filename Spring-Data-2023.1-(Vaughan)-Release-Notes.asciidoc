@@ -2,7 +2,7 @@
 
 * Virtual Thread usage through ``Executor`` configuration
 * Java 21 Compatibility
-* Support for Kotlin Inline Classes
+* Support for Kotlin Value Classes
 
 = Participating Modules
 
