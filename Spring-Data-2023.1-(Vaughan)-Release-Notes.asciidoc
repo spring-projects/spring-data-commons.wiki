@@ -140,6 +140,17 @@ WindowIterator<Person> iterator = WindowIterator
 [[redis]]
 == Spring Data Redis - 3.2
 
+=== Reversed `RedisList`
+
+With Java 21 introducing `SequencedCollection`, we had to revisit our `RedisList` as it implements `List` and `Deque`. Both types return a reversed view of their underlying collection, however since Java doesn't provide a union type combining `List` and `Deque`, we moved ahead and made our `RedisList` compatible with the newly introduced library functionality. You can use the reversed view of `RedisList` with Java 17 already. On Java 21, the `RedisList.reversed()` method matches the `SequencedCollection.reversed()` signature.
+
+[source,java]
+----
+RedisList<Person> list = …;
+
+list.reversed().stream(); // consume the underlying list with reversed semantics
+----
+
 [[keyvalue]]
 == Spring Data KeyValue - 3.2
 
