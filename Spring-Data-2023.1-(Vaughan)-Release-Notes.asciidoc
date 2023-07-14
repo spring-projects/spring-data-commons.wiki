@@ -3,6 +3,7 @@
 * Virtual Thread usage through ``Executor`` configuration
 * Java 21 Compatibility
 * Support for Kotlin Value Classes
+* Explore optimizations for Checkpoint/Restore
 
 = Participating Modules
 
@@ -150,6 +151,10 @@ RedisList<Person> list = …;
 
 list.reversed().stream(); // consume the underlying list with reversed semantics
 ----
+
+=== Lifecycle-bound `RedisConnectionFactory`
+
+For our efforts on Checkpoint/Restore, we refactored Jedis and Lettuce `RedisConnectionFactory` to `Lifecycle` beans. Connection factories can be started, stopped, and restarted. By default, connection factories are started upon initialization (i.e. `afterPropertiesSet`) to retain existing functionality. Connection factories can be stopped to shut down connections and connection pools to take a snapshot and restarted when starting from a checkpoint snapshot.
 
 [[keyvalue]]
 == Spring Data KeyValue - 3.2
