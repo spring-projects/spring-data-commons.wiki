@@ -112,6 +112,30 @@ static class Person {
 
 Expression evaluation leverages Spring Data's `EvaluationContextExtension` mechanism in which extension beans can contribute SpEL functionality. Note that expression results are used as table/column names. These are sanitized through a default `SqlIdentifierSanitizer.words()`, allowing characters and underscores to limit impact of unwanted SQL characters. A different sanitizer can be configured through `RelationalMappingContext`.
 
+=== Single Query Loading
+
+Spring Data JDBC now allows the use of _Single Query Loading_.
+With this an arbitrary number of aggregates can be fully loaded with a single SQL query.
+This should be significant more efficient, especially for complex aggregates, consisting of many entities.
+
+Currently this feature is very restricted.
+
+1. It only works for aggregates that only reference one entity collection. The plan is to remove this constraint in the future.
+
+2. The aggregate must also not use `AggregateReference` or embedded entities. The plan is to remove this constraint in the future.
+
+3. The database dialect must support it. Of the dialects provided by Spring Data JDBC all but H2 and HSQL support this. H2 and HSQL don't support analytic functions (aka windowing functions).
+
+4. It only works for the find methods in `CrudRepository`, not for derived queries and not for annotated queries. The plan is to remove this constraint in the future.
+
+5. Single Query Loading needs to be enabled in the `JdbcMappingContext`, by calling `setSingleQueryLoadingEnabled(true)`
+
+If you are interested in further progress and plans for this feature, please follow https://github.com/spring-projects/spring-data-relational/issues/1445
+
+Note: Single Query Loading is to be considered experimental. We appreciate feedback on how it works for you.
+
+Note:Single Query Loading can be abbreviated as SQL, but we highly discourage that since confusion with Structured Query Language is almost guaranteed.
+
 [[mongodb]]
 == Spring Data MongoDB - 4.2
 
