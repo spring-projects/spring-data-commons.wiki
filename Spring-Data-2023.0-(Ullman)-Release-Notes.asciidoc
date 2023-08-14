@@ -2,6 +2,7 @@
 
 * AOT reflection Querydsl Q classes and Kotlin types
 * Add keyset-based scrolling for MongoDB, Neo4j, and JPA modules
+* Single Query Loading for Spring Data JDBC
 
 = Participating Modules
 
