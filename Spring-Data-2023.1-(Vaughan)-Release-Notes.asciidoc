@@ -4,6 +4,7 @@
 * Java 21 Compatibility
 * Support for Kotlin Value Classes
 * Explore optimizations for Checkpoint/Restore
+* Single Query Loading for Spring Data JDBC
 
 = Participating Modules
 
@@ -114,27 +115,26 @@ Expression evaluation leverages Spring Data's `EvaluationContextExtension` mecha
 
 === Single Query Loading
 
-Spring Data JDBC now allows the use of _Single Query Loading_.
-With this an arbitrary number of aggregates can be fully loaded with a single SQL query.
-This should be significant more efficient, especially for complex aggregates, consisting of many entities.
+You can now use _Single Query Loading_ to fetch entire entity graphs with a single query avoiding the N+1 loading problem.
+Single Query Loading is significantly more efficient, especially for complex aggregates consisting of many entities, as it uses a Single Query to materialize results.
 
-Currently this feature is very restricted.
+Currently, this feature is restricted according to the following rules:
 
-1. It only works for aggregates that only reference one entity collection. The plan is to remove this constraint in the future.
+1. It works for aggregates that reference a single entity collection only. As we advance, we want to remove this constraint.
 
-2. The aggregate must also not use `AggregateReference` or embedded entities. The plan is to remove this constraint in the future.
+2. The aggregate must not use `AggregateReference` or embedded entities. Will be removed in the future.
 
-3. The database dialect must support it. Of the dialects provided by Spring Data JDBC all but H2 and HSQL support this. H2 and HSQL don't support analytic functions (aka windowing functions).
+3. The database dialect, specifically the underlying database, must support analytic functions (windowing). All databases except H2 and HSQL support the required analytic functions.
 
-4. It only works for the find methods in `CrudRepository`, not for derived queries and not for annotated queries. The plan is to remove this constraint in the future.
+4. As of M2, only `CrudRepository.find` methods are supported as a milestone preview feature. We plan to extend Single Query Loading for derived queries and queries using `Query`. With the evolution towards filter specifications, we will also add support for annotated query methods.
 
-5. Single Query Loading needs to be enabled in the `JdbcMappingContext`, by calling `setSingleQueryLoadingEnabled(true)`
+5. Single Query Loading must be enabled via  `JdbcMappingContext.setSingleQueryLoadingEnabled(true)`.
 
 If you are interested in further progress and plans for this feature, please follow https://github.com/spring-projects/spring-data-relational/issues/1445
 
-Note: Single Query Loading is to be considered experimental. We appreciate feedback on how it works for you.
+NOTE: Single Query Loading is to be considered experimental. We appreciate feedback on how it works for you.
 
-Note:Single Query Loading can be abbreviated as SQL, but we highly discourage that since confusion with Structured Query Language is almost guaranteed.
+NOTE: Single Query Loading can be abbreviated as SQL, but we highly discourage that since confusion with Structured Query Language is almost guaranteed.
 
 [[mongodb]]
 == Spring Data MongoDB - 4.2
