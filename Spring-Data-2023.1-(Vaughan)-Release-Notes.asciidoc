@@ -132,9 +132,9 @@ Currently, this feature is restricted according to the following rules:
 
 If you are interested in further progress and plans for this feature, please follow https://github.com/spring-projects/spring-data-relational/issues/1445
 
-NOTE: Single Query Loading is to be considered experimental. We appreciate feedback on how it works for you.
+NOTE: ⚠️ Single Query Loading is to be considered experimental 🧫🔬🧪. We appreciate feedback on how it works for you.
 
-NOTE: Single Query Loading can be abbreviated as SQL, but we highly discourage that since confusion with Structured Query Language is almost guaranteed.
+NOTE: ⚠️ While Single Query Loading can be abbreviated as SQL, but we highly __discourage__ that since confusion with **Structured Query Language** is almost guaranteed.
 
 [[mongodb]]
 == Spring Data MongoDB - 4.2
