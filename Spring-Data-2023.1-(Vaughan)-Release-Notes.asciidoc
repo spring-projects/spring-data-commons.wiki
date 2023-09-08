@@ -5,6 +5,7 @@
 * Support for Kotlin Value Classes
 * Explore optimizations for Checkpoint/Restore
 * Single Query Loading for Spring Data JDBC
+* Migrate documentation to Antora
 
 = Participating Modules
 
