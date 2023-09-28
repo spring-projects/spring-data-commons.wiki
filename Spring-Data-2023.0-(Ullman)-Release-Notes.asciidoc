@@ -301,5 +301,5 @@ To translate URIs submitted as request parameters into Spring Data aggregate ref
 * M3 - Mar 20, 2023
 * RC1 - Apr 14, 2023
 * GA - May 12, 2023
-* OSS Support until: May 18, 2024
-* End of Life: Aug 18 2025
+* OSS Support until: May 12, 2024
+* End of Life: September 12, 2025
