@@ -114,6 +114,15 @@ static class Person {
 
 Expression evaluation leverages Spring Data's `EvaluationContextExtension` mechanism in which extension beans can contribute SpEL functionality. Note that expression results are used as table/column names. These are sanitized through a default `SqlIdentifierSanitizer.words()`, allowing characters and underscores to limit impact of unwanted SQL characters. A different sanitizer can be configured through `RelationalMappingContext`.
 
+=== Revised `Converter` infrastructure
+
+Converters of JDBC and R2DBC module have evolved for quite some time in parallel without honoring each other. We revised our converters to map JDBC `ResultSet` respective R2DBC `Row` to a `RowDocument` first and then, apply conversion without relying on specifics of the underlying data access API. 
+
+* `BasicJdbcConverter` has evolved into `MappingJdbcConverter` and `BasicJdbcConverter` is now deprecated.
+* `BasicRelationalConverter` has evolved into `MappingRelationalConverter` and `BasicRelationalConverter` is now deprecated.
+
+The new converter infrastructure is capable of running projections within the converter itself. As one of the future enhancements, JDBC projections can leverage projections without the need to instantiate the underlying entity first.
+
 === Single Query Loading
 
 You can now use _Single Query Loading_ to fetch entire entity graphs with a single query avoiding the N+1 loading problem.
@@ -121,15 +130,21 @@ Single Query Loading is significantly more efficient, especially for complex agg
 
 Currently, this feature is restricted according to the following rules:
 
-1. It works for aggregates that reference a single entity collection only. As we advance, we want to remove this constraint.
+1. The aggregate must not have nested collections, this includes `Map`.
+The plan is to remove this constraint in the future.
 
-2. The aggregate must not use `AggregateReference` or embedded entities. Will be removed in the future.
+2. The aggregate must not use `AggregateReference` or embedded entities.
+The plan is to remove this constraint in the future.
 
-3. The database dialect, specifically the underlying database, must support analytic functions (windowing). All databases except H2 and HSQL support the required analytic functions.
+3. The database dialect must support it. Of the dialects provided by Spring Data JDBC all but H2 and HSQL support this.
+H2 and HSQL don't support analytic functions (aka windowing functions).
 
-4. As of M2, only `CrudRepository.find` methods are supported as a milestone preview feature. We plan to extend Single Query Loading for derived queries and queries using `Query`. With the evolution towards filter specifications, we will also add support for annotated query methods.
+4. It only works for the find methods in `CrudRepository`, not for derived queries and not for annotated queries.
+The plan is to remove this constraint in the future.
 
-5. Single Query Loading must be enabled via  `JdbcMappingContext.setSingleQueryLoadingEnabled(true)`.
+5. Single Query Loading needs to be enabled in the `JdbcMappingContext`, by calling `setSingleQueryLoadingEnabled(true)`
+
+If any condition is not fulfilled, Spring Data JDBC falls back to the default approach of loading aggregates.
 
 If you are interested in further progress and plans for this feature, please follow https://github.com/spring-projects/spring-data-relational/issues/1445
 
