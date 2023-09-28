@@ -213,4 +213,4 @@ For our efforts on Checkpoint/Restore, we refactored Jedis and Lettuce `RedisCon
 * RC1 - Oct 13, 2023
 * GA - Nov 17, 2023
 * OSS Support until: Nov 17, 2024
-* End of Life: Feb 17 2025
+* End of Life: March 17 2026
