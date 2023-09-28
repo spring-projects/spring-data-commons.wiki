@@ -316,5 +316,5 @@ We also removed long-deprecated code such as `LettucePool`, the `Version` type, 
 * M6 - Sept 16, 2022
 * RC1 - Oct 14, 2022
 * GA - Nov 18, 2022
-* OSS Support until: Nov 2023
-* End of Life: Feb 2025
+* OSS Support until: 24 Nov 2023
+* End of Life: 24 Feb 2025
