@@ -155,6 +155,27 @@ NOTE: ⚠️ While Single Query Loading can be abbreviated as SQL, but we highly
 [[mongodb]]
 == Spring Data MongoDB - 4.2
 
+=== Template API for replacing Documents
+
+While the `save` method on `MongoOperations` already allowed to replace a single document based on its `id` the newly introduced replace operations accept a `Query` parameter.
+This opens up the possibility to use different criteria for identifying the object to replace.
+
+[source,java]
+----
+template.update(Jedi.class)
+	.matching(where("firstname").is("luke"))
+	.replaceWith(...)
+	.replaceFirst();
+----
+
+=== Aggregation Framework Enhancements
+
+The Aggregation Framework is catching up its support for recent enhancements on the server side (like the `$percentile` and `$median` expressions) but also ships with some internal improvements like an `AggregationVariable` type.
+
+=== GridFSBucket caching
+
+Both, the `Reactive-` & `GridFsTemplate` no longer create `GridFSBucket` instances but if needed can cache those for reuse.
+
 [[neo4j]]
 == Spring Data Neo4j - 7.2
 
