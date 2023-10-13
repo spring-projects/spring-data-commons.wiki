@@ -176,6 +176,21 @@ The Aggregation Framework is catching up its support for recent enhancements on 
 
 Both, the `Reactive-` & `GridFsTemplate` no longer create `GridFSBucket` instances but if needed can cache those for reuse.
 
+=== Declarative `ReadPreference`
+
+Declarative `ReadPreference` selection builds upon API introduced in 4.1 that allows to define the desired behaviour on the `Query` level. +
+Now, the `@ReadPreference` annotation lifts this option to the upper layer enabling read preference selection for an entire repository or selected finder/aggregation methods.
+
+[source,java]
+----
+@ReadPreference("primaryPreferred")
+public interface PersonRepository extends Repository<Person, String> {
+
+    @Query(readPreference = "nearest")
+    List<Person> findByFirstname(String firstname);
+}
+----
+
 [[neo4j]]
 == Spring Data Neo4j - 7.2
 
