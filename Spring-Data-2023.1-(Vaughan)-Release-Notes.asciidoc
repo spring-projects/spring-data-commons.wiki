@@ -106,7 +106,7 @@ Mapping annotations for the table and column name respective mapped collections 
 [source,java]
 ----
 @Table("#{myTenantController.getPersonTableName()}")
-static class Person {
+class Person {
     @Id
     @Column("#{myTenantController.getIdentifierColumnName()}") Long id;
 }
@@ -212,6 +212,32 @@ Spring Data Cassandra provides now a `CassandraScrollPosition` to leverage scrol
 WindowIterator<Person> iterator = WindowIterator
 		.of(scrollPosition -> personRepository.findAllWindowByLastname("White", scrollPosition, Limit.of(2)))
 		.startingAt(CassandraScrollPosition.initial());
+----
+
+=== Property-specific converters
+
+The Cassandra Data module uses now (amongst MongoDB) the common infrastructure to provide a store-specific value conversion implementation through `CassandraValueConverter` and `CassandraConversionContext`. Next to the declarative approach using `@ValueConverter` on property declarations, `CassandraCustomConversions` allows programmatic registration of converter implementations that only apply to defined properties.
+
+[source,java]
+----
+CassandraCustomConversions.create(it -> {
+  it.configurePropertyConversions(registrar -> {
+    registrar.registerConverter(Person.class, "ssn", new CassandraValueConverter<>() { ... });
+  })
+})
+----
+
+[source,java]
+----
+class Person {
+
+    @ValueConverter(EncryptingConverter.class)
+    String socialSecurityNumber;
+}
+
+class EncryptingConverter implements CassandraValueConverter<String, String> {
+    …
+}
 ----
 
 [[redis]]
