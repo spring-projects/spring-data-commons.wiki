@@ -39,7 +39,7 @@ do {
     // consume the user
   }
 
-  // obtain the next Scroll
+  // obtain the next Window
   users = repository.findFirst10ByLastnameOrderByFirstname("Doe", users.positionAt(users.size() - 1));
 } while (!users.isEmpty() && users.hasNext());
 ```
@@ -48,7 +48,7 @@ An easier variant uses `WindowIterator`:
 
 ```java
 WindowIterator<User> users = WindowIterator.of(position -> repository.findFirst10ByLastnameOrderByFirstname("Doe", position))
-  .startingAt(OffsetScrollPosition.initial());
+  .startingAt(ScrollPosition.offset());
 
 while (users.hasNext()) {
   User u = users.next();
