@@ -56,6 +56,13 @@
 [[rest]]
 == Spring Data REST - 4.3
 
+=== RFC-compliant handling of entities in arrays in merge patches — https://github.com/spring-projects/spring-data-rest/issues/2358[GH-2358]
+
+https://datatracker.ietf.org/doc/html/rfc7386#section-2[RFC-7386] requires elements within arrays to completely replace the original data.
+In previous releases, the patch handling was propagated to nested array elements (originally requested in https://github.com/spring-projects/spring-data-rest/issues/1294[GH-1294]).
+This was now reverted to properly apply out PUT behavior to such elements. In other words, missing, exposed properties are nulled out.
+Properties hidden are still kept around.
+
 [[ldap]]
 == Spring Data LDAP - 3.3
 
