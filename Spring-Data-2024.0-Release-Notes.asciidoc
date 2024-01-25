@@ -1,5 +1,7 @@
 = General Themes
 
+* Support for Property Placeholder Syntax
+* MongoDB 7.0 and MongoDB Java Driver 5.0
 * 
 
 = Participating Modules
@@ -34,6 +36,13 @@
 
 [[mongodb]]
 == Spring Data MongoDB - 4.3
+
+=== Upwards Compatibility with MongoDB 5.0 Driver — https://github.com/spring-projects/spring-data-mongodb/issues/4578[GH-4578]
+
+The MongoDB Java Driver generation 5.0 ships with a couple of new features but also previously deprecated API now removed. +
+To allow users to upgrade on their own pace the `spring-data-mongodb` _4.3.x_ line will remain using the _4.x_ MongoDB driver while supporting users already upgrading their applications to the new MongoDB bits. This can be easily done by setting the Spring Boot version property for `mongodb.version` to _5.0.0_. +
+Spring Data MongoDB adapts to changed driver API where possible and will only error for code paths no longer available using the new driver. Compiler warnings for those spots have been in place for several releases already and we strongly recommend to move off deprecated API as soon as possible.
+
 
 [[neo4j]]
 == Spring Data Neo4j - 7.3
