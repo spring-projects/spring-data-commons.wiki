@@ -1,8 +1,7 @@
 = General Themes
 
-* Support for Property Placeholder Syntax
+* Support for Value Expressions
 * MongoDB 7.0 and MongoDB Java Driver 5.0
-* 
 
 = Participating Modules
 
@@ -77,10 +76,9 @@ Properties hidden are still kept around.
 
 = Release Dates
 
-* M1 - Jan, 2024
-* M2 - Feb, 2024
-* M3 - March, 2024
-* RC1 - April, 2024
-* GA - May, 2024
-* OSS Support until: May, 2025
+* M1 - Feb 16, 2024
+* M2 - March 15, 2024
+* RC - April 12, 2024
+* GA - May 17, 2024
+* OSS Support until: May 2025
 * End of Life: Sept 2026
