@@ -46,6 +46,13 @@ Spring Data MongoDB adapts to changed driver API where possible and will only er
 [[neo4j]]
 == Spring Data Neo4j - 7.3
 
+=== Explicit transaction boundaries for multi-query operations - https://github.com/spring-projects/spring-data-neo4j/issues/2860[GH-2860]
+
+Spring Data Neo4j will create explicit transactions around the database operations within the `Neo4jTemplate`/`ReactiveNeo4jTemplate`.
+This avoids confusion around multiple transactions being on the driver level if there are more than one query involved in this operation (e.g. `save` with relationships or cascading load queries for cyclic entity graphs).
+Also, this ensures that pure read queries will always be executed in a read-only transaction if nothing else is specified. Every transaction will now also benefit from having the appropriate Spring Data Neo4j app metadata if enabled for better debugging. 
+(This will also be included in a back-port to 7.2)
+
 [[elasticsearch]]
 == Spring Data Elasticsearch - 5.3
 
