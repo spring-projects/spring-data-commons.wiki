@@ -27,6 +27,25 @@
 [[commons]]
 == Spring Data Commons - 3.3
 
+=== Value Expressions
+
+Spring Data's support for SpEL Expressions has evolved over the years in alignment with Spring's expression capabilities. A typical Spring Data module supports expressions in entity- and property-related annotations (such as MongoDB's `@Document("#{tenant.getCollectionName(…)}")`), within queries (`@Query("SELECT * FROM #{#entityName}")`) and constructor arguments (`@Value("#root.name")`).
+
+There is a bit of inconsistency across variants, and there has been no simple way to include configuration properties from `Environment` in expressions.
+
+With Value Expressions, we revised the general support for expressions to align closer with Spring Framework's `@Value(…)` support for bean expressions. Value Expressions represent either SpEL Expressions, Property Placeholders, or both.
+
+You can use property placeholders alongside SpEL expressions in `@Value` such as:
+
+[source,java]
+----
+@Document("#{tenant.getCollectionName("order")}-${spring.application.name:fallback}")
+@Value("#{root.name}")
+@Value("${spring.application.name:fallback}")
+----
+
+Value Expressions follow the template style (`#{…}` for SpEL Expressions, `${…}` for Property Placeholders).
+
 [[jpa]]
 == Spring Data JPA - 3.3
 
