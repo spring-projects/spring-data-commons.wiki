@@ -70,6 +70,9 @@ Spring Data MongoDB adapts to changed driver API where possible and will only er
 Spring Data Neo4j will create explicit transactions around the database operations within the `Neo4jTemplate`/`ReactiveNeo4jTemplate`.
 This avoids confusion around multiple transactions being on the driver level if there are more than one query involved in this operation (e.g. `save` with relationships or cascading load queries for cyclic entity graphs).
 Also, this ensures that pure read queries will always be executed in a read-only transaction if nothing else is specified. Every transaction will now also benefit from having the appropriate Spring Data Neo4j app metadata if enabled for better debugging. 
+
+There might be scenarios where accidentally custom write queries were issued in a read-only operation, like `Neo4jTemplate#findAll`. In those cases the operation will need a user-defined write transaction around the method invocation. Either by using `@Transactional`, an explicit `TransactionTemplate` for the imperative programming model like https://github.com/spring-projects/spring-data-neo4j/blob/e8d506c8c3c4c9190340730b458496aeb125ae37/src/test/java/org/springframework/data/neo4j/integration/imperative/RepositoryIT.java#L503[here], or the `TransactionalOperator` for reactive use-cases (https://github.com/spring-projects/spring-data-neo4j/blob/e8d506c8c3c4c9190340730b458496aeb125ae37/src/test/java/org/springframework/data/neo4j/integration/reactive/ReactiveRepositoryIT.java#L707[example]).
+
 (This will also be included in a back-port to 7.2)
 
 [[elasticsearch]]
