@@ -12,10 +12,13 @@ Spring Data [[2023.0 (Ullman)|Spring-Data-2023.0-(Ullman)-Release-Notes]], [[202
 
 See the following release notes for upgrade instructions and new and noteworthy features:
 
-* [[Spring Data 2023.1 (Vaughan) Release Notes Preview|Spring-Data-2023.1-(Vaughan)-Release-Notes]]
+* [[Spring Data 2024.0 Release Notes Preview|Spring-Data-2024.0-Release-Notes]]
+* [[Spring Data 2023.1 (Vaughan) Release Notes|Spring-Data-2023.1-(Vaughan)-Release-Notes]]
 * [[Spring Data 2023.0 (Ullman) Release Notes|Spring-Data-2023.0-(Ullman)-Release-Notes]]
 * [[Spring Data 2022.0 (Turing) Release Notes|Spring-Data-2022.0-(Turing)-Release-Notes]]
+  * ⚠️ OSS End of Life since **Nov 2023**
 * [[Spring Data 2021.2 (Raj) Release Notes|Spring-Data-2021.2-(Raj)-Release-Notes]]
+  * ⚠️ OSS End of Life since **Nov 2023**
 * [[Spring Data 2021.1 (Q) Release Notes|Spring-Data-2021.1-(Q)-Release-Notes]]
   * ⚠️ OSS End of Life since **Nov 2022**
 * [[Spring Data 2021.0 (Pascal) Release Notes|Release-Train-2021.0-(Pascal)]]
