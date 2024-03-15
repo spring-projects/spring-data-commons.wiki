@@ -61,6 +61,14 @@ The MongoDB Java Driver generation 5.0 ships with a couple of new features but a
 To allow users to upgrade on their own pace the `spring-data-mongodb` _4.3.x_ line will remain using the _4.x_ MongoDB driver while supporting users already upgrading their applications to the new MongoDB bits. This can be easily done by setting the Spring Boot version property for `mongodb.version` to _5.0.0_. +
 Spring Data MongoDB adapts to changed driver API where possible and will only error for code paths no longer available using the new driver. Compiler warnings for those spots have been in place for several releases already and we strongly recommend to move off deprecated API as soon as possible.
 
+=== Declarative way for setting MongoDB transaction options — https://github.com/spring-projects/spring-data-mongodb/issues/1628[GH-1628]
+
+Utilizing `@Transactional#label` allows to set MongoDB specific attributes for a transaction. By default the `mongo:` prefix is used to identify applicable labels which may look like the following:
+
+[source,java]
+----
+@Transactional(label = { "mongo:readConcern=majority" })
+----
 
 [[neo4j]]
 == Spring Data Neo4j - 7.3
