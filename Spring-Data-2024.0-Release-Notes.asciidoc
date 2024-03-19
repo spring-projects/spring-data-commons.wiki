@@ -55,11 +55,11 @@ Value Expressions follow the template style (`#{…}` for SpEL Expressions, `${�
 [[mongodb]]
 == Spring Data MongoDB - 4.3
 
-=== Upwards Compatibility with MongoDB 5.0 Driver — https://github.com/spring-projects/spring-data-mongodb/issues/4578[GH-4578]
+=== Compatibility with MongoDB 5.0 Driver — https://github.com/spring-projects/spring-data-mongodb/issues/4578[GH-4578]
 
 The MongoDB Java Driver generation 5.0 ships with a couple of new features but also previously deprecated API now removed. +
-To allow users to upgrade on their own pace the `spring-data-mongodb` _4.3.x_ line will remain using the _4.x_ MongoDB driver while supporting users already upgrading their applications to the new MongoDB bits. This can be easily done by setting the Spring Boot version property for `mongodb.version` to _5.0.0_. +
 Spring Data MongoDB adapts to changed driver API where possible and will only error for code paths no longer available using the new driver. Compiler warnings for those spots have been in place for several releases already and we strongly recommend to move off deprecated API as soon as possible.
+To allow users to upgrade on their own pace the `spring-data-mongodb` _4.3.x_ line will remain backwards compatible with the _4.x_ MongoDB driver on a best effort basis. While 5.0 is the new default driver, downgrading can be done by setting the Spring Boot version property `mongodb.version` to _4.11.1_.
 
 === Declarative way for setting MongoDB transaction options — https://github.com/spring-projects/spring-data-mongodb/issues/1628[GH-1628]
 
@@ -69,6 +69,10 @@ Utilizing `@Transactional#label` allows to set MongoDB specific attributes for a
 ----
 @Transactional(label = { "mongo:readConcern=majority" })
 ----
+
+=== Behaviour Changes
+
+- `AggregationOptions` will make use of server defaults for aggregations by no longer defaulting `allowDiskUse` to `false`. (https://github.com/spring-projects/spring-data-mongodb/issues/4664[GH-4664])
 
 [[neo4j]]
 == Spring Data Neo4j - 7.3
