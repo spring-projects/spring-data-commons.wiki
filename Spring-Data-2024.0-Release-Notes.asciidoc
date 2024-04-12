@@ -46,6 +46,13 @@ You can use property placeholders alongside SpEL expressions in `@Value` such as
 
 Value Expressions follow the template style (`#{…}` for SpEL Expressions, `${…}` for Property Placeholders).
 
+=== Behaviour Changes
+
+- **Offset based Scrolling:** 
+Scrolling behavior using offsets has been aligned with keyset based scrolling. Both implementations now treat a given `ScrollPosition` as an exclusive starting point. It is important to start scrolling with the initial position `ScrollPosition.offset()` or `ScrollPosition.keyset()` to make sure the first element is included in the result. Scrolling from `ScrollPosition.offset(0)` will resume scrolling after the first element. 
+Previous versions of offset scrolling implementations had been inclusive relying on `Window#positionAt(...)` to calculate the next offset, which is now no longer the case.
+(https://github.com/spring-projects/spring-data-commons/issues/3070[Gh-3070])
+
 [[jpa]]
 == Spring Data JPA - 3.3
 
@@ -99,6 +106,12 @@ There might be scenarios where accidentally custom write queries were issued in 
 [[redis]]
 == Spring Data Redis - 3.3
 
+=== Behaviour Changes
+
+- **Random Key (Cluster):** 
+`RedisKeyCommands#randomkey()` will no longer randomly visit available servers returning the first non null result, but return the value, which may be null, obtained via the underlying Redis Driver. (https://github.com/spring-projects/spring-data-redis/pull/2889[GH-2889])
+
+
 [[keyvalue]]
 == Spring Data KeyValue - 3.3
 
@@ -123,3 +136,4 @@ Properties hidden are still kept around.
 * GA - May 17, 2024
 * OSS Support until: May 2025
 * End of Life: Sept 2026
+**
