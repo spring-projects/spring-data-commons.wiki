@@ -29,7 +29,7 @@
 
 === Value Expressions
 
-Spring Data's support for SpEL Expressions has evolved over the years in alignment with Spring's expression capabilities. A typical Spring Data module supports expressions in entity- and property-related annotations (such as MongoDB's `@Document("#{tenant.getCollectionName(…)}")`), within queries (`@Query("SELECT * FROM #{#entityName}")`) and constructor arguments (`@Value("#root.name")`).
+Spring Data's support for SpEL Expressions has evolved over the years to align with Spring's expression capabilities. A typical Spring Data module supports expressions in entity- and property-related annotations (such as MongoDB's `@Document("#{tenant.getCollectionName(…)}")`), within queries (`@Query("SELECT * FROM #{#entityName}")`) and constructor arguments (`@Value("#root.name")`).
 
 There is a bit of inconsistency across variants, and there has been no simple way to include configuration properties from `Environment` in expressions.
 
@@ -46,12 +46,12 @@ You can use property placeholders alongside SpEL expressions in `@Value` such as
 
 Value Expressions follow the template style (`#{…}` for SpEL Expressions, `${…}` for Property Placeholders).
 
-=== Behaviour Changes
+Support for Value Expressions is available for the mapping-metadata annotations for the time being. It will be expanded to annotated Repository `@Query` methods in a later revision.
 
-- **Offset based Scrolling:** 
-Scrolling behavior using offsets has been aligned with keyset based scrolling. Both implementations now treat a given `ScrollPosition` as an exclusive starting point. It is important to start scrolling with the initial position `ScrollPosition.offset()` or `ScrollPosition.keyset()` to make sure the first element is included in the result. Scrolling from `ScrollPosition.offset(0)` will resume scrolling after the first element. 
-Previous versions of offset scrolling implementations had been inclusive relying on `Window#positionAt(...)` to calculate the next offset, which is now no longer the case.
-(https://github.com/spring-projects/spring-data-commons/issues/3070[Gh-3070])
+=== Behavior Changes
+
+- **Offset-based Scrolling:** 
+Scrolling behavior using offsets has been aligned with keyset-based scrolling. Both implementations now treat a given `ScrollPosition` as an exclusive starting point. It is important to start scrolling with the initial position `ScrollPosition.offset()` or `ScrollPosition.keyset()` to ensure the first element is included in the result. Scrolling from `ScrollPosition.offset(0)` will resume scrolling after the first element. 
 
 [[jpa]]
 == Spring Data JPA - 3.3
@@ -62,7 +62,7 @@ Previous versions of offset scrolling implementations had been inclusive relying
 [[mongodb]]
 == Spring Data MongoDB - 4.3
 
-=== Compatibility with MongoDB 5.0 Driver — https://github.com/spring-projects/spring-data-mongodb/issues/4578[GH-4578]
+=== Compatibility with MongoDB 5.0 Driver
 
 The MongoDB Java Driver generation 5.0 ships with a couple of new features but also previously deprecated API now removed. +
 Spring Data MongoDB adapts to changed driver API where possible and will only error for code paths no longer available using the new driver. Compiler warnings for those spots have been in place for several releases already and we strongly recommend to move off deprecated API as soon as possible.
@@ -77,9 +77,9 @@ Utilizing `@Transactional#label` allows to set MongoDB specific attributes for a
 @Transactional(label = { "mongo:readConcern=majority" })
 ----
 
-=== Behaviour Changes
+=== Behavior Changes
 
-- `AggregationOptions` will make use of server defaults for aggregations by no longer defaulting `allowDiskUse` to `false`. (https://github.com/spring-projects/spring-data-mongodb/issues/4664[GH-4664])
+- `AggregationOptions` will use server defaults for aggregations by no longer defaulting `allowDiskUse` to `false`. (https://github.com/spring-projects/spring-data-mongodb/issues/4664[GH-4664])
 
 [[neo4j]]
 == Spring Data Neo4j - 7.3
@@ -120,9 +120,9 @@ There might be scenarios where accidentally custom write queries were issued in 
 
 === RFC-compliant handling of entities in arrays in merge patches — https://github.com/spring-projects/spring-data-rest/issues/2358[GH-2358]
 
-https://datatracker.ietf.org/doc/html/rfc7386#section-2[RFC-7386] requires elements within arrays to completely replace the original data.
+https://datatracker.ietf.org/doc/html/rfc7386#section-2[RFC-7386] requires elements within arrays to replace the original data completely.
 In previous releases, the patch handling was propagated to nested array elements (originally requested in https://github.com/spring-projects/spring-data-rest/issues/1294[GH-1294]).
-This was now reverted to properly apply out PUT behavior to such elements. In other words, missing, exposed properties are nulled out.
+This was now reverted to apply out PUT behavior to such elements properly. In other words, missing, exposed properties are nulled out.
 Properties hidden are still kept around.
 
 [[ldap]]
@@ -136,4 +136,3 @@ Properties hidden are still kept around.
 * GA - May 17, 2024
 * OSS Support until: May 2025
 * End of Life: Sept 2026
-**
