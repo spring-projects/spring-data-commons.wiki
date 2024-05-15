@@ -6,15 +6,16 @@ Favors convention over configuration and is designed to get you up and running a
 See [spring.io/projects/spring-data](https://spring.io/projects/spring-data) for details.
 
 ## Supported Versions
-Spring Data [[2023.0 (Ullman)|Spring-Data-2023.0-(Ullman)-Release-Notes]], [[2022.0 (Turing)|Spring-Data-2022.0-(Turing)-Release-Notes]], and [[2021.2 (Raj)|Spring-Data-2021.2-(Raj)-Release-Notes]] are the actively maintained versions. Please consult the version pages for more details and EOL dates.
+Spring Data [[2024.0|Spring-Data-2024.0-Release-Notes]] and [[2023.1 (Vaughan)|Spring-Data-2023.1-(Vaughan)-Release-Notes]] are the actively maintained versions. Please have a look at the version pages for more details and EOL dates.
 
 ## Release Notes
 
 See the following release notes for upgrade instructions and new and noteworthy features:
 
-* [[Spring Data 2024.0 Release Notes Preview|Spring-Data-2024.0-Release-Notes]]
+* [[Spring Data 2024.0 Release Note|Spring-Data-2024.0-Release-Notes]]
 * [[Spring Data 2023.1 (Vaughan) Release Notes|Spring-Data-2023.1-(Vaughan)-Release-Notes]]
 * [[Spring Data 2023.0 (Ullman) Release Notes|Spring-Data-2023.0-(Ullman)-Release-Notes]]
+  * ⚠️ OSS End of Life since **May 2024**
 * [[Spring Data 2022.0 (Turing) Release Notes|Spring-Data-2022.0-(Turing)-Release-Notes]]
   * ⚠️ OSS End of Life since **Nov 2023**
 * [[Spring Data 2021.2 (Raj) Release Notes|Spring-Data-2021.2-(Raj)-Release-Notes]]
