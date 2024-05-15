@@ -12,7 +12,7 @@ Spring Data [[2024.0|Spring-Data-2024.0-Release-Notes]] and [[2023.1 (Vaughan)|S
 
 See the following release notes for upgrade instructions and new and noteworthy features:
 
-* [[Spring Data 2024.0 Release Note|Spring-Data-2024.0-Release-Notes]]
+* [[Spring Data 2024.0 Release Notes|Spring-Data-2024.0-Release-Notes]]
 * [[Spring Data 2023.1 (Vaughan) Release Notes|Spring-Data-2023.1-(Vaughan)-Release-Notes]]
 * [[Spring Data 2023.0 (Ullman) Release Notes|Spring-Data-2023.0-(Ullman)-Release-Notes]]
   * ⚠️ OSS End of Life since **May 2024**
