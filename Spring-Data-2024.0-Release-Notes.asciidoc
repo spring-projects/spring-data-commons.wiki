@@ -48,9 +48,8 @@ Value Expressions follow the template style (`#{…}` for SpEL Expressions, `${�
 
 Support for Value Expressions is available for the mapping-metadata annotations for the time being. It will be expanded to annotated Repository `@Query` methods in a later revision.
 
-=== Behavior Changes
+=== Behavior Changes in Offset-based Scrolling
 
-- **Offset-based Scrolling:** 
 Scrolling behavior using offsets has been aligned with keyset-based scrolling. Both implementations now treat a given `ScrollPosition` as an exclusive starting point. It is important to start scrolling with the initial position `ScrollPosition.offset()` or `ScrollPosition.keyset()` to ensure the first element is included in the result. Scrolling from `ScrollPosition.offset(0)` will resume scrolling after the first element. 
 
 [[jpa]]
@@ -70,7 +69,7 @@ To allow users to upgrade on their own pace the `spring-data-mongodb` _4.3.x_ li
 
 === Declarative way for setting MongoDB transaction options — https://github.com/spring-projects/spring-data-mongodb/issues/1628[GH-1628]
 
-Utilizing `@Transactional#label` allows to set MongoDB specific attributes for a transaction. By default the `mongo:` prefix is used to identify applicable labels which may look like the following:
+Utilizing `@Transactional#label` allows to set MongoDB-specific attributes for a transaction. By default the `mongo:` prefix is used to identify applicable labels which may look like the following:
 
 [source,java]
 ----
@@ -106,10 +105,9 @@ There might be scenarios where accidentally custom write queries were issued in 
 [[redis]]
 == Spring Data Redis - 3.3
 
-=== Behaviour Changes
+=== Behavior Changes in Random Key (Cluster)
 
-- **Random Key (Cluster):** 
-`RedisKeyCommands#randomkey()` will no longer randomly visit available servers returning the first non null result, but return the value, which may be null, obtained via the underlying Redis Driver. (https://github.com/spring-projects/spring-data-redis/pull/2889[GH-2889])
+`RedisKeyCommands#randomkey()` will no longer randomly visit available servers, returning the first non-null result but return the value, which may be null, obtained via the underlying Redis Driver, see (https://github.com/spring-projects/spring-data-redis/pull/2889[GH-2889]).
 
 
 [[keyvalue]]
