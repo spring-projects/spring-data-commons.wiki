@@ -6,7 +6,7 @@
 
 [%collapsible]
 ====
-* Spring Data Build - 3.3
+* Spring Data Build - 3.4
 * <<commons>>
 * <<jpa>>
 * <<relational>>
