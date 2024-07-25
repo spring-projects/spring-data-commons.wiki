@@ -1,6 +1,7 @@
 = General Themes
 
-* …
+* Revise JPA Query Enhancer
+* Add keyspace qualification for Cassandra tables and user-defined types
 
 = Participating Modules
 
@@ -50,6 +51,46 @@ SQL and JPQL query parsers were refined for an enhanced `QueryRenderer` model. A
 
 [[cassandra]]
 == Spring Data for Apache Cassandra - 4.4
+
+=== Keyspace qualification for tables and user-defined types
+
+`@Table` and `@UserDefinedType` now accept a `keyspace` attribute to use a different keyspace than the CQL session keyspace when interacting with these without the need for intermediate `USE <keyspace>` statements. This feature can leave the CQL session in the configured keyspace and eliminates the need to run multiple CQL sessions while your application accesses data from a different keyspace.
+
+Additionally, you can configure a `KeyspaceProvider` for `StatementFactory` that is used with `CassandraTemplate` and its asynchronous and reactive variants.
+
+[source,java]
+----
+CassandraTemplate template = …;
+
+template.getStatementFactory().setKeyspaceProvider((entity, tableName) -> …);
+----
+
+`KeyspaceProvider` by default uses the keyspace configured in `CassandraPersistentEntity` which represents the model of `@Table` and `@UserDefinedType` classes.
+
+=== Refined CQL Specification Entrypoints
+
+We introduced `SpecificationBuilder` and `CqlGenerator` as entry points for easier CQL specification discoverability. Previously, specifications were loosely coupled in the `specification` package. Code that wanted to generate CQL from specifications had to look up the appropriate CQL generator and use it with the specification.
+
+This is much easier now:
+
+[source,java]
+----
+CqlSpecification createKeyspace = SpecificationBuilder.createKeyspace("my_keyspace")
+		.with(KeyspaceOption.REPLICATION, KeyspaceAttributes.newSimpleReplication())
+		.with(KeyspaceOption.DURABLE_WRITES, true);
+
+// results in CREATE KEYSPACE my_keyspace WITH replication = {'class': 'SimpleStrategy', 'replication_factor': '1'} AND durable_writes = true
+String cql = CqlGenerator.toCql(createKeyspace);
+
+
+CreateTableSpecification createTable = CreateTableSpecification.createTable("my_table")
+		.partitionKeyColumn("last_name", DataTypes.TEXT)
+		.partitionKeyColumn("first_name", DataTypes.TEXT)
+		.column("age", DataTypes.INT);
+
+// results in CREATE TABLE my_table (last_name text, first_name text, age int, PRIMARY KEY(last_name, first_name))
+String cql = CqlGenerator.toCql(createTable);
+----
 
 [[redis]]
 == Spring Data Redis - 3.4
