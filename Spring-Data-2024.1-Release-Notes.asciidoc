@@ -27,6 +27,38 @@
 [[commons]]
 == Spring Data Commons - 3.4 
 
+=== Repository Fragments SPI
+
+By default the Spring Data infrastructure only auto-detects fragments, custom extensions to a repository interface, within the repositories base-package. Therefore, fragments residing in another location or contributed by an external archive will not be found if they do not share a common namespace. +
+New in 3.4, `spring.factories` allows you to circumvent this restriction by providing both, fragment interface and implementation data as outlined in the following example.
+
+[source,java]
+----
+package com.acme.search;
+
+public interface SearchExtension<T> {
+    List<T> search(String text, Limit limit);
+}
+
+class DefaultSearchExtension<T> implements SearchExtension<T> {
+  // ...
+}
+----
+
+[source,properties]
+----
+com.acme.search.SearchExtension=com.acme.search.DefaultSearchExtension
+----
+
+[source,java]
+----
+package io.my.movies;
+
+interface MovieRepository extends CrudRepository<Movie, String>, SearchExtension<Movie> {
+
+}
+----
+
 [[jpa]]
 == Spring Data JPA - 3.4
 
