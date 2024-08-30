@@ -69,6 +69,60 @@ SQL and JPQL query parsers were refined for an enhanced `QueryRenderer` model. A
 [[relational]]
 == Spring Data Relational - 3.4
 
+
+=== Removal of deprecated API.
+
+We removed a considerable amount of deprecated API.
+
+==== JDBC
+
+```
+BasicJdbcConverter
+BatchJdbcOperations
+EntityRowMapper(PersistentPropertyPathExtension path, JdbcConverter converter, Identifier identifier)
+InsertStrategyFactory(NamedParameterJdbcOperations namedParameterJdbcOperations, BatchJdbcOperations batchJdbcOperations, Dialect dialect)
+JdbcConverter.mapRow
+JdbcIdentifierBuilder.forBackReferences(JdbcConverter converter, PersistentPropertyPathExtension path, @Nullable Object value)
+JdbcIdentifierBuilder.withQualifier(PersistentPropertyPathExtension path, Object value)
+QueryMapper(Dialect dialect, JdbcConverter converter)
+SqlParametersFactory(RelationalMappingContext context, JdbcConverter converter, Dialect dialect)
+JdbcAggregateOperations.delete(T aggregateRoot, Class<T> domainType)
+JdbcAggregateOperations.deleteAll(Iterable<? extends T> aggregateRoots, Class<T> domainType)
+MyBatisDataAccessStrategy(SqlSession sqlSession, IdentifierProcessing identifierProcessing)
+AbstractJdbcQuery.getQueryExecution(JdbcQueryMethod queryMethod, @Nullable ResultSetExtractor<?> extractor, RowMapper<?> rowMapper)
+```
+
+==== R2DBC
+
+```
+StatementMapper.getProjectedFields()
+QueryMapper.getMappedObject(Sort sort, @Nullable RelationalPersistentEntity<?> entity)
+QueryMapper.getMappedObject(BindMarkers markers, Criteria criteria, Table table, @Nullable RelationalPersistentEntity<?> entity)
+```
+
+==== Relational
+
+```
+BasicRelationalConverter
+MappingRelationalConverter.createInstance(PersistentEntity<T, RelationalPersistentProperty> entity,	Function<Parameter<?, RelationalPersistentProperty>, Object> parameterValueProvider)
+RelationalConverter.createInstance(PersistentEntity<T, RelationalPersistentProperty> entity, Function<Parameter<?, RelationalPersistentProperty>, Object> parameterValueProvider) 
+BasicRelationalPersistentProperty(Property property, PersistentEntity<?, RelationalPersistentProperty> owner,	SimpleTypeHolder simpleTypeHolder, RelationalMappingContext context)
+BasicRelationalPersistentProperty.getReverseColumnName(PersistentPropertyPathExtension path)
+CachingNamingStrategy.getReverseColumnName(PersistentPropertyPathExtension path)
+DefaultNamingStrategy.getReverseColumnName(PersistentPropertyPathExtension path)
+DefaultNamingStrategy.INSTANCE
+NamingStrategy.getReverseColumnName(PersistentPropertyPathExtension path)
+DerivedSqlIdentifier.getReference(IdentifierProcessing processing)
+EmbeddedRelationalPersistentProperty.getReverseColumnName(PersistentPropertyPathExtension path)
+PersistentPropertyPathExtension
+RelationalPersistentProperty.getReverseColumnName(PersistentPropertyPathExtension path)
+CompositeSqlIdentifier.getReference(IdentifierProcessing processing)
+DefaultSqlIdentifier.getReference(IdentifierProcessing processing)
+SqlIdentifier.getReference(IdentifierProcessing processing)
+```
+
+
+
 [[mongodb]]
 == Spring Data MongoDB - 4.4
 
