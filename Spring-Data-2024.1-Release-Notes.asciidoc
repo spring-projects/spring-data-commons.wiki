@@ -181,6 +181,12 @@ String cql = CqlGenerator.toCql(createTable);
 [[redis]]
 == Spring Data Redis - 3.4
 
+=== Deprecate our Micrometer Integration in favor of Lettuce's Micrometer Observability
+
+With this revision, we deprecate our own `MicrometerTracingAdapter` and support classes as the Micrometer integration in Lettuce has already been established for several versions. Use Lettuce's `io.lettuce.core.tracing.MicrometerTracing` implementation instead of `MicrometerTracingAdapter`.
+
+The deprecated integration will be removed in the next major revision.
+
 [[keyvalue]]
 == Spring Data KeyValue - 3.4
 
