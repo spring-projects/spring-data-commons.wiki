@@ -185,7 +185,7 @@ String cql = CqlGenerator.toCql(createTable);
 
 With this revision, we deprecate our own `MicrometerTracingAdapter` and support classes as the Micrometer integration in Lettuce has already been established for several versions. Use Lettuce's `io.lettuce.core.tracing.MicrometerTracing` implementation instead of `MicrometerTracingAdapter`.
 
-The deprecated integration will be removed in the next major revision.
+The deprecated integration will be removed with the next major revision.
 
 [[keyvalue]]
 == Spring Data KeyValue - 3.4
