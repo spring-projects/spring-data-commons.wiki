@@ -121,10 +121,13 @@ DefaultSqlIdentifier.getReference(IdentifierProcessing processing)
 SqlIdentifier.getReference(IdentifierProcessing processing)
 ```
 
-
-
 [[mongodb]]
 == Spring Data MongoDB - 4.4
+
+=== Expiration Time for `@TimeSeries`
+
+Leverage the `@TimeSeries#expireAfter` option to have MongoDB automatically remove expired buckets.
+The attribute allows different duration formats like `10s`, `3h`,... as well as expression (`#{@mySpringBean.timeout}`) and property placeholder (`${my.property.timeout}`) syntax.
 
 [[neo4j]]
 == Spring Data Neo4j - 7.4
