@@ -184,6 +184,10 @@ String cql = CqlGenerator.toCql(createTable);
 [[redis]]
 == Spring Data Redis - 3.4
 
+=== Enable Jedis Lua usage in transaction and pipeline
+
+Jedis scripting commands (`EVAL`/`EVSALSHA` and `SCRIPT …`) can not be used in transactions and pipelining. This restriction was rooted in missing proper Lua support in early Jedis versions. 
+
 === Deprecate our Micrometer Integration in favor of Lettuce's Micrometer Observability
 
 With this revision, we deprecate our own `MicrometerTracingAdapter` and support classes as the Micrometer integration in Lettuce has already been established for several versions. Use Lettuce's `io.lettuce.core.tracing.MicrometerTracing` implementation instead of `MicrometerTracingAdapter`.
