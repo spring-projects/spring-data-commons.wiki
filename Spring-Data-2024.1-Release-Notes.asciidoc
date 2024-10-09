@@ -60,7 +60,7 @@ interface MovieRepository extends CrudRepository<Movie, String>, SearchExtension
 }
 ----
 
-==== Value Expression support for Repository Query Methods
+=== Value Expression support for Repository Query Methods
 
 We expanded Value Expression support (general support introduced earlier in https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2024.0-Release-Notes[2024.0]) to Repository Query methods. You can now leverage property-placeholders in Query methods annotated with `@Query`.
 
