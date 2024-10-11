@@ -199,6 +199,20 @@ With this revision, we deprecate our own `MicrometerTracingAdapter` and support 
 
 The deprecated integration will be removed with the next major revision.
 
+=== Customization of `JedisClientConfig` through `JedisClientConfigBuilderCustomizer`
+
+We introduced a customization mechanism for Jedis to apply customizations to `JedisClientConfig`. You can register a customizer through `JedisClientConfigurationBuilder.customize(…)` as shown in the following example:
+
+[source,java]
+----
+JedisClientConfiguration.builder()
+	.customize(builder -> {
+		builder
+			.resp3()
+			.clientSetInfoConfig(new ClientSetInfoConfig("spring"));
+	}).build();
+----
+
 [[keyvalue]]
 == Spring Data KeyValue - 3.4
 
