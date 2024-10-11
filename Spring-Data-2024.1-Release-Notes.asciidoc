@@ -207,8 +207,7 @@ We introduced a customization mechanism for Jedis to apply customizations to `Je
 ----
 JedisClientConfiguration.builder()
 	.customize(builder -> {
-		builder
-			.resp3()
+		builder.resp3()
 			.clientSetInfoConfig(new ClientSetInfoConfig("spring"));
 	}).build();
 ----
