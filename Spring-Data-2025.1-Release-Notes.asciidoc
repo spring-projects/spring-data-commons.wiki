@@ -1,5 +1,8 @@
 = General Themes
 
+* Upgrade to Spring Framework 7
+* Upgrade to Jakarta EE 11 (JPA 3.2, Servlet 6.1)
+* Upgrade to Kotlin 2.0
 * Strong use of JPQL in JPA
 * Removal of `ListenableFuture` support
 
