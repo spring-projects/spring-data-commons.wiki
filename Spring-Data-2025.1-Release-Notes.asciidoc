@@ -1,0 +1,82 @@
+= General Themes
+
+* Strong use of JPQL in JPA
+* Removal of `ListenableFuture` support
+
+= Participating Modules
+
+[%collapsible]
+====
+* Spring Data Build - 4.0
+* <<commons>>
+* <<jpa>>
+* <<relational>>
+* <<mongodb>>
+* <<neo4j>>
+* <<elasticsearch>>
+* <<couchbase>>
+* <<cassandra>>
+* <<redis>>
+* <<rest>>
+* <<keyvalue>>
+* <<ldap>>
+====
+
+= New and Noteworthy
+
+[[commons]]
+== Spring Data Commons - 4.0
+
+=== Removal of `ListenableFuture` support
+
+With Spring Framework removing support for `ListenableFuture`, we're removing support for `ListenableFuture` as well. Please use `CompletableFuture` when using `@Async` query methods.
+
+[[jpa]]
+== Spring Data JPA - 4.0
+
+[[relational]]
+== Spring Data Relational - 4.0
+
+[[mongodb]]
+== Spring Data MongoDB - 5.0
+
+[[neo4j]]
+== Spring Data Neo4j - 8.0
+
+[[elasticsearch]]
+== Spring Data Elasticsearch - 6.0
+
+[[couchbase]]
+== Spring Data Couchbase - 6.0
+
+[[cassandra]]
+== Spring Data for Apache Cassandra - 5.0
+
+=== Removal of `ListenableFuture` support
+
+With Spring Framework removing support for `ListenableFuture`, we're removing support for `ListenableFuture` as well. Packages `org.springframework.data.cassandra.core.cql.legacy` and `org.springframework.data.cassandra.core.legacy` are removed. Use asynchronous template API implementations and their utilities from `org.springframework.data.cassandra.core.cql` respective `org.springframework.data.cassandra.core`.
+
+[[redis]]
+== Spring Data Redis - 4.0
+
+[[keyvalue]]
+== Spring Data KeyValue - 4.0
+
+[[rest]]
+== Spring Data REST - 5.0
+
+[[ldap]]
+== Spring Data LDAP - 4.0
+
+= Release Dates
+
+* M1 - December 2024 
+* M2 - January 2025
+* M3 - March 2025
+* M4 - May 2025
+* M5 - July 2025 
+* RC1 - Sept 2025
+* RC2 - Oct 2025
+* GA - Nov 2025
+* OSS Support until: May 2025
+* End of Life: Sept 2026
