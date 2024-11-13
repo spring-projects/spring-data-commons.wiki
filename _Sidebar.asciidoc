@@ -10,21 +10,19 @@ link:Release-Trains[**Release Trains**]
 
 link:Spring-Data-2025.1-Release-Notes[**2025.1** (Preview)]
 
-link:Spring-Data-2024.0-Release-Notes[**2024.0** (Preview)]
+link:Spring-Data-2025.0-Release-Notes[**2025.0** (Preview)]
+
+link:Spring-Data-2024.0-Release-Notes[**2024.0**]
 
 link:Spring-Data-2023.1-(Vaughan)-Release-Notes[**2023.1 (Vaughan)**]
 
-link:Spring-Data-2023.0-(Ullman)-Release-Notes[**2023.0 (Ullman)**]
+link:Spring-Data-2023.0-(Ullman)-Release-Notes[**2023.0 (Ullman)** __OSS EOL__, __Enterprise Support__]
 
-link:Spring-Data-2022.0-(Turing)-Release-Notes[**2022.0 (Turing)**]
+link:Spring-Data-2022.0-(Turing)-Release-Notes[**2022.0 (Turing)** __OSS EOL__, __Enterprise Support__]
 
-link:Spring-Data-2021.2-(Raj)-Release-Notes[**2021.2 (Raj)**]
+link:Spring-Data-2021.2-(Raj)-Release-Notes[**2021.2 (Raj)** __OSS EOL__, __Enterprise Support__]
 
-link:Spring-Data-2021.1-(Q)-Release-Notes[**2021.1 (Q)**]
-
-link:Release-Train-2021.0-(Pascal)[**2021.0 (Pascal)**]
-
-link:Release-Train-Ockham-(2020.0.0)[**2020.0 (Ockham)**]
+link:Spring-Data-2021.1-(Q)-Release-Notes[**2021.1 (Q)** __EOL__]
 
 ## Development Process
 
