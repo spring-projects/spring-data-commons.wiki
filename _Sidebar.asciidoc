@@ -16,11 +16,11 @@ link:Spring-Data-2024.0-Release-Notes[**2024.0**]
 
 link:Spring-Data-2023.1-(Vaughan)-Release-Notes[**2023.1 (Vaughan)**]
 
-link:Spring-Data-2023.0-(Ullman)-Release-Notes[**2023.0 (Ullman)** __OSS EOL__, __Enterprise Support__]
+link:Spring-Data-2023.0-(Ullman)-Release-Notes[**2023.0 (Ullman)** __OSS EOL__]
 
-link:Spring-Data-2022.0-(Turing)-Release-Notes[**2022.0 (Turing)** __OSS EOL__, __Enterprise Support__]
+link:Spring-Data-2022.0-(Turing)-Release-Notes[**2022.0 (Turing)** __OSS EOL__]
 
-link:Spring-Data-2021.2-(Raj)-Release-Notes[**2021.2 (Raj)** __OSS EOL__, __Enterprise Support__]
+link:Spring-Data-2021.2-(Raj)-Release-Notes[**2021.2 (Raj)** __OSS EOL__]
 
 link:Spring-Data-2021.1-(Q)-Release-Notes[**2021.1 (Q)** __EOL__]
 
