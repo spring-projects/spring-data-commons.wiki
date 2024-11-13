@@ -1,0 +1,71 @@
+= General Themes
+
+* `Vector` abstraction to represent AI embeddings
+
+= Participating Modules
+
+[%collapsible]
+====
+* Spring Data Build - 3.5
+* <<commons>>
+* <<jpa>>
+* <<relational>>
+* <<mongodb>>
+* <<neo4j>>
+* <<elasticsearch>>
+* <<couchbase>>
+* <<cassandra>>
+* <<redis>>
+* <<rest>>
+* <<keyvalue>>
+* <<ldap>>
+====
+
+= New and Noteworthy
+
+[[commons]]
+== Spring Data Commons - 3.5 
+
+
+[[jpa]]
+== Spring Data JPA - 3.5
+
+
+[[relational]]
+== Spring Data Relational - 3.5
+
+[[mongodb]]
+== Spring Data MongoDB - 4.5
+
+[[neo4j]]
+== Spring Data Neo4j - 7.5
+
+[[elasticsearch]]
+== Spring Data Elasticsearch - 5.5
+
+[[couchbase]]
+== Spring Data Couchbase - 5.5
+
+[[cassandra]]
+== Spring Data for Apache Cassandra - 4.5
+
+
+[[redis]]
+== Spring Data Redis - 3.5
+
+[[keyvalue]]
+== Spring Data KeyValue - 3.5
+
+[[rest]]
+== Spring Data REST - 4.5
+
+[[ldap]]
+== Spring Data LDAP - 3.5
+
+= Release Dates
+
+* M1 - Feb 14, 2025
+* RC - April 11, 2025
+* GA - May 16, 2025
+* OSS Support until: May 2026
+* End of Life: Sept 2027
