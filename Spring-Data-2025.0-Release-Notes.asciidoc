@@ -26,6 +26,11 @@
 [[commons]]
 == Spring Data Commons - 3.5 
 
+=== Mark pure Repository SpEL Components for Removal
+
+After introducing support for Value Expressions, we now no longer require components that only support SpEL without following the newly introduced Value Expressions API. Therefore, we're deprecating `QueryMethodEvaluationContextProvider` (and its reactive variants), and `SpelEvaluator` for removal in the next major release.
+
+Please migrate off this API towards their Value Expression replacements.
 
 [[jpa]]
 == Spring Data JPA - 3.5
@@ -48,7 +53,6 @@
 
 [[cassandra]]
 == Spring Data for Apache Cassandra - 4.5
-
 
 [[redis]]
 == Spring Data Redis - 3.5
