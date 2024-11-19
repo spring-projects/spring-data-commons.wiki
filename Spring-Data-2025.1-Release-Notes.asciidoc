@@ -108,11 +108,10 @@ With Spring Framework removing support for `ListenableFuture`, we're removing su
 
 = Release Dates
 
-* M1 - December 2024 
-* M2 - January 2025
-* M3 - March 2025
-* M4 - May 2025
-* M5 - July 2025 
+* M1 - January 2025
+* M2 - March 2025
+* M3 - May 2025
+* M4 - July 2025 
 * RC1 - Sept 2025
 * RC2 - Oct 2025
 * GA - Nov 2025
