@@ -34,6 +34,41 @@
 
 With Spring Framework removing support for `ListenableFuture`, we're removing support for `ListenableFuture` as well. Please use `CompletableFuture` when using `@Async` query methods.
 
+=== Removal of deprecated API
+
+**PersistenceConstructor Migration**
+
+* Removal of `@PersistenceConstructor` in favor of `@PersistenceCreator`
+* Removal of `Parameter.hasSpelExpression()` in favor of `hasValueExpression()`.
+* Removal of `PersistentEntity.getPersistenceConstructor()` in favor of `PersistentEntity.getInstanceCreatorMetadata()`
+and `isConstructorArgument(…)` in favor of `isCreatorArgument(…)`.
+* Removal of `PreferredConstructor.isConstructorParameter(…)` `isCreatorParameter(…)`.
+* Removal of `MappingInstantiationException.getConstructor(…)` in favor of `getEntityCreator()`.
+
+**SpEL to Value Expression Migration**
+
+* Removal of `DefaultSpELExpressionEvaluator` and `SpELExpressionEvaluator` in favor of `ValueExpressionEvaluator`.
+* Removal of `SpELExpressionParameterValueProvider` in favor of `ValueExpressionParameterValueProvider`.
+* Removal of `ValueExpressionParameterValueProvider.potentiallyConvertSpelValue(…)` in favor of  `potentiallyConvertExpressionValue(…)`.
+* Removed `ExtensionAwareQueryMethodEvaluationContextProvider`, `QueryMethodEvaluationContextProvider` and their reactive variants in favor of Value Expression support. `QueryMethodValueEvaluationContextAccessor.createEvaluationContextProvider(beanFactory)` can help to create default instances.
+* Removed `SpelEvaluator` and `SpelQueryContext` in favor of `ValueExpressionQueryRewriter`
+
+**QueryMethod Parameters Revision**
+
+* Removed `QueryMethod.createParameters(Method method, TypeInformation<?> domainType)` in favor of `createParameters(ParametersSource parametersSource)`
+* Removal of `Parameter(MethodParameter parameter)` and `Parameters(Method method, Function<MethodParameter, T> parameterFactory)`.
+
+**Other Changes**
+
+* Removal of `PersistentPropertyPath.getRequiredLeafProperty()` in favor of `getLeafProperty()`.
+* `QPageRequest` constructors are `private` now, use `of` factory methods.
+* Removal of `AnnotationRepositoryConfigurationSource` constructor
+* Removal of `RepositoryFactorySupport.getTargetRepositoryViaReflection(…)`, use `instantiateClass(…)` instead.
+* Removed `PagedResourcesAssembler.getMethodParameter(…)` without replacement
+* Removed `org.springframework.data.repository.util.ReactiveWrappers` in favor of the variant in the `org.springframework.data.util` package.
+* `ClassTypeInformation` was made package-protected. Obtain instances of `TypeInformation` using the appropriate factory methods on `TypeInformation`.
+* Removal of the `org.springframework.data.type.classreading` package in favor of Spring's `AnnotationMetadata`.
+
 [[jpa]]
 == Spring Data JPA - 4.0
 
