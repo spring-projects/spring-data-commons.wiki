@@ -58,6 +58,11 @@ and `isConstructorArgument(…)` in favor of `isCreatorArgument(…)`.
 * Removed `QueryMethod.createParameters(Method method, TypeInformation<?> domainType)` in favor of `createParameters(ParametersSource parametersSource)`
 * Removal of `Parameter(MethodParameter parameter)` and `Parameters(Method method, Function<MethodParameter, T> parameterFactory)`.
 
+**`ClassUtils` and `ReflectionUtils` Revision**
+
+* Removal of `CastUtils` without replacement. Apply casting where necessary.
+* Removal of `org.springframework.data.repository.util.ClassUtils`. Several methods went into `org.springframework.data.util.ClassUtils` and `ReflectionUtils`.
+
 **Other Changes**
 
 * Removal of `PersistentPropertyPath.getRequiredLeafProperty()` in favor of `getLeafProperty()`.
