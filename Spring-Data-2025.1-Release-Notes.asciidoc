@@ -77,6 +77,16 @@ and `isConstructorArgument(…)` in favor of `isCreatorArgument(…)`.
 [[jpa]]
 == Spring Data JPA - 4.0
 
+=== Replace derived `CriteriaQuery` with String-based queries
+
+15 years ago, Spring Data JPA started to see first light. Back then, it used String-based queries and eventually moved to JPA's `CriteriaQuery` API to avoid string concatenation when building queries. It has been quite a ride with the Criteria API being powerful yet restricted as Hibernate was capable of way more functionality than exposed through the Criteria API (e.g. Nulls Precedence when sorting).
+
+A couple years into Criteria API, we started noticing a huge performance penalty using Criteria API. JPA providers have to evaluate the entire query on each query creation whereas Hibernate is able to cache queries much better when using String-based JPQL queries.
+
+We finally decided to explore a JPQL-based approach to derived queries and we found a 3.5x improvement in running such queries. While the factor 3.5x applies to in-memory databases, a typical application can still benefit from a roughly 25% improvement in query throughput by leveraging Hibernate's query caching.
+
+Using an different API that has proved over 15 years bears quite some risk in breaking applications that otherwise ran fine. We need your feedback to let us know about cases that behave differently in comparison to the previous version.
+
 [[relational]]
 == Spring Data Relational - 4.0
 
