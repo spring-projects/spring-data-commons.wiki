@@ -35,7 +35,6 @@ Please migrate off this API towards their Value Expression replacements.
 [[jpa]]
 == Spring Data JPA - 3.5
 
-
 [[relational]]
 == Spring Data Relational - 3.5
 
@@ -59,6 +58,22 @@ Please migrate off this API towards their Value Expression replacements.
 
 [[keyvalue]]
 == Spring Data KeyValue - 3.5
+
+=== Support for `Not`, `NotIn`, and `NotLike` query keywords
+
+Map-based repositories now support `Not`, `NotIn`, and `NotLike` keywords when using query derivation.
+
+[source,java]
+----
+interface PersonRepository extends Repository<Person, String> {
+
+  Person findByFirstnameNot(String firstname);
+
+  Person findByFirstnameNotLike(String firstname);
+
+  Person findByFirstnameNotIn(List<String> in);
+}
+----
 
 [[rest]]
 == Spring Data REST - 4.5
