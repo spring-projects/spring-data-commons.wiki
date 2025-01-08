@@ -77,15 +77,29 @@ and `isConstructorArgument(…)` in favor of `isCreatorArgument(…)`.
 [[jpa]]
 == Spring Data JPA - 4.0
 
+=== Upgrade to JPA 3.2
+
+Spring Data JPA 4.0 upgrades its baseline to JPA 3.2, requiring Hibernate 7.0 and respective Eclipselink 5.0 runtime versions. With the upgrade, we refined our implementations to use `Query.getSingleResultOrNull()` for single-result query methods, resulting in the avoidance of `NoResultException`. Further changes include support of `union`, `intersect`, `except`, `cast`, `left`, `right`, and `replace` functions, and support for the `||` string concatenation operator.
+
+=== Nulls Precedence
+
+Upgrading to JPA 3.2 allows consistent support for nulls precedence in `Sort` expressions as the Criteria Query API allows declaration of nulls precedence. Previously, we only supported nulls precedence in JPQL queries.
+
 === Replace derived `CriteriaQuery` with String-based queries
 
 15 years ago, Spring Data JPA started to see first light. Back then, it used String-based queries and eventually moved to JPA's `CriteriaQuery` API to avoid string concatenation when building queries. It has been quite a ride with the Criteria API being powerful yet restricted as Hibernate was capable of way more functionality than exposed through the Criteria API (e.g. Nulls Precedence when sorting).
 
-A couple years into Criteria API, we started noticing a huge performance penalty using Criteria API. JPA providers have to evaluate the entire query on each query creation whereas Hibernate is able to cache queries much better when using String-based JPQL queries.
+A couple of years into Criteria API, we started noticing a huge performance penalty using Criteria API. JPA providers have to evaluate the entire query on each query creation, whereas Hibernate is able to cache queries much better when using String-based JPQL queries.
 
 We finally decided to explore a JPQL-based approach to derived queries and we found a 3.5x improvement in running such queries. While the factor 3.5x applies to in-memory databases, a typical application can still benefit from a roughly 25% improvement in query throughput by leveraging Hibernate's query caching.
 
-Using an different API that has proved over 15 years bears quite some risk in breaking applications that otherwise ran fine. We need your feedback to let us know about cases that behave differently in comparison to the previous version.
+Using a different API that has proven over 15 years bears quite some risk in breaking applications that otherwise ran fine. We would appreciate your feedback on cases that behave differently than the previous version.
+
+=== Refined Specification API
+
+We revised our Specification API to better reflect its usage. Over time, we introduced specification support for delete queries, which uses a different query type hierarchy (`CriteriaDelete`), and that wasn't an ideal fit for existing interfaces accepting `CriteriaQuery`.
+
+We introduced `DeleteSpecification` and `UpdateSpecification` to enable seamless usage of delete respective update queries. Along with that change, we also introduced `PredicateSpecification` to define reusable specification functions that return `Predicate` regardless of the query context in which they are used.
 
 [[relational]]
 == Spring Data Relational - 4.0
@@ -107,7 +121,7 @@ Using an different API that has proved over 15 years bears quite some risk in br
 
 === Removal of `ListenableFuture` support
 
-With Spring Framework removing support for `ListenableFuture`, we're removing support for `ListenableFuture` as well. Packages `org.springframework.data.cassandra.core.cql.legacy` and `o.s.d.c.core.legacy` are removed. Use asynchronous template API implementations and their utilities from `o.s.d.c.core.cql` respective `o.s.d.c.core`.
+With Spring Framework removing support for `ListenableFuture`, we're removing support for `ListenableFuture` as well. Packages `org.springframework.data.cassandra.core.cql.legacy` and `o.s.d.c.core.legacy` are removed. Use asynchronous template API implementations and their utilities from `o.s.d.c.core.cql` respective `o.s.d.c.core` returning `CompletableFuture`.
 
 [[redis]]
 == Spring Data Redis - 4.0
