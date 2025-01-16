@@ -126,6 +126,10 @@ With Spring Framework removing support for `ListenableFuture`, we're removing su
 [[redis]]
 == Spring Data Redis - 4.0
 
+=== Removal of `MicrometerTracingAdapter`
+
+We've removed `MicrometerTracingAdapter` in favor of Lettuce's built-in Micrometer support through `MicrometerTracing`.
+
 [[keyvalue]]
 == Spring Data KeyValue - 4.0
 
