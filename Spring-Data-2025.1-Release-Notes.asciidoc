@@ -97,9 +97,11 @@ Using a different API that has proven over 15 years bears quite some risk in bre
 
 === Refined Specification API
 
-We revised our Specification API to better reflect its usage. Over time, we introduced specification support for delete queries, which uses a different query type hierarchy (`CriteriaDelete`), and that wasn't an ideal fit for existing interfaces accepting `CriteriaQuery`.
+We revised our Specification API to reflect its usage better. Over time, we introduced specification support for delete queries, which uses a different query type hierarchy (`CriteriaDelete`), and that wasn't an ideal fit for existing interfaces accepting `CriteriaQuery`.
 
 We introduced `DeleteSpecification` and `UpdateSpecification` to enable seamless usage of delete respective update queries. Along with that change, we also introduced `PredicateSpecification` to define reusable specification functions that return `Predicate` regardless of the query context in which they are used.
+
+Related to a refined Specification API, we extended the fluent `findBy(…)` API to return a `Slice` without running a count query. Also, paginated queries optionally accept a count specification if the count query should be provided (i.e., an optimized query).
 
 [[relational]]
 == Spring Data Relational - 4.0
