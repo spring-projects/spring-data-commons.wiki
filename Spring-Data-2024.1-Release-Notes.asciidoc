@@ -60,6 +60,8 @@ interface MovieRepository extends CrudRepository<Movie, String>, SearchExtension
 }
 ----
 
+With this change, we also disabled invocation metadata by default as the majority of users doesn't require metadata and so we improve our resource usage. If you require `ExposeInvocationInterceptor.currentInvocation()` metadata, then you can selectively enable it on a per-repository basis by post-processing `RepositoryFactoryBeanSupport`. Setting `RepositoryFactoryBeanSupport.setExposeMetadata(true)` will expose invocation metadata.
+
 === Value Expression support for Repository Query Methods
 
 We expanded Value Expression support (general support introduced earlier in https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2024.0-Release-Notes[2024.0]) to Repository Query methods. You can now leverage property-placeholders in Query methods annotated with `@Query`.
