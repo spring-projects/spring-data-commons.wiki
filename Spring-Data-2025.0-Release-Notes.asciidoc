@@ -53,6 +53,46 @@ Please migrate off this API towards their Value Expression replacements.
 [[cassandra]]
 == Spring Data for Apache Cassandra - 4.5
 
+=== Upgrade to Cassandra 5
+
+We've upgraded the Cassandra driver to version 4.19 and we're building against Cassandra 5.0.
+
+=== Support for Storage-Attached Indexes
+
+Spring Data Cassandra ships with support for https://cassandra.apache.org/_/blog/Apache-Cassandra-5.0-Features-Storage-Attached-Indexes.html[Storage-Attached Indexes]. Specifically, we provide programmatic interfaces to specify and generate CQL for `CREATE INDEX … USING 'sai'` and the `@SaiIndexed` annotation for text and vector index definitions.
+
+=== Vector Search support
+
+With introducing the Spring Data `Vector` type, we now allow using vector data types in mapped entities. We support both, Cassandra's `CqlVector` and our `Vector` type to insert and query for vector data. Cassandra uses vectors in queries for similarity and ordering.
+
+[source,java]
+----
+@Table
+class CommentSearch {
+
+	String comment;
+
+	float similarity;
+}
+
+@Table
+class Comments {
+
+	@Id UUID id;
+	String comment;
+
+	@VectorType(dimensions = 5)
+	@SaiIndexed Vector vector;
+}
+
+Vector vector = Vector.of(/* from your Embedding */);
+Columns columns = Columns.empty().include("comment").select("vector",
+		it -> it.similarity(vector).cosine().as("similarity"));
+Query query = Query.select(columns).limit(3).sort(VectorSort.ann("vector", vector));
+
+List<CommentSearch> result = template.query(Comments.class).as(CommentSearch.class).matching(query).all();
+----
+
 [[redis]]
 == Spring Data Redis - 3.5
 
