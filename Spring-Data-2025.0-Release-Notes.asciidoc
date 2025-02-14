@@ -32,6 +32,21 @@ After introducing support for Value Expressions, we now no longer require compon
 
 Please migrate off this API towards their Value Expression replacements.
 
+=== Vector domain type
+
+A growing number of databases have support for vector data mainly in the form of an array of floating-point numbers or quantized int8 (8-bit-integer). The newly introduced `Vector` type allows abstracting the underlying values within the domain model to simplify declaration, portability, and default storage options.
+
+[source,java]
+----
+class Article {
+    
+    Vector embedding;
+}
+
+Article article = new Article();
+article.setEmbedding(Vector.of(model.getVectorOutput()));
+----
+
 [[jpa]]
 == Spring Data JPA - 3.5
 
@@ -40,6 +55,34 @@ Please migrate off this API towards their Value Expression replacements.
 
 [[mongodb]]
 == Spring Data MongoDB - 4.5
+
+=== Vector Search support
+
+MongoDB Vector Search uses a `$vectorSearch` aggregation stage to run queries against specialized indexes that can be created using the new 
+ `VectorIndex` via `SearchIndexOperations`. The `VectorSearchOperation` can be part of an aggregation pipeline to do similarity search against vector data.
+
+[source,java]
+----
+VectorIndex index = new VectorIndex("vector_index")
+  .addVector("embedding"), vector -> vector.dimensions(1536).similarity(COSINE))
+  .addFilter("year");
+
+mongoTemplate.searchIndexOps(Movie.class)
+  .createIndex(index);
+
+// ...
+
+VectorSearchOperation search = VectorSearchOperation.search("vector_index")
+  .path("embedding")
+  .vector( ... )
+  .numCandidates(150)
+  .limit(10)
+  .quantization(SCALAR)
+  .withSearchScore("score");
+
+AggregationResults<MovieWithSearchScore> results = mongoTemplate
+  .aggregate(newAggregation(Movie.class, search), MovieWithSearchScore.class);
+----
 
 [[neo4j]]
 == Spring Data Neo4j - 7.5
