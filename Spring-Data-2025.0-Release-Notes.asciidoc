@@ -84,6 +84,12 @@ AggregationResults<MovieWithSearchScore> results = mongoTemplate
   .aggregate(newAggregation(Movie.class, search), MovieWithSearchScore.class);
 ----
 
+=== Refined Bean Validation Callbacks
+
+We refined our Bean Validation arrangement, moving off Application Events in favor of Entity Callbacks, which are much more predictable from an invocation chain perspective. We introduced `ValidatingEntityCallback` and `ReactiveValidatingEntityCallback` for reactive usage and deprecated `ValidatingMongoEventListener`.
+
+With this change, reactive users can use Bean Validation and participate in a coordinate error signal flow.
+
 [[neo4j]]
 == Spring Data Neo4j - 7.5
 
