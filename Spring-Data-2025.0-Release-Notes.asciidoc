@@ -47,6 +47,10 @@ Article article = new Article();
 article.setEmbedding(Vector.of(model.getVectorOutput()));
 ----
 
+=== Nullability Constraints on Interface Projections
+
+In environments having nullability constraints enabled, interface based projections will enforce those on exposed getter methods. Instead of returning `null` for getters marked as non nullable, an exception will be raised.
+
 [[jpa]]
 == Spring Data JPA - 3.5
 
@@ -89,6 +93,11 @@ AggregationResults<MovieWithSearchScore> results = mongoTemplate
 We refined our Bean Validation arrangement, moving off Application Events in favor of Entity Callbacks, which are much more predictable from an invocation chain perspective. We introduced `ValidatingEntityCallback` and `ReactiveValidatingEntityCallback` for reactive usage and deprecated `ValidatingMongoEventListener`.
 
 With this change, reactive users can use Bean Validation and participate in a coordinate error signal flow.
+
+=== Sort Support for replace and update first/one 
+
+User running MongoDB 8.0+ can benefit from passing on a potential `Sort` along with the `Query` to identify the target document of the replace/update operation.
+
 
 [[neo4j]]
 == Spring Data Neo4j - 7.5
