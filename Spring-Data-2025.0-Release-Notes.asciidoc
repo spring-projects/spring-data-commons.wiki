@@ -98,6 +98,20 @@ With this change, reactive users can use Bean Validation and participate in a co
 
 User running MongoDB 8.0+ can benefit from passing on a potential `Sort` along with the `Query` to identify the target document of the replace/update operation.
 
+=== Configuration for default `BigDecimal` and `BigInteger` representation
+
+We've introduced configuration API to set the default representation for `BigDecimal` and `BigInteger` values. By default, these are represented as strings unless annotating domain properties with `@Field(targetType = FieldType.DECIMAL128)`.
+
+To change the default, use `MongoCustomConversions` to set your preference as shown in the following example:
+
+[source,java]
+----
+MongoCustomConversions.create(it -> {
+	it.bigDecimal(MongoCustomConversions.BigDecimalRepresentation.DECIMAL128);
+});
+---- 
+
+Note that this default applies only to properties that aren't annotated with `@Field(targetType = …)`.
 
 [[neo4j]]
 == Spring Data Neo4j - 7.5
