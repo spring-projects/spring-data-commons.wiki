@@ -57,6 +57,16 @@ In environments having nullability constraints enabled, interface based projecti
 [[relational]]
 == Spring Data Relational - 3.5
 
+=== Spring Data JDBC - 3.5
+
+==== Support for Id generation by sequence
+
+Ids may now be generated from a sequence by adding `@Sequence` to an id attribute and specifying the name of the sequence.
+
+==== Add Stream support to JdbcAggregateOperations
+
+`JdbcAggregateOperations` has now methods return type `Stream`.
+
 [[mongodb]]
 == Spring Data MongoDB - 4.5
 
