@@ -106,6 +106,13 @@ Related to a refined Specification API, we extended the fluent `findBy(…)` API
 [[relational]]
 == Spring Data Relational - 4.0
 
+=== Spring Data JDBC - 4.0
+
+==== Removal of DbActionExecutionException
+
+`DbActionExecutionException` gets removed without replacement. Exceptions from `NamedParameterJdbcTemplate` now get thrown directly, without the extra wrapper.
+
+
 [[mongodb]]
 == Spring Data MongoDB - 5.0
 
