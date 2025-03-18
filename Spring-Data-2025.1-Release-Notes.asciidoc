@@ -103,6 +103,28 @@ We introduced `DeleteSpecification` and `UpdateSpecification` to enable seamless
 
 Related to a refined Specification API, we extended the fluent `findBy(…)` API to return a `Slice` without running a count query. Also, paginated queries optionally accept a count specification if the count query should be provided (i.e., an optimized query).
 
+=== Revision of `DeclaredQuery` and Introduction of `QueryEnhancerSelector`
+
+With this release, we widely revised `DeclaredQuery` and `QueryEnhancer`. Since introducing JSqlParser with Spring Data 3.0, we have constantly extended capabilities to introspect and rewrite queries. At some point, we were asked to force JSqlParser (or disable JSqlParser usage) but that turned out to be impossible given its design. We had to revise our arrangement entirely to decouple the individual parsing and analysis stages a declared query goes through. 
+
+Additionally, parts of `DeclaredQuery` and `QueryEnhancer` have been `public` API without intending to do so. With this major revision, we decoupled `DeclaredQuery` from its sole `StringQuery` implementation that would parse and introspect queries without a way to provide a strategy to select the intended `QueryEnhancer`.
+
+`QueryEnhancer` is now slimmed down to essential methods that are necessary for Query Introspection and Rewriting. `QueryEnhancerSelector` allows the implementation of `QueryEnhancer` selection (Regex, JSqlParser, JPQL). You can even provide your own `QueryEnhancer` implementation.
+
+With that change, the `spring.data.jpa.query.native.parser` option is gone and no longer available. You can configure `QueryEnhancerSelector` through `@EnableJpaRepositories`:
+
+====
+[source,java]
+----
+@Configuration
+@EnableJpaRepositories(queryEnhancerSelector = MyQueryEnhancerSelector.class)
+class ApplicationConfig {
+  // …
+}
+----
+====
+
+
 [[relational]]
 == Spring Data Relational - 4.0
 
