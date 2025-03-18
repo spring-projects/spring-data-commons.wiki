@@ -30,11 +30,11 @@
 [[commons]]
 == Spring Data Commons - 4.0
 
-=== Removal of `ListenableFuture` support
+=== Removal of `ListenableFuture` support ⚠️ Breaking Change
 
 With Spring Framework removing support for `ListenableFuture`, we're removing support for `ListenableFuture` as well. Please use `CompletableFuture` when using `@Async` query methods.
 
-=== Removal of deprecated API
+=== Removal of deprecated API ⚠️ Breaking Change
 
 **PersistenceConstructor Migration**
 
@@ -103,7 +103,7 @@ We introduced `DeleteSpecification` and `UpdateSpecification` to enable seamless
 
 Related to a refined Specification API, we extended the fluent `findBy(…)` API to return a `Slice` without running a count query. Also, paginated queries optionally accept a count specification if the count query should be provided (i.e., an optimized query).
 
-=== Revision of `DeclaredQuery` and Introduction of `QueryEnhancerSelector`
+=== Revision of `DeclaredQuery` and Introduction of `QueryEnhancerSelector` ⚠️ Breaking Change
 
 With this release, we widely revised `DeclaredQuery` and `QueryEnhancer`. Since introducing JSqlParser with Spring Data 3.0, we have constantly extended capabilities to introspect and rewrite queries. At some point, we were asked to force JSqlParser (or disable JSqlParser usage) but that turned out to be impossible given its design. We had to revise our arrangement entirely to decouple the individual parsing and analysis stages a declared query goes through. 
 
@@ -130,7 +130,7 @@ class ApplicationConfig {
 
 === Spring Data JDBC - 4.0
 
-==== Removal of DbActionExecutionException
+==== Removal of DbActionExecutionException ⚠️ Breaking Change
 
 `DbActionExecutionException` gets removed without replacement. Exceptions from `NamedParameterJdbcTemplate` now get thrown directly, without the extra wrapper.
 
@@ -150,14 +150,14 @@ class ApplicationConfig {
 [[cassandra]]
 == Spring Data for Apache Cassandra - 5.0
 
-=== Removal of `ListenableFuture` support
+=== Removal of `ListenableFuture` support ⚠️ Breaking Change
 
 With Spring Framework removing support for `ListenableFuture`, we're removing support for `ListenableFuture` as well. Packages `org.springframework.data.cassandra.core.cql.legacy` and `o.s.d.c.core.legacy` are removed. Use asynchronous template API implementations and their utilities from `o.s.d.c.core.cql` respective `o.s.d.c.core` returning `CompletableFuture`.
 
 [[redis]]
 == Spring Data Redis - 4.0
 
-=== Removal of `MicrometerTracingAdapter`
+=== Removal of `MicrometerTracingAdapter` ⚠️ Breaking Change
 
 We've removed `MicrometerTracingAdapter` in favor of Lettuce's built-in Micrometer support through `MicrometerTracing`.
 
