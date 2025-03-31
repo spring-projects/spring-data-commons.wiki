@@ -86,7 +86,7 @@ Joda Time and ThreeTenBackport are no longer supported for temporal type convers
 
 === Removal of RxJava 1 and 2 support
 
-RxJava 1 and 2 types are no longer supported when declaring reactive repository declarations. Please use either Project Reactor of RxJava 3 instead.
+RxJava 1 and 2 types are no longer supported when declaring reactive repository declarations. Please use either Project Reactor or RxJava 3 instead.
 
 === Refine `@PageableDefault` and `@SortDefault` annotations
 
