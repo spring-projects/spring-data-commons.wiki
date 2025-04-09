@@ -138,6 +138,11 @@ class ApplicationConfig {
 [[mongodb]]
 == Spring Data MongoDB - 5.0
 
+=== Removal of JMX support
+
+JMX support has been deprecated in version 4.5 and removed in 5.0.
+We recommend switching to Spring Boot https://docs.spring.io/spring-boot/reference/actuator/endpoints.html[Actuator Endpoints] and exposing those over JMX if needed.
+
 [[neo4j]]
 == Spring Data Neo4j - 8.0
 
