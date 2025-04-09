@@ -123,6 +123,11 @@ MongoCustomConversions.create(it -> {
 
 Note that this default applies only to properties that aren't annotated with `@Field(targetType = …)`.
 
+=== Deprecation of JMX support
+
+JMX support has been deprecated in version 4.5 and will be removed in 5.0.
+We recommend switching to Spring Boot https://docs.spring.io/spring-boot/reference/actuator/endpoints.html[Actuator Endpoints] and exposing those over JMX if needed.
+
 [[neo4j]]
 == Spring Data Neo4j - 7.5
 
