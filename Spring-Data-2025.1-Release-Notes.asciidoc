@@ -103,6 +103,10 @@ We introduced `DeleteSpecification` and `UpdateSpecification` to enable seamless
 
 Related to a refined Specification API, we extended the fluent `findBy(…)` API to return a `Slice` without running a count query. Also, paginated queries optionally accept a count specification if the count query should be provided (i.e., an optimized query).
 
+=== Light-weight `JpaSort.unsafe(…)` parsing for Specifications
+
+A selected set of expressions can now be used with `JpaSort.unsafe(…)` together with Specifications. The newly introduced parser for `ORDER BY` expressions translates `ORDER BY` items to JPA's Criteria API Expressions as much as possible. `ORDER BY` parsing can translate simple path expressions, function calls, and `CASE` clauses. Any more complex ordering items should be provided directly to `CriteriaQuery`.
+
 === Revision of `DeclaredQuery` and Introduction of `QueryEnhancerSelector` ⚠️ Breaking Change
 
 With this release, we widely revised `DeclaredQuery` and `QueryEnhancer`. Since introducing JSqlParser with Spring Data 3.0, we have constantly extended capabilities to introspect and rewrite queries. At some point, we were asked to force JSqlParser (or disable JSqlParser usage) but that turned out to be impossible given its design. We had to revise our arrangement entirely to decouple the individual parsing and analysis stages a declared query goes through. 
