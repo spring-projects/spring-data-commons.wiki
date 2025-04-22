@@ -54,6 +54,25 @@ In environments having nullability constraints enabled, interface based projecti
 [[jpa]]
 == Spring Data JPA - 3.5
 
+=== Constructor Expression Derivation for DTO Projections
+
+When using DTO Projections with String-based queries, your query must always declare a constructor expression for your JPA provider to properly instantiate the DTO type.
+Having JPQL parsers allows Spring Data JPA to collect information about projections and rewrite the query based on the returned type. Consider the following query methods:
+
+[source,java]
+----
+interface UserRepository extends Repository<User, Long> {
+
+  @Query("SELECT u FROM User u WHERE u.lastname = :lastname")
+  List<UserDto> findByLastname(String lastname);
+
+  @Query("SELECT u.firstname, u.lastname FROM User u WHERE u.lastname = :lastname")
+  List<UserDto> findMultipleColumnsByLastname(String lastname);
+}
+----
+
+Those methods select the primary alias and individual properties of the entity. Both cases are rewritten to a `SELECT new UserDto(u.firstname, u.lastname) …` form, simplifying the query you would express in `@Quer(…)`. In the first case, query rewriting uses the parameter list based on the primary DTO constructor. When encountering multi-selects, rewriting merely adds the constructor expression around existing parameters to avoid altering your selection.
+
 [[relational]]
 == Spring Data Relational - 3.5
 
