@@ -147,6 +147,21 @@ class ApplicationConfig {
 JMX support has been deprecated in version 4.5 and removed in 5.0.
 We recommend switching to Spring Boot https://docs.spring.io/spring-boot/reference/actuator/endpoints.html[Actuator Endpoints] and exposing those over JMX if needed.
 
+==== Result Transformation
+
+The newly introduced `QueryResultConverter` allows to contextually post-process results, providing access to both the raw `Document` as well as the already mapped object, which can be useful when there is a need to apply additional transformations.
+
+[source,java]
+====
+----
+List<Optional<Jedi>> result = template.query(Person.class)
+    .as(Jedi.class)
+    .matching(query(where("firstname").is("luke")))
+    .map((document, reader) -> Optional.of(reader.get()))
+    .all();
+----
+====
+
 [[neo4j]]
 == Spring Data Neo4j - 8.0
 
