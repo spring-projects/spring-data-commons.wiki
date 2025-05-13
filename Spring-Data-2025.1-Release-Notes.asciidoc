@@ -74,6 +74,10 @@ and `isConstructorArgument(…)` in favor of `isCreatorArgument(…)`.
 * `ClassTypeInformation` was made package-protected. Obtain instances of `TypeInformation` using the appropriate factory methods on `TypeInformation`.
 * Removal of the `org.springframework.data.type.classreading` package in favor of Spring's `AnnotationMetadata`.
 
+=== Ahead Of Time Compilation
+
+The `spring.aot.repositories.enabled` flag advises the commons infrastructure to not only contribute runtime hints and reflection configuration when participating in the AOT phase, but also generated repository query method code fragments for supporting modules.
+
 [[jpa]]
 == Spring Data JPA - 4.0
 
@@ -147,12 +151,12 @@ class ApplicationConfig {
 JMX support has been deprecated in version 4.5 and removed in 5.0.
 We recommend switching to Spring Boot https://docs.spring.io/spring-boot/reference/actuator/endpoints.html[Actuator Endpoints] and exposing those over JMX if needed.
 
-==== Result Transformation
+=== Result Transformation
 
 The newly introduced `QueryResultConverter` allows to contextually post-process results, providing access to both the raw `Document` as well as the already mapped object, which can be useful when there is a need to apply additional transformations.
 
-[source,java]
 ====
+[source,java]
 ----
 List<Optional<Jedi>> result = template.query(Person.class)
     .as(Jedi.class)
@@ -177,6 +181,20 @@ List<Optional<Jedi>> result = template.query(Person.class)
 === Removal of `ListenableFuture` support ⚠️ Breaking Change
 
 With Spring Framework removing support for `ListenableFuture`, we're removing support for `ListenableFuture` as well. Packages `org.springframework.data.cassandra.core.cql.legacy` and `o.s.d.c.core.legacy` are removed. Use asynchronous template API implementations and their utilities from `o.s.d.c.core.cql` respective `o.s.d.c.core` returning `CompletableFuture`.
+
+=== Result Transformation
+
+The new `QueryResultConverter` is useful when there is a need to apply additional contextual transformations as it provides access to both the `Row` as well as the already mapped object as outlined below.
+
+====
+[source,java]
+----
+List<Optional<Jedi>> results = template.query(Person.class)
+    .as(Jedi.class)
+    .map((row, reader) -> Optional.of(reader.get())
+    .all();
+----
+====
 
 [[redis]]
 == Spring Data Redis - 4.0
