@@ -215,7 +215,7 @@ We've removed `MicrometerTracingAdapter` in favor of Lettuce's built-in Micromet
 = Release Dates
 
 * M1 - January 2025
-* M2 - March 2025
+* M2 - April 2025
 * M3 - May 2025
 * M4 - July 2025 
 * RC1 - Sept 2025
