@@ -63,9 +63,11 @@ and `isConstructorArgument(…)` in favor of `isCreatorArgument(…)`.
 * Removal of `CastUtils` without replacement. Apply casting where necessary.
 * Removal of `org.springframework.data.repository.util.ClassUtils`. Several methods went into `org.springframework.data.util.ClassUtils` and `ReflectionUtils`.
 
-=== Begin deprecation of projection support for non-annotated method parameters 
+=== Deprecation of web projection support for non-annotated handler method parameters 
 
-Begin the process of stopping support for proxying web handler method params that are not explicitly annotated with `@ProjectedPayload` (either at the type or parameter level) by logging a warning for each qualifying parameter that this style is deprecated and that we will drop support for this a future release.
+As described in https://github.com/spring-projects/spring-data-commons/issues/3298[#3298], we are stopping support for proxying web handler method parameters that are not explicitly annotated with `@ProjectedPayload` (either at the type or method param level). This release begins the removal process by logging a warning for each qualifying web handler method parameter that this style is deprecated and that we will drop support for this in the next minor release.
+
+Our current plan is to stop supporting these non-annotated web handler method parameters but continue logging their occurrence in 4.1, and remove the logging altogether in 4.2.
 
 **Other Changes**
 
