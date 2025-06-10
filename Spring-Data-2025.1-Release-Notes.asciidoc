@@ -63,6 +63,10 @@ and `isConstructorArgument(…)` in favor of `isCreatorArgument(…)`.
 * Removal of `CastUtils` without replacement. Apply casting where necessary.
 * Removal of `org.springframework.data.repository.util.ClassUtils`. Several methods went into `org.springframework.data.util.ClassUtils` and `ReflectionUtils`.
 
+=== Begin deprecation of projection support for non-annotated method parameters 
+
+Begin the process of stopping support for proxying web handler method params that are not explicitly annotated with `@ProjectedPayload` (either at the type or parameter level) by logging a warning for each qualifying parameter that this style is deprecated and that we will drop support for this a future release.
+
 **Other Changes**
 
 * Removal of `PersistentPropertyPath.getRequiredLeafProperty()` in favor of `getLeafProperty()`.
