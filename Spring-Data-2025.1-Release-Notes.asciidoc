@@ -116,6 +116,12 @@ Related to a refined Specification API, we extended the fluent `findBy(…)` API
 
 A selected set of expressions can now be used with `JpaSort.unsafe(…)` together with Specifications. The newly introduced parser for `ORDER BY` expressions translates `ORDER BY` items to JPA's Criteria API Expressions as much as possible. `ORDER BY` parsing can translate simple path expressions, function calls, and `CASE` clauses. Any more complex ordering items should be provided directly to `CriteriaQuery`.
 
+=== Reuse of shared `EntityManager`
+
+Spring's `LocalContainerEntityManagerFactoryBean` respective `LocalEntityManagerFactoryBean` create a shared `EntityManager` instance rendering our own `SharedEntityManagerCreator` registration obsolete. We now no longer register a shared `EntityManager` if the `EntityManagerFactory` bean is provided through `AbstractEntityManagerFactoryBean`. Additionally, we deprecated `EntityManagerBeanDefinitionRegistrarPostProcessor` and we do not register `EntityManagerBeanDefinitionRegistrarPostProcessor` that registers autowiring-capable `EntityManager` beans.
+
+If you should require a shared `EntityManager` as per our previous setup, you can register `EntityManagerBeanDefinitionRegistrarPostProcessor` yourself. Addiitionally, you can provide a `BiPredicate<String, BeanDefinition>` to determine for which named bean definitions to register a `SharedEntityManagerCreator`.
+
 === Revision of `DeclaredQuery` and Introduction of `QueryEnhancerSelector` ⚠️ Breaking Change
 
 With this release, we widely revised `DeclaredQuery` and `QueryEnhancer`. Since introducing JSqlParser with Spring Data 3.0, we have constantly extended capabilities to introspect and rewrite queries. At some point, we were asked to force JSqlParser (or disable JSqlParser usage) but that turned out to be impossible given its design. We had to revise our arrangement entirely to decouple the individual parsing and analysis stages a declared query goes through. 
