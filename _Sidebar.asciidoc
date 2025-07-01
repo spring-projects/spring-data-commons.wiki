@@ -10,7 +10,7 @@ link:Release-Trains[**Release Trains**]
 
 link:Spring-Data-2025.1-Release-Notes[**2025.1** (Preview)]
 
-link:Spring-Data-2025.0-Release-Notes[**2025.0** (Preview)]
+link:Spring-Data-2025.0-Release-Notes[**2025.0**]
 
 link:Spring-Data-2024.0-Release-Notes[**2024.0**]
 
