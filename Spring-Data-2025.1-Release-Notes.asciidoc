@@ -2,7 +2,8 @@
 
 * Upgrade to Spring Framework 7
 * Upgrade to Jakarta EE 11 (JPA 3.2, Servlet 6.1)
-* Upgrade to Kotlin 2.1
+* Upgrade to Kotlin 2.2
+* Upgrade to Jackson 3
 * Strong use of JPQL in JPA
 * Removal of `ListenableFuture` support
 
@@ -29,6 +30,20 @@
 
 [[commons]]
 == Spring Data Commons - 4.0
+
+=== Ahead Of Time Compilation
+
+The `spring.aot.repositories.enabled` flag advises the commons infrastructure to not only contribute runtime hints and reflection configuration when participating in the AOT phase, but also generated repository query method code fragments for supporting modules.
+
+=== Jackson 3 support
+
+Spring Data has upgraded in accordance with https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes#jackson-3x-support[Spring Framework 7.0 to Jackson 3].
+
+Jackson 3 uses a different package (`tools.jackson`) for its core implementation, however, the annotation artifact resides in the old namespace (`com.fasterxml.jackson`) and **must be upgraded** to a 3.x version.
+
+Spring Data's Web support now ships with a `ProjectingJacksonHttpMessageConverter`, `GeoJacksonModule`, and `SpringDataJackson3Configuration` using Jackson 3. The configuration `SpringDataWebConfiguration` auto-detects presence of Jackson 3 and registers components accordingly using Jackson 2 as fallback. In case both Jackson versions are available, Jackson 3 is preferred.
+
+`SpringDataJacksonConfiguration`, `SpringDataJacksonModules`, `GeoModule`, and `ProjectingJackson2HttpMessageConverter` are deprecated for removal. These classes will be removed once Spring Framework removes its Jackson 2 support.
 
 === Removal of `ListenableFuture` support ⚠️ Breaking Change
 
@@ -78,10 +93,6 @@ Our current plan is to stop supporting these non-annotated web handler method pa
 * Removed `org.springframework.data.repository.util.ReactiveWrappers` in favor of the variant in the `org.springframework.data.util` package.
 * `ClassTypeInformation` was made package-protected. Obtain instances of `TypeInformation` using the appropriate factory methods on `TypeInformation`.
 * Removal of the `org.springframework.data.type.classreading` package in favor of Spring's `AnnotationMetadata`.
-
-=== Ahead Of Time Compilation
-
-The `spring.aot.repositories.enabled` flag advises the commons infrastructure to not only contribute runtime hints and reflection configuration when participating in the AOT phase, but also generated repository query method code fragments for supporting modules.
 
 [[jpa]]
 == Spring Data JPA - 4.0
@@ -209,6 +220,17 @@ List<Optional<Jedi>> results = template.query(Person.class)
 
 [[redis]]
 == Spring Data Redis - 4.0
+
+=== Jackson 3
+
+We added support for Jackson 3 through `Jackson3JsonRedisSerializer` and `Jackson3HashMapper`. Jackson 3 uses slightly different defaults (e.g. stricter type identifier checking in the context of default typing, string-representation for `Calendar` values) requiring to use compatibility settings when using `Jackson3HashMapper`:
+
+====
+[source,java]
+----
+Jackson3HashMapper.create(Jackson3HashMapper.Jackson3HashMapperBuilder::jackson2CompatibilityMode);
+----
+====
 
 === Removal of `MicrometerTracingAdapter` ⚠️ Breaking Change
 
