@@ -101,6 +101,8 @@ Our current plan is to stop supporting these non-annotated web handler method pa
 
 Spring Data JPA 4.0 upgrades its baseline to JPA 3.2, requiring Hibernate 7.0 and respective Eclipselink 5.0 runtime versions. With the upgrade, we refined our implementations to use `Query.getSingleResultOrNull()` for single-result query methods, resulting in the avoidance of `NoResultException`. Further changes include support of `union`, `intersect`, `except`, `cast`, `left`, `right`, and `replace` functions, and support for the `||` string concatenation operator.
 
+With that, we also support Hibernate's JSON and XML Set-returning functions and JSON and XML functions like `json_object()` or `xmlquery()`.
+
 === Nulls Precedence
 
 Upgrading to JPA 3.2 allows consistent support for nulls precedence in `Sort` expressions as the Criteria Query API allows declaration of nulls precedence. Previously, we only supported nulls precedence in JPQL queries.
