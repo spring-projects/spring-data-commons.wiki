@@ -33,7 +33,9 @@
 
 === Ahead Of Time Compilation
 
-The `spring.aot.repositories.enabled` flag advises the commons infrastructure to not only contribute runtime hints and reflection configuration when participating in the AOT phase, but also generated repository query method code fragments for supporting modules.
+Spring Data JPA and Spring Data MongoDB now ship with AOT repository support generating code and metadata for repository query methods. AOT repositories are enabled by default and can be either disabled entirely (by setting the `spring.aot.repositories.enabled=false` property) or individually by store module (by setting the `spring.aot.jpa.repositories.enabled=false`/`spring.aot.mongodb.repositories.enabled=false` property).
+
+AOT generated repository fragments are used when running the application in AOT mode and allow debugging of the actual query method. Generated methods do not require reflective implementation of the query methods by moving the implementation workload to the build phase.
 
 === Jackson 3 support
 
