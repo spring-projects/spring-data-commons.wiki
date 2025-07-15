@@ -172,6 +172,20 @@ class ApplicationConfig {
 [[mongodb]]
 == Spring Data MongoDB - 5.0
 
+=== `BigInteger` and `BigDecimal` stored as `Decimal128`
+
+Spring Data MongoDB has updated its default format representation to `Decimal128` for `BigInteger` and `BigDecimal` values. Previously, we've rendered `BigInteger` and `BigDecimal` as `String`. While a string-based representation retains precision it is not possible to sort such values properly or even run range queries. This is a subtle change because it doesn't show up as compile error. Existing data must be either migrated or the default can be switched when configuring `MongoCustomConversions`:
+
+====
+[source,java]
+----
+MongoCustomConversions.create(config -> config.bigDecimal(BigDecimalRepresentation.STRING));
+----
+====
+
+Very large values, though being a valid `BigInteger` or `BigDecimal`, might exceed the maximum bit length of `org.bson.types.Decimal128` in their store native representation.
+
+
 === Removal of JMX support
 
 JMX support has been deprecated in version 4.5 and removed in 5.0.
