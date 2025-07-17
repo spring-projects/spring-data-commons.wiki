@@ -254,6 +254,10 @@ Jackson3HashMapper.create(Jackson3HashMapper.Jackson3HashMapperBuilder::jackson2
 
 We've removed `MicrometerTracingAdapter` in favor of Lettuce's built-in Micrometer support through `MicrometerTracing`.
 
+=== JSpecify
+
+Spring Data Redis is now annotated using JSpecify annotations. Command and Operations interfaces are deliberately `@NullUnmarked` as Redis' Transactional behavior renders each method conditionally nullable based on whether it is used in the context of transactions or pipelining. We consider this to be the best compromise between nullness indication and the trouble that stems from working around nullness indication that isn't applicable in a certain context.
+
 [[keyvalue]]
 == Spring Data KeyValue - 4.0
 
