@@ -250,6 +250,8 @@ Jackson3HashMapper.create(Jackson3HashMapper.Jackson3HashMapperBuilder::jackson2
 ----
 ====
 
+Jackson 2 serializers are now deprecated.
+
 === Removal of `MicrometerTracingAdapter` ⚠️ Breaking Change
 
 We've removed `MicrometerTracingAdapter` in favor of Lettuce's built-in Micrometer support through `MicrometerTracing`.
