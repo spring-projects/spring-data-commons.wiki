@@ -212,6 +212,11 @@ MongoCustomConversions.create(config -> config.bigDecimal(BigDecimalRepresentati
 
 Very large values, though being a valid `BigInteger` or `BigDecimal`, might exceed the maximum bit length of `org.bson.types.Decimal128` in their store native representation.
 
+=== UUID Representation changed to Standard (BSON binary subtype 4)
+
+In previous versions, Spring Data MongoDB used the `JAVA_LEGACY` (BSON binary subtype 3) UUID representation by default. Now, it uses the Standard (BSON binary subtype 4) representation when creating a Mongo Client through `MongoClientFactoryBean`.
+
+Note that you can control the UUID representation through the `spring.data.mongodb.uuid-representation` property (`MongoProperties.uuidRepresentation`) when using Spring Boot.
 
 === Removal of JMX support
 
