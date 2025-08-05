@@ -250,9 +250,19 @@ List<Optional<Jedi>> result = template.query(Person.class)
 [[cassandra]]
 == Spring Data for Apache Cassandra - 5.0
 
-=== Removal of `ListenableFuture` support ⚠️ Breaking Change
+=== Removal of `ListenableFuture` support and long-deprecated API ⚠️ Breaking Change
 
 With Spring Framework removing support for `ListenableFuture`, we're removing support for `ListenableFuture` as well. Packages `org.springframework.data.cassandra.core.cql.legacy` and `o.s.d.c.core.legacy` are removed. Use asynchronous template API implementations and their utilities from `o.s.d.c.core.cql` respective `o.s.d.c.core` returning `CompletableFuture`.
+
+Other removals:
+
+* Removal of the `forceQuote` attributes in the mapping configuration
+* Removal of the `MappingContext`-related `UserTypeResolver` (use `MappingCassandraConverter` to configure the `UserTypeResolver`)
+* Removal of Kotlin extensions accepting `KClass`. Use the reified generics variant instead. 
+* Removal of `TupleTypeFactory` along with their implementations.
+* Removal of various FactoryBeans that no longer match the Cassandra Driver 4 setup and were previously used to configure independent `Cluster` and `Session` objects.
+* Removal of the Prepared Statement Caches, the driver caches prepared statements on its own.
+* Removal of deprecated methods.
 
 === Result Transformation
 
