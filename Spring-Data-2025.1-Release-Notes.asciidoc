@@ -195,6 +195,10 @@ If you want the old behavior back you can call `setForceQuote(false)` on the `Re
 
 Spring Data R2DBC supports composite ids as well. It behaves just as the JDBC version (see above).
 
+==== Support for Embeddables
+
+Spring Data R2DBC now supports embeddables via `@Embedded` in the domain model. Property paths that point to embeddable properties are translated using all columns that an embeddable consists of. Paths to inside an embeddable are resolved to individual columns.
+
 
 [[mongodb]]
 == Spring Data MongoDB - 5.0
