@@ -227,6 +227,10 @@ WARNING: Changes to a default where persistent values use a different format wil
 JMX support has been deprecated in version 4.5 and removed in 5.0.
 We recommend switching to Spring Boot https://docs.spring.io/spring-boot/reference/actuator/endpoints.html[Actuator Endpoints] and exposing those over JMX if needed.
 
+=== `@Meta.allowDiskUse` changed from `boolean` to `String`
+
+We changed the `@Meta.allowDiskUse` annotation value from `boolean` to `String` to provide a way of applying the server-default. Previously, a `boolean` value would always be associated with a value that hides the change of the server default. The underlying `DiskUsage` enumeration allows using either the default (when unset), allowing or denying disk usage.
+
 === Result Transformation
 
 The newly introduced `QueryResultConverter` allows to contextually post-process results, providing access to both the raw `Document` as well as the already mapped object, which can be useful when there is a need to apply additional transformations.
