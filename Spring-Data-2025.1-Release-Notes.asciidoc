@@ -4,6 +4,7 @@
 * Upgrade to Jakarta EE 11 (JPA 3.2, Servlet 6.1)
 * Upgrade to Kotlin 2.2
 * Upgrade to Jackson 3
+* Ahead of Time Repositories
 * Strong use of JPQL in JPA
 * Removal of `ListenableFuture` support
 
