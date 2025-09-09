@@ -31,11 +31,19 @@
 [[commons]]
 == Spring Data Commons - 4.0
 
-=== Ahead Of Time Compilation
+=== Ahead Of Time Repositories
 
-Spring Data JPA and Spring Data MongoDB now ship with AOT repository support generating code and metadata for repository query methods. AOT repositories are enabled by default and can be either disabled entirely (by setting the `spring.aot.repositories.enabled=false` property) or individually by store module (by setting the `spring.aot.jpa.repositories.enabled=false`/`spring.aot.mongodb.repositories.enabled=false` property).
+Spring Data JPA, JDBC, MongoDB, and Cassandra now ship with AOT repository support generating code and metadata for repository query methods. AOT repositories are enabled by default and can be either disabled entirely (by setting the `spring.aot.repositories.enabled=false` property) or individually by store module (by setting the `spring.aot.jpa.repositories.enabled=false`/`spring.aot.mongodb.repositories.enabled=false`/`spring.aot.[module-identifier].repositories.enabled=false` property).
 
 AOT generated repository fragments are used when running the application in AOT mode and allow debugging of the actual query method. Generated methods do not require reflective implementation of the query methods by moving the implementation workload to the build phase.
+
+=== Ahead Of Time-generated Accessors
+
+Spring Data generates and loads classes since its late `1.x` versions for property accessors and entity instantiators when possible. Representing property access and entity instantiation as bytecode avoids reflective overhead as much as possible, though field access requires the use of `MethodHandle`.
+
+Generated classes aren't ideal though, as they have to be generated during runtime and injected into the class loader using the same protection domain. When running as Graal Native image, class declaration is not possible at all.
+
+During AOT Repository explorations, we decided to include generated property accessors and entity instantiators when introspecting managed types and repository interfaces. When Spring Data finds a generated property accessor/entity instantiator, it does not need to generate one. Additionally, the generated class resides in the same origin as your domain classes being on the same class path. With that, we can use these generated classes in Graal Native images. Regardless of running in AOT JVM mode or running your application as Graal Native image, pre-generated accessors reduce initial memory consumption and CPU pressure.
 
 === Jackson 3 support
 
