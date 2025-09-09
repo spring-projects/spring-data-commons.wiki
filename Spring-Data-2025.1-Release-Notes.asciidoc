@@ -5,6 +5,7 @@
 * Upgrade to Kotlin 2.2
 * Upgrade to Jackson 3
 * Ahead of Time Repositories
+* Vector Search Methods
 * Strong use of JPQL in JPA
 * Removal of `ListenableFuture` support
 
@@ -167,6 +168,25 @@ class ApplicationConfig {
 ----
 ====
 
+==== Vector Search Methods
+
+Using Hibernate 7 and Hibernate's `hibernate-vector` module, we now provide https://spring.io/blog/2025/05/23/vector-search-methods[Vector Search methods] to run Vector Search queries on compatible databases (Postgres pgvector, Oracle). Vector Search methods translate to JPQL using various `…_distance(…)` (such as `cosine_distance()`) functions to calculate vector distances.
+
+====
+[source,java]
+----
+interface CommentRepository extends Repository<Comment, String> {
+
+  SearchResults<Comment> searchTop10ByLanguageAndEmbeddingNear(String language, Vector vector,
+      Score scoreThreshold);
+
+  SearchResults<Comment> searchByLanguageAndEmbeddingWithin(String language, Vector vector,
+      Range<Similarity> range, Limit topK);
+}
+----
+====
+
+You can find more details in the https://docs.spring.io/spring-data/jpa/reference/4.0/repositories/vector-search.html[Spring Data JPA reference documentation].
 
 [[relational]]
 == Spring Data Relational - 4.0
@@ -264,6 +284,28 @@ List<Optional<Jedi>> result = template.query(Person.class)
     .all();
 ----
 ====
+
+==== Vector Search Methods
+
+We now provide https://spring.io/blog/2025/05/23/vector-search-methods[Vector Search methods] to run Vector Search queries on Atlas Search. Mongo Vector Search methods must be annotated with `@VectorSearch(indexName)` to provide the vector index name as it cannot be inferred through queries. Vector Search methods use the Aggregation Framework with the mongodb.com/docs/manual/reference/operator/aggregation/vectorsearch/[`$vectorSearch`] stage underneath.
+
+====
+[source,java]
+----
+interface CommentRepository extends Repository<Comment, String> {
+
+  @VectorSearch(indexName = "euclidean-index")
+  SearchResults<Comment> searchTop10ByLanguageAndEmbeddingNear(String language, Vector vector,
+      Similarity similarityThreshold);
+
+  @VectorSearch(indexName = "euclidean-index")
+  SearchResults<Comment> searchByLanguageAndEmbeddingWithin(String language, Vector vector,
+      Range<Similarity> range, Limit topK);
+}
+----
+====
+
+You can find more details in the https://docs.spring.io/spring-data/mongodb/reference/5.0/mongodb/repositories/vector-search.html[Spring Data MongoDB reference documentation].
 
 [[neo4j]]
 == Spring Data Neo4j - 8.0
