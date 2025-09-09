@@ -101,7 +101,7 @@ Our current plan is to stop supporting these non-annotated web handler method pa
 
 === Upgrade to JPA 3.2
 
-Spring Data JPA 4.0 upgrades its baseline to JPA 3.2, requiring Hibernate 7.0 and respective Eclipselink 5.0 runtime versions. With the upgrade, we refined our implementations to use `Query.getSingleResultOrNull()` for single-result query methods, resulting in the avoidance of `NoResultException`. Further changes include support of `union`, `intersect`, `except`, `cast`, `left`, `right`, and `replace` functions, and support for the `||` string concatenation operator.
+Spring Data JPA 4.0 upgrades its baseline to JPA 3.2, requiring Hibernate 7.1 and respective Eclipselink 5.0 runtime versions. With the upgrade, we refined our implementations to use `Query.getSingleResultOrNull()` for single-result query methods, resulting in the avoidance of `NoResultException`. Further changes include support of `union`, `intersect`, `except`, `cast`, `left`, `right`, and `replace` functions, and support for the `||` string concatenation operator.
 
 With that, we also support Hibernate's JSON and XML Set-returning functions and JSON and XML functions like `json_object()` or `xmlquery()`.
 
@@ -203,24 +203,30 @@ Spring Data R2DBC now supports embeddables via `@Embedded` in the domain model. 
 [[mongodb]]
 == Spring Data MongoDB - 5.0
 
-=== ⚠️ `BigInteger` and `BigDecimal` stored as `Decimal128`
+=== ⚠️ Refined defaults for `BigDecimal` stored as `Decimal128` and `BigInteger`
 
-Spring Data MongoDB has updated its default format representation to `Decimal128` for `BigInteger` and `BigDecimal` values. Previously, we've rendered `BigInteger` and `BigDecimal` as `String`. While a string-based representation retains precision it is not possible to sort such values properly or even run range queries. This is a subtle change because it doesn't show up as compile error. Existing data must be either migrated or the default can be switched when configuring `MongoCustomConversions`:
+Spring Data MongoDB has updated its default format representation to `Decimal128` for `BigDecimal` values in alignment with the MongoDB driver. We also have removed the default for `BigInteger` and require an explicit configuration to avoid unintended representation changes after the version upgrade.
+
+Previously, we've rendered `BigInteger` and `BigDecimal` as `String`. While a string-based representation retains precision it is not possible to sort such values properly or even run range queries. This is a subtle change because it doesn't show up as compile error. Existing data must be either migrated or the default can be switched when configuring `MongoCustomConversions`:
 
 ====
 [source,java]
 ----
-MongoCustomConversions.create(config -> config.bigDecimal(BigDecimalRepresentation.STRING));
+MongoCustomConversions.create(config -> config.bigDecimal(BigDecimalRepresentation.DECIMAL128)); // recommended for numeric sorting and interop
+
+MongoCustomConversions.create(config -> config.bigDecimal(BigDecimalRepresentation.STRING)); // previous versions before Spring Data MongoDB 5.0
 ----
 ====
 
 Very large values, though being a valid `BigInteger` or `BigDecimal`, might exceed the maximum bit length of `org.bson.types.Decimal128` in their store native representation.
 
+Note that you can control the `BigDecimal` (and `BigInteger`) representation through the `spring.data.mongodb.representation.big-decimal` property (`DataMongoProperties.Representation.bigDecimal`) when using Spring Boot.
+
 WARNING: Changes to a default where persistent values use a different format will result in a different behavior unless all data is migrated and it is a change that isn't obvious.
 
-=== ⚠️ UUID Representation changed to Standard (BSON binary subtype 4)
+=== ⚠️ UUID Representation default removed
 
-In previous versions, Spring Data MongoDB used the `JAVA_LEGACY` (BSON binary subtype 3) UUID representation by default. Now, it uses the Standard (BSON binary subtype 4) representation when creating a Mongo Client through `MongoClientFactoryBean`.
+In previous versions, Spring Data MongoDB used the `JAVA_LEGACY` (BSON binary subtype 3) UUID representation by default. Similar to the Big Number changes, we have removed defaulting in alignment with the driver. 
 
 Note that you can control the UUID representation through the `spring.data.mongodb.uuid-representation` property (`MongoProperties.uuidRepresentation`) when using Spring Boot.
 
