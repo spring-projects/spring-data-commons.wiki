@@ -5,10 +5,9 @@ Favors convention over configuration and is designed to get you up and running a
 
 See [spring.io/projects/spring-data](https://spring.io/projects/spring-data) for details.
 
-## Supported Versions
-Spring Data [[2024.0|Spring-Data-2024.0-Release-Notes]] and [[2023.1 (Vaughan)|Spring-Data-2023.1-(Vaughan)-Release-Notes]] are the actively maintained versions. Please have a look at the version pages for more details and EOL dates.
+## Release Notes and Supported Versions
 
-## Release Notes
+Please have a look at the version pages for more details and EOL dates.
 
 See the following release notes for upgrade instructions and new and noteworthy features:
 
