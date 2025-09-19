@@ -388,16 +388,20 @@ List<Optional<Jedi>> results = template.query(Person.class)
 
 === Jackson 3
 
-We added support for Jackson 3 through `Jackson3JsonRedisSerializer` and `Jackson3HashMapper`. Jackson 3 uses slightly different defaults (e.g. stricter type identifier checking in the context of default typing, string-representation for `Calendar` values) requiring to use compatibility settings when using `Jackson3HashMapper`:
+We added support for Jackson 3 through `JacksonJsonRedisSerializer` and `JacksonHashMapper`. Jackson 3 uses slightly different defaults (e.g. stricter type identifier checking in the context of default typing, string-representation for `Calendar` values) requiring to use compatibility settings when using `JacksonHashMapper`:
 
 ====
 [source,java]
 ----
-Jackson3HashMapper.create(Jackson3HashMapper.Jackson3HashMapperBuilder::jackson2CompatibilityMode);
+JacksonHashMapper.create(Jackson3HashMapper.Jackson3HashMapperBuilder::jackson2CompatibilityMode);
 ----
 ====
 
-Jackson 2 serializers are now deprecated.
+Jackson 2 serializers are now deprecated. 
+
+**⚠️ Breaking Change**
+
+In the course of introducing Jackson 3 support we have renamed Jackson 2-based `JacksonObjectReader` and `JacksonObjectWriter` to `Jackson2ObjectReader` respective `Jackson2ObjectWriter` to align naming. Please update your code when upgrading and if you want to remain using Jackson 2.
 
 === Removal of `MicrometerTracingAdapter` ⚠️ Breaking Change
 
