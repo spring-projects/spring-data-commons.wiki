@@ -419,7 +419,7 @@ Spring Data Redis is now annotated using JSpecify annotations. Command and Opera
 
 === Jackson 3
 
-We added support for Jackson 3 to Spring Data REST mostly replacing Jackson 2-based infrastructure. Several Jackson-2-based classes remained in place and are deprecated for removal in future releases. 
+We added support for Jackson 3 to Spring Data REST mostly replacing Jackson 2-based infrastructure. Several Jackson-2-based classes remained in present (albeit renamed to `Jackson2` to allow Jackson 3-based implementations use the `Jackson…` namespace without a version number) and are deprecated for removal in future releases. 
 
 [[ldap]]
 == Spring Data LDAP - 4.0
