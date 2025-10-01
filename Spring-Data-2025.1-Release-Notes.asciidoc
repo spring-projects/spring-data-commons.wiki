@@ -411,6 +411,25 @@ We've removed `MicrometerTracingAdapter` in favor of Lettuce's built-in Micromet
 
 Spring Data Redis is now annotated using JSpecify annotations. Command and Operations interfaces are deliberately `@NullUnmarked` as Redis' Transactional behavior renders each method conditionally nullable based on whether it is used in the context of transactions or pipelining. We consider this to be the best compromise between nullness indication and the trouble that stems from working around nullness indication that isn't applicable in a certain context.
 
+=== Default Selection Projection
+
+Default Selection projection now selects primary key columns for `exists` queries instead of `SELECT *`.
+
+With this revision, you can configure the default `ProjectionFunction` on `StatementFactory` for each `CassandraTemplate` instance to influence the default column selection:
+
+====
+[source,java]
+----
+CassandraTemplate template = …;
+template.getStatementFactory().setProjectionFunction(ProjectionFunctions.mappedProperties());
+----
+====
+
+Explicitly specifying columns through `ProjectionFunctions.mappedProperties()` will limit the selection to mapped properties of the entity type but its explicit nature will validate queries against the entity mapping when running the query and any undesired schema changes will become visible through exceptions.
+Note that any unmapped properties won't be available to `@Value(…)`.
+
+Using explicit column selection through `Query.columns(…)` will bypass `Columns` computation from projection functions.
+
 [[keyvalue]]
 == Spring Data KeyValue - 4.0
 
