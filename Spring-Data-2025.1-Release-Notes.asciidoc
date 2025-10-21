@@ -108,8 +108,7 @@ Our current plan is to stop supporting these non-annotated web handler method pa
 
 === Narrow Reflection Hint Registration
 
-Removed type inspection and reflection hint (GraalVM) registration for domain types used in method signatures backed by custom (user provided)  repository implementations. 
-Required hints need to be provided eg. via a `RuntimeHintsRegistrar`.
+Removed type inspection and reflection hint (GraalVM) registration for domain types used in method signatures backed by custom (user provided)  repository implementations. Reflection hints need to be based on actual requirements which cannot be extracted from user provided code as only the implementing party is fully aware of what happens. Therefore hints need to be provided eg. via a `RuntimeHintsRegistrar` along with the custom implementation.
 
 [[jpa]]
 == Spring Data JPA - 4.0
