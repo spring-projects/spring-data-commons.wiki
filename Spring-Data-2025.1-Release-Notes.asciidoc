@@ -90,6 +90,24 @@ and `isConstructorArgument(…)` in favor of `isCreatorArgument(…)`.
 * Removal of `CastUtils` without replacement. Apply casting where necessary.
 * Removal of `org.springframework.data.repository.util.ClassUtils`. Several methods went into `org.springframework.data.util.ClassUtils` and `ReflectionUtils`.
 
+=== Package relocation for `PropertyPath` and `TypeInformation` ⚠️ Breaking Change
+
+We have introduced a `core` package hosting `PropertyPath`, `TypeInformation`, and a few other core types.
+While we expect this to be a transparent change for the majority of users as affected types are internal API, you will be affected if you're an author of a Spring Data integration or maintain a Spring Data module.
+
+Specifically, the following types have been relocated across packages:
+
+Types moved from `org.springframework.data.mapping` to `org.springframework.data.core`
+
+* `PropertyPath` and `PropertyReferenceException`
+
+Types moved from `org.springframework.data.util` to `org.springframework.data.core`
+
+* `CustomCollections` and `CustomCollectionRegistrar`
+* `NullableWrapper` and `NullableWrapperConverters`
+* `ReactiveWrappers`
+* `TypeInformation`
+
 === Deprecation of web projection support for non-annotated handler method parameters 
 
 As described in https://github.com/spring-projects/spring-data-commons/issues/3298[#3298], we are stopping support for proxying web handler method parameters that are not explicitly annotated with `@ProjectedPayload` (either at the type or method param level). This release begins the removal process by logging a warning for each qualifying web handler method parameter that this style is deprecated and that we will drop support for this in the next minor release.
