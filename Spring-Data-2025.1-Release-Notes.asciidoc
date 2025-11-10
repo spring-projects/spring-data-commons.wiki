@@ -57,11 +57,11 @@ Spring Data's Web support now ships with a `ProjectingJacksonHttpMessageConverte
 
 `SpringDataJacksonConfiguration`, `SpringDataJacksonModules`, `GeoModule`, and `ProjectingJackson2HttpMessageConverter` are deprecated for removal. These classes will be removed once Spring Framework removes its Jackson 2 support.
 
-=== Removal of `ListenableFuture` support ⚠️ Breaking Change
+===  ⚠️ Breaking Change: Removal of `ListenableFuture` support
 
 With Spring Framework removing support for `ListenableFuture`, we're removing support for `ListenableFuture` as well. Please use `CompletableFuture` when using `@Async` query methods.
 
-=== Removal of deprecated API ⚠️ Breaking Change
+===  ⚠️ Breaking Change: Removal of deprecated API
 
 **PersistenceConstructor Migration**
 
@@ -90,7 +90,7 @@ and `isConstructorArgument(…)` in favor of `isCreatorArgument(…)`.
 * Removal of `CastUtils` without replacement. Apply casting where necessary.
 * Removal of `org.springframework.data.repository.util.ClassUtils`. Several methods went into `org.springframework.data.util.ClassUtils` and `ReflectionUtils`.
 
-=== Package relocation for `PropertyPath` and `TypeInformation` ⚠️ Breaking Change
+===  ⚠️ Breaking Change: Package relocation for `PropertyPath` and `TypeInformation`
 
 We have introduced a `core` package hosting `PropertyPath`, `TypeInformation`, and a few other core types.
 While we expect this to be a transparent change for the majority of users as affected types are internal API, you will be affected if you're an author of a Spring Data integration or maintain a Spring Data module.
@@ -169,7 +169,7 @@ Spring's `LocalContainerEntityManagerFactoryBean` respective `LocalEntityManager
 
 If you should require a shared `EntityManager` as per our previous setup, you can register `EntityManagerBeanDefinitionRegistrarPostProcessor` yourself. Addiitionally, you can provide a `BiPredicate<String, BeanDefinition>` to determine for which named bean definitions to register a `SharedEntityManagerCreator`.
 
-=== Revision of `DeclaredQuery` and Introduction of `QueryEnhancerSelector` ⚠️ Breaking Change
+===  ⚠️ Breaking Change: Revision of `DeclaredQuery` and Introduction of `QueryEnhancerSelector`
 
 With this release, we widely revised `DeclaredQuery` and `QueryEnhancer`. Since introducing JSqlParser with Spring Data 3.0, we have constantly extended capabilities to introspect and rewrite queries. At some point, we were asked to force JSqlParser (or disable JSqlParser usage) but that turned out to be impossible given its design. We had to revise our arrangement entirely to decouple the individual parsing and analysis stages a declared query goes through. 
 
@@ -215,7 +215,7 @@ You can find more details in the https://docs.spring.io/spring-data/jpa/referenc
 
 === Spring Data JDBC - 4.0
 
-==== Removal of DbActionExecutionException ⚠️ Breaking Change
+====  ⚠️ Breaking Change: Removal of DbActionExecutionException
 
 `DbActionExecutionException` gets removed without replacement. Exceptions from `NamedParameterJdbcTemplate` now get thrown directly, without the extra wrapper.
 
@@ -227,7 +227,7 @@ It will be treated as an `@Embedded`. For new entities values for the ids have t
 
 === Spring Data R2DBC - 4.0
 
-==== Default for quoting table names changes ⚠️ Breaking Change
+====  ⚠️ Breaking Change: Default for quoting table names changes
 
 Up to now, with Spring Data R2DBC identifiers (table and column names) were by default used unquoted.
 This causes problems when the name happens to be a key word or contains special characters.
@@ -377,7 +377,7 @@ Spring Data Neo4j is now annotated with https://jspecify.dev/[JSpecify] to indic
 [[cassandra]]
 == Spring Data for Apache Cassandra - 5.0
 
-=== Removal of `ListenableFuture` support and long-deprecated API ⚠️ Breaking Change
+===  ⚠️ Breaking Change: Removal of `ListenableFuture` support and long-deprecated API
 
 With Spring Framework removing support for `ListenableFuture`, we're removing support for `ListenableFuture` as well. Packages `org.springframework.data.cassandra.core.cql.legacy` and `o.s.d.c.core.legacy` are removed. Use asynchronous template API implementations and their utilities from `o.s.d.c.core.cql` respective `o.s.d.c.core` returning `CompletableFuture`.
 
@@ -444,7 +444,7 @@ Jackson 2 serializers are now deprecated.
 
 In the course of introducing Jackson 3 support we have renamed Jackson 2-based `JacksonObjectReader` and `JacksonObjectWriter` to `Jackson2ObjectReader` respective `Jackson2ObjectWriter` to align naming. Please update your code when upgrading and if you want to remain using Jackson 2.
 
-=== Removal of `MicrometerTracingAdapter` ⚠️ Breaking Change
+===  ⚠️ Breaking Change: Removal of `MicrometerTracingAdapter`
 
 We've removed `MicrometerTracingAdapter` in favor of Lettuce's built-in Micrometer support through `MicrometerTracing`.
 
