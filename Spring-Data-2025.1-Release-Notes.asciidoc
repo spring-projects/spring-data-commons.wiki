@@ -485,7 +485,7 @@ The newly introduced configuration API allows for detailed configuration of beha
 
 === Add support for `KeySpaceStore` abstraction
 
-`KeySpaceStore` encapsulates the keyspace storage that is used with Map-based repositories representing essentially the database. A `KeySpaceStore` bean can be referenced through `@EnableMapRepositories(keySpaceStoreRef = …)` allowing a pluggable backend exposing `Map` as its interface to interact with underlying data.
+`KeySpaceStore` encapsulates the keyspace storage that is used with Map-based repositories representing essentially the database. A `KeySpaceStore` bean can be referenced through `@EnableMapRepositories(keySpaceStoreRef = …)` allowing a pluggable backend exposing `Map` as its interface to interact with underlying data such as https://mapdb.org/[MapDB] or https://infinispan.org/docs/stable/apidocs/org/infinispan/Cache.html[Infinispan].
 
 [[rest]]
 == Spring Data REST - 5.0
