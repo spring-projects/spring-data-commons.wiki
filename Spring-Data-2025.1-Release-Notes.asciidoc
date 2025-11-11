@@ -68,6 +68,10 @@ Spring Data's Web support now ships with a `ProjectingJacksonHttpMessageConverte
 
 `SpringDataJacksonConfiguration`, `SpringDataJacksonModules`, `GeoModule`, and `ProjectingJackson2HttpMessageConverter` are deprecated for removal. These classes will be removed once Spring Framework removes its Jackson 2 support.
 
+=== Auditing - DateTimeProvider Auto Wiring
+
+Alternatively to defining the `DataTimeProvider` via the `dateTimeProviderRef` attribute the infrastructure now looks for a bean of type `DataTimeProvider`.
+
 ===  ⚠️ Breaking Change: Removal of `ListenableFuture` support
 
 With Spring Framework removing support for `ListenableFuture`, we're removing support for `ListenableFuture` as well. Please use `CompletableFuture` when using `@Async` query methods.
