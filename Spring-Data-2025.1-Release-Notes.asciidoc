@@ -510,5 +510,5 @@ We added support for Jackson 3 to Spring Data REST mostly replacing Jackson 2-ba
 * RC1 - Sept 2025
 * RC2 - Oct 2025
 * GA - Nov 2025
-* OSS Support until: May 2025
-* End of Life: Sept 2026
+* OSS Support until: Dec 2026
+* End of Life: Dec 2027
