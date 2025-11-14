@@ -1,0 +1,76 @@
+== Upgrading from Spring Data 2025.1 (Spring Data 4.0.x)
+
+=== General Themes
+
+* …
+
+=== Participating Modules
+
+[%collapsible]
+====
+* Spring Data Build - 4.1
+* <<commons>>
+* <<jpa>>
+* <<relational>>
+* <<mongodb>>
+* <<neo4j>>
+* <<elasticsearch>>
+* <<couchbase>>
+* <<cassandra>>
+* <<redis>>
+* <<rest>>
+* <<keyvalue>>
+* <<ldap>>
+====
+
+== New and Noteworthy
+
+[[commons]]
+== Spring Data Commons - 4.1
+
+[[jpa]]
+== Spring Data JPA - 4.1
+
+[[relational]]
+== Spring Data Relational - 4.1
+
+=== Spring Data JDBC - 4.1
+
+=== Spring Data R2DBC - 4.1
+
+[[mongodb]]
+== Spring Data MongoDB - 5.1
+
+[[neo4j]]
+== Spring Data Neo4j - 8.1
+
+[[elasticsearch]]
+== Spring Data Elasticsearch - 6.1
+
+[[couchbase]]
+== Spring Data Couchbase - 6.1
+
+[[cassandra]]
+== Spring Data for Apache Cassandra - 5.1
+
+[[redis]]
+== Spring Data Redis - 4.1
+
+[[keyvalue]]
+== Spring Data KeyValue - 4.1
+
+[[rest]]
+== Spring Data REST - 5.1
+
+
+[[ldap]]
+== Spring Data LDAP - 4.1
+
+= Release Dates
+
+* M1 - January 2026
+* M2 - March 2026
+* RC1 - April 2026
+* GA - May 2026
+* OSS Support until: June 2027
+* End of Life: June 2028
