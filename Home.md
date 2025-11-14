@@ -11,6 +11,7 @@ Please have a look at the version pages for more details and EOL dates.
 
 See the following release notes for upgrade instructions and new and noteworthy features:
 
+* [[Spring Data 2025.1 Release Notes|Spring-Data-2025.1-Release-Notes]]
 * [[Spring Data 2025.0 Release Notes|Spring-Data-2025.0-Release-Notes]]
 * [[Spring Data 2024.1 Release Notes|Spring-Data-2024.1-Release-Notes]]
 * [[Spring Data 2024.0 Release Notes|Spring-Data-2024.0-Release-Notes]]
