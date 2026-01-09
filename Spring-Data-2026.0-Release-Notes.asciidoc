@@ -2,7 +2,7 @@
 
 === General Themes
 
-* …
+* Type-safe Property Paths
 
 === Participating Modules
 
@@ -68,9 +68,9 @@
 
 = Release Dates
 
-* M1 - January 2026
-* M2 - March 2026
-* RC1 - April 2026
-* GA - May 2026
+* M1 - 13 February 2026
+* M2 - 13 March 2026
+* RC1 - 17 April 2026
+* GA - 15 May 2026
 * OSS Support until: June 2027
 * End of Life: June 2028
