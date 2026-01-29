@@ -28,6 +28,37 @@
 [[commons]]
 == Spring Data Commons - 4.1
 
+=== Type-safe Property Paths
+
+We now support type-safe property paths and property references to remove the need for stringly-typed programming when referring to properties within an entity.
+
+Java variants:
+
+```java
+PropertyPath.from("name", Person.class) // existing String-based API
+PropertyPath.of(Person::getName) // type-safe property reference expression
+
+PropertyPath.from("address.country", Person.class) // existing nested path API
+PropertyPath.of(Person::getAddress).then(Address::getCountry) // type-safe composed path expression
+
+
+PropertyReference.of(Secret::getSecret)
+```
+
+Kotlin variants:
+
+```kotlin
+PropertyReference.of(Secret::secret)
+
+PropertyPath.of(Person::address / Address::city)
+```
+
+allowing type-safe usage through e.g.:
+
+```java
+Sort.by(Person::getFirstName, Person::getLastName)
+```
+
 [[jpa]]
 == Spring Data JPA - 4.1
 
