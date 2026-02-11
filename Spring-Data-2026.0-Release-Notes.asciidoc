@@ -2,6 +2,8 @@
 
 === General Themes
 
+* Upgrade to Kotlin 2.3.10
+* Upgrade to Vavr 0.11.0
 * Type-safe Property Paths
 
 === Participating Modules
