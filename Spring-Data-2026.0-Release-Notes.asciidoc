@@ -61,6 +61,38 @@ allowing type-safe usage through e.g.:
 Sort.by(Person::getFirstName, Person::getLastName)
 ```
 
+=== `@ProjectedPayload` opt-in required for projections
+
+In our efforts to refine `@ProjectedPayload` experience, we now require projection parameter types to be annotated with `@ProjectedPayload`.
+To ease migration we log any occurence of a non-annotated projection type to provide guidance about types that must be annotated to ensure proper projection functionality. 
+We plan to remove logging for the `2026.1` (November 2026) release train to conclude our phase out supporting not recommended annotation usage.
+
+```java
+@ProjectedPayload
+interface AnnotatedInterface { … }
+
+interface ThirdPartyInterface { … }
+
+@Controller
+class Controller {
+
+  @PostMapping(…)
+  void supportsAnnotatedType(AnnotatedInterface param) {
+    // …
+  }
+
+  @PostMapping(…)
+  void supportsThirdPartyTypes(@ProjectedPayload ThirdPartyInterface param) {
+    // …
+  }
+
+  @PostMapping(…)
+  void unsupportedUsage(ThirdPartyInterface param) {
+    // …
+  }
+}
+```
+
 [[jpa]]
 == Spring Data JPA - 4.1
 
