@@ -1,1 +1,1 @@
-https://github.com/spring-projects/spring-data-commons.wiki.git
+https://github.com/spring-projects/spring-data-commons/wiki
