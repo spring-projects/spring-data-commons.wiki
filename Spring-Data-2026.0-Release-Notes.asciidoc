@@ -2,7 +2,7 @@
 
 === General Themes
 
-* Upgrade to Kotlin 2.3.10
+* Upgrade to Kotlin 2.3.20
 * Upgrade to Vavr 0.11.0
 * Type-safe Property Paths
 
@@ -120,6 +120,37 @@ class Controller {
 
 [[redis]]
 == Spring Data Redis - 4.1
+
+=== Annotation-driven Pub/Sub Listener Endpoints
+
+Spring Data Redis now supports annotation-driven Pub/Sub Listener Endpoints built on Spring Messaging. Annotation-driven endpoints are called once a Pub/Sub message is received by a channel or pattern subscription through `RedisMessageListenerContainer`. 
+
+You can activate annotation-driven listener endpoints through `@EnableRedisListeners` on a configuration class such as shown below:
+
+[source,java,indent=0,subs="verbatim,quotes"]
+----
+@Configuration
+@EnableRedisListeners
+public class RedisConfiguration {
+
+  @Bean
+  public RedisMessageListenerContainer redisMessageListenerContainer(RedisConnectionFactory connectionFactory) {
+
+    RedisMessageListenerContainer factory = new RedisMessageListenerContainer();
+    factory.setConnectionFactory(connectionFactory);
+    return factory;
+  }
+}
+
+@Component
+public class MyService {
+
+  @RedisListener(topic = "my-channel")
+  public void processOrder(String data) { ... }
+}
+----
+
+Annotated endpoints can make use of various message converters by specifying a MIME type through `@RedisListener(consumes)`. While Pub/Sub messages themselves do not feature headers, a `@RedisListener(consumes)` declaration indicates a desired media type. 
 
 [[keyvalue]]
 == Spring Data KeyValue - 4.1
