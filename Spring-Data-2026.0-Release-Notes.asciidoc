@@ -106,6 +106,21 @@ class Controller {
 [[mongodb]]
 == Spring Data MongoDB - 5.1
 
+=== Multi Collection Bulk Write API
+
+`MongoOperations.bulkWrite(...)` can be used to issue a single request with mixed insert, update, and delete operations across multiple collections (requires MongoDB 8.0+) or just a single collection. In the latter case the new `bulkWrite` method can also be used with older MongoDB server versions.
+
+```java
+Bulk bulk = Bulk.create(builder -> builder.inCollection(Jedi.class, spec -> spec
+        .insert(new Jedi("Luke", "Skywalker"))
+        .insert(new Jedi("Leia", "Princess"))
+        .updateOne(where("firstname").is("Leia"), new Update().set("lastname", "Organa")))
+    .inCollection(Sith.class, spec -> spec.upsert(where("name").is("Darth Sidious"), Update.update("realName", "Palpatine")))
+);
+
+BulkWriteResult result = operations.bulkWrite(bulk, BulkWriteOptions.ordered());
+```
+
 [[neo4j]]
 == Spring Data Neo4j - 8.1
 
