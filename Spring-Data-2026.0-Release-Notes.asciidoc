@@ -167,6 +167,19 @@ public class MyService {
 
 Annotated endpoints can make use of various message converters by specifying a MIME type through `@RedisListener(consumes)`. While Pub/Sub messages themselves do not feature headers, a `@RedisListener(consumes)` declaration indicates a desired media type. 
 
+== CAS Operations for `SET` and `DEL`
+
+We now support value-based conditions for `SET` and `DEL` enabling `compareAndSet(…)` and `compareAndDelete(…)` functionality. With growing command complexity we do not want to introduce additional overloads, instead we provide functional command configuration for `set` and `delete`:
+
+[source,java,indent=0,subs="verbatim,quotes"]
+----
+valueOps.set(key, newValue, spec -> spec.ifEquals().value(expectedValue).expire(Duration.ofSeconds(10)));
+
+valueOps.set(key, newValue, spec -> spec.ifEquals().digest(expectedHex16Digest).expiration(Expiration.keepTtl()));
+
+redisTemplate.delete(key, it -> it.ifNotEquals().value(value));
+----
+
 [[keyvalue]]
 == Spring Data KeyValue - 4.1
 
