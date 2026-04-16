@@ -99,9 +99,46 @@ class Controller {
 [[relational]]
 == Spring Data Relational - 4.1
 
+=== Single-statement insert or update
+
+Spring Data JDBC and Spring Data R2DBC can persist a root aggregate with a single _upsert_ statement when the identifier is already known. The row is inserted if it does not exist, or updated if it does. 
+`@ReadOnlyProperty` (insert-only columns) remain untouched in the update path.
+The statement is generated specifically for a given dialect. For example a standard `MERGE` for H2, `INSERT … ON CONFLICT` for PostgreSQL or `INSERT … ON DUPLICATE KEY UPDATE` for MySQL & MariaDB.
+
+*Limitations*: 
+
+- Aggregate root must have an id set.
+- Optimistic locking via `@Version` is not applied.
+- Microsoft SQL Server requires enabled `IDENTITY_INSERT`.
+
+*Supported Dialects*: Ansi, Db2, HsqlDb, H2, MariaDb, MySql, Oracle, Postgres, SqlServer
+
 === Spring Data JDBC - 4.1
 
+=== Single-statement upsert
+
+```java
+LegoSet lego = new LegoSet();
+lego.id = 75192;
+lego...
+
+template.upsert(lego);
+```
+
 === Spring Data R2DBC - 4.1
+
+=== Single-statement upsert
+
+```java
+LegoSet lego = new LegoSet();
+lego.id = 75192;
+lego...
+
+template.upsert(LegoSet.class)
+    .inTable("my_lego")
+    .one(lego)
+    .subscribe();
+```
 
 [[mongodb]]
 == Spring Data MongoDB - 5.1
