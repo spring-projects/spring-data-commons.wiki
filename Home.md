@@ -11,9 +11,11 @@ Please have a look at the version pages for more details and EOL dates.
 
 See the following release notes for upgrade instructions and new and noteworthy features:
 
+* [[Spring Data 2026.0 Release Notes (Preview)|Spring-Data-2026.0-Release-Notes]]
 * [[Spring Data 2025.1 Release Notes|Spring-Data-2025.1-Release-Notes]]
 * [[Spring Data 2025.0 Release Notes|Spring-Data-2025.0-Release-Notes]]
 * [[Spring Data 2024.1 Release Notes|Spring-Data-2024.1-Release-Notes]]
+  * ⚠️ OSS End of Life since **December 2025**
 * [[Spring Data 2024.0 Release Notes|Spring-Data-2024.0-Release-Notes]]
   * ⚠️ OSS End of Life since **June 2025**
 * [[Spring Data 2023.1 (Vaughan) Release Notes|Spring-Data-2023.1-(Vaughan)-Release-Notes]]
