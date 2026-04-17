@@ -217,6 +217,17 @@ valueOps.set(key, newValue, spec -> spec.ifEquals().digest(expectedHex16Digest).
 redisTemplate.delete(key, it -> it.ifNotEquals().value(value));
 ----
 
+== Option to use `FLUSHDB` for `RedisCacheManager.resetCaches()`
+
+`RedisCacheManager` now supports `FLUSHDB` for resetting caches by flushing the entire database. This support should be used cautiously and with proper consideration in cases if e.g. the database is only used for `RedisCache` purposes without storage of other data by the application or other applications.
+
+[source,java,indent=0,subs="verbatim,quotes"]
+----
+RedisCacheManager.builder(cacheWriter)
+    .withResetCachesStrategy(ResetStrategy.flushDb())
+    .build();
+----
+
 [[keyvalue]]
 == Spring Data KeyValue - 4.1
 
