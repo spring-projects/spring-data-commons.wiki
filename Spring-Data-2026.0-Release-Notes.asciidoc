@@ -230,6 +230,10 @@ RedisCacheManager.builder(cacheWriter)
     .build();
 ----
 
+== Migration to Jedis `UnifiedJedis` 
+
+When using the Jedis client, we now use `UnifiedJedis`, `RedisClient`, and `RedisClusterClient` by default instead of `Jedis` respective `JedisCluster`. Migrating to the new API allows consumption of newer features that are not available through the older `Jedis` types. Constructors accepting the older Jedis types have been deprecated and will be removed with the next major revision. A key difference between Jedis and UnifiedJedis is that UnifiedJedis maintains a connection pool internally managing its own state, also in terms of transaction and pipeline support.
+
 [[keyvalue]]
 == Spring Data KeyValue - 4.1
 
