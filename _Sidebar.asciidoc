@@ -8,7 +8,9 @@ link:Release-Trains[**Release Trains**]
 
 ## Release Notes
 
-link:Spring-Data-2026.0-Release-Notes[**2026.0** (Preview)]
+link:Spring-Data-2026.1-Release-Notes[**2026.1** (Preview)]
+
+link:Spring-Data-2026.0-Release-Notes[**2026.0**]
 
 link:Spring-Data-2025.1-Release-Notes[**2025.1**]
 
