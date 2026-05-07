@@ -51,20 +51,20 @@
 == Spring Data Couchbase - 6.2
 
 [[cassandra]]
-== Spring Data for Apache Cassandra - 5.1
+== Spring Data for Apache Cassandra - 5.2
 
 [[redis]]
-== Spring Data Redis - 4.1
+== Spring Data Redis - 4.2
 
 [[keyvalue]]
-== Spring Data KeyValue - 4.1
+== Spring Data KeyValue - 4.2
 
 [[rest]]
-== Spring Data REST - 5.1
+== Spring Data REST - 5.2
 
 
 [[ldap]]
-== Spring Data LDAP - 4.1
+== Spring Data LDAP - 4.2
 
 = Release Dates
 
