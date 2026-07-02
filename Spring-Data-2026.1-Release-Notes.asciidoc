@@ -31,6 +31,21 @@
 [[jpa]]
 == Spring Data JPA - 4.2
 
+=== Stricter validation of named repository queries in `@Query`
+
+When `@Query(name = "…")` or `@Query(countName = "…")` reference a named query that does not exist, Spring Data JPA now consistently throws a `QueryCreationException` at repository initialization. Absent named querties previously fell back to a derived query silently, which made typos easy to miss.
+
+Applications using `name` or `countName` with a value that does not resolve to an existing named query will fail to start and surface the mismatch. For example, the following declaration now requires that a named query `UserRepository.findByLastname.count` exists:
+
+[source,java]
+----
+@Query(value = "select u from User u where u.lastname = :lastname",
+       countName = "UserRepository.findByLastname.count")
+Page<User> findByLastname(String lastname, Pageable pageable);
+----
+
+To fix this, either register the corresponding named query or remove `countName` to let Spring Data JPA derive the count query automatically. The derived `<name>.count` convention, used when `countName` is not set at all, is unaffected and continues to fall back silently.
+
 [[relational]]
 == Spring Data Relational - 4.2
 
