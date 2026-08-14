@@ -2,7 +2,7 @@
 
 === General Themes
 
-* 
+* Redis JSON
 
 === Participating Modules
 
@@ -70,6 +70,22 @@ To fix this, either register the corresponding named query or remove `countName`
 
 [[redis]]
 == Spring Data Redis - 4.2
+
+=== Redis JSON
+
+We now ship support for Redis JSON supporting JSON Path v2. `RedisJsonTemplate` is the main entrypoint providing a fluent API for JSON operations, for example: 
+
+[source,java]
+----
+RedisJsonTemplate<String> jsonTemplate = RedisJsonTemplate.create(connectionFactory);
+jsonTemplate.set(key, person);
+JsonOperations.JsonResult result = jsonTemplate.get(key);
+
+List<Person> people = result.as(new ParameterizedTypeReference<List<Person>>() {});
+
+List<@Nullable Long> matchingIndices = jsonTemplate.array(key).index(2)
+		.insert("foo", "bar", "baz");
+----
 
 [[keyvalue]]
 == Spring Data KeyValue - 4.2
