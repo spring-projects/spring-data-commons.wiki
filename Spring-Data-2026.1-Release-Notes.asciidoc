@@ -87,6 +87,10 @@ List<@Nullable Long> matchingIndices = jsonTemplate.array(key).index(2)
 		.insert("foo", "bar", "baz");
 ----
 
+=== Migration of `JedisClusterConnection` to `UnifiedJedis`
+
+We've migrated the internals of our Jedis Cluster Connection class towards `UnifiedJedis`, specifically `JedisMultiKeyClusterCommandCallback` and `JedisClusterCommandCallback`. These are mainly internal interfaces. In case your application is making use of these, please update your calls accordingly.
+
 [[keyvalue]]
 == Spring Data KeyValue - 4.2
 
