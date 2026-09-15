@@ -14,6 +14,7 @@ See the following release notes for upgrade instructions and new and noteworthy 
 * [[Spring Data 2026.0 Release Notes|Spring-Data-2026.0-Release-Notes]]
 * [[Spring Data 2025.1 Release Notes|Spring-Data-2025.1-Release-Notes]]
 * [[Spring Data 2025.0 Release Notes|Spring-Data-2025.0-Release-Notes]]
+  * ⚠️ OSS End of Life since **July 2026**
 * [[Spring Data 2024.1 Release Notes|Spring-Data-2024.1-Release-Notes]]
   * ⚠️ OSS End of Life since **December 2025**
 * [[Spring Data 2024.0 Release Notes|Spring-Data-2024.0-Release-Notes]]
