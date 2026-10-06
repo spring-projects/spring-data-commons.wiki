@@ -3,6 +3,7 @@
 === General Themes
 
 * Redis JSON
+* Support Hibernate 8 through JPA 4.0
 
 === Participating Modules
 
@@ -90,6 +91,10 @@ List<@Nullable Long> matchingIndices = jsonTemplate.array(key).index(2)
 === Migration of `JedisClusterConnection` to `UnifiedJedis`
 
 We've migrated the internals of our Jedis Cluster Connection class towards `UnifiedJedis`, specifically `JedisMultiKeyClusterCommandCallback` and `JedisClusterCommandCallback`. These are mainly internal interfaces. In case your application is making use of these, please update your calls accordingly.
+
+=== `SubscriptionListener` notification forwarding to `@RedisListener` beans
+
+We now forward subscription listener callbacks to beans that implement https://docs.spring.io/spring-data-redis/reference/api/java/org/springframework/data/redis/connection/SubscriptionListener.html[`SubscriptionListener`] for all `@RedisListener` topics declared in the class.
 
 [[keyvalue]]
 == Spring Data KeyValue - 4.2
