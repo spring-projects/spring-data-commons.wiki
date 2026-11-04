@@ -5,9 +5,13 @@ Favors convention over configuration and is designed to get you up and running a
 
 See [spring.io/projects/spring-data](https://spring.io/projects/spring-data) for details.
 
-## Release Notes and Supported Versions
+## Supported Versions
 
-See the following release notes for upgrade instructions and new and noteworthy features:
+Spring Data 2026.0 and 2025.1 are the actively maintained versions. See the ["Supported Versions"](https://spring.io/projects/spring-data#support) for further details and EOL dates.
+
+## Release Notes
+
+See the following release notes for upgrade instructions and _new and noteworthy_ features:
 
 * [[Spring Data 2026.1 Release Notes|Spring-Data-2026.1-Release-Notes]] (preview)
 * [[Spring Data 2026.0 Release Notes|Spring-Data-2026.0-Release-Notes]]
