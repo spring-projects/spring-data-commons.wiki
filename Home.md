@@ -3,8 +3,6 @@ Spring Data provides a familiar and consistent, Spring-based programming model f
 It makes it easy to use data access technologies, relational and non-relational databases, map-reduce frameworks, and cloud-based data services. This is an umbrella project which contains many subprojects that are specific to a given database. The projects are developed by working together with many of the companies and developers that are behind these exciting technologies.
 Favors convention over configuration and is designed to get you up and running as quickly as possible.
 
-See [spring.io/projects/spring-data](https://spring.io/projects/spring-data) for details.
-
 ## Supported Versions
 
 Spring Data 2026.0 and 2025.1 are the actively maintained versions. See the ["Supported Versions"](https://spring.io/projects/spring-data#support) for further details and EOL dates.
