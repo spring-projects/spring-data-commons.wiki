@@ -1,0 +1,10 @@
+The following release notes are available for older versions of Spring Data:
+
+* link:Spring-Data-2025.0-Release-Notes[2025.0]
+* link:Spring-Data-2024.1-Release-Notes[2024.1]
+* link:Spring-Data-2024.0-Release-Notes[2024.0]
+* link:Spring-Data-2023.1-(Vaughan)-Release-Notes[2023.1]
+* link:Spring-Data-2023.0-(Ullman)-Release-Notes[2023.0]
+* link:Spring-Data-2022.0-(Turing)-Release-Notes[2022.0]
+* link:Spring-Data-2021.2-(Raj)-Release-Notes[2021.2]
+* link:Spring-Data-2021.1-(Q)-Release-Notes[2021.1]
