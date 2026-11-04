@@ -4,7 +4,7 @@ https://github.com/spring-projects/spring-data-commons/wiki/[**Home**]
 
 link:Feature-matrix[**Feature Matrix**]
 
-link:Release-Trains[**Release Trains**]
+link:https://github.com/spring-projects/spring-boot/wiki/Supported-Versions[**Supported Versions**]
 
 ## Release Notes
 
