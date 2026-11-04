@@ -14,21 +14,7 @@ link:Spring-Data-2026.0-Release-Notes[**2026.0**]
 
 link:Spring-Data-2025.1-Release-Notes[**2025.1**]
 
-link:Spring-Data-2025.0-Release-Notes[**2025.0**  (__OSS EOL__)]
-
-link:Spring-Data-2024.1-Release-Notes[**2024.1** (__OSS EOL__)]
-
-link:Spring-Data-2024.0-Release-Notes[**2024.0** (__OSS EOL__)]
-
-link:Spring-Data-2023.1-(Vaughan)-Release-Notes[**2023.1** (__OSS EOL__)]
-
-link:Spring-Data-2023.0-(Ullman)-Release-Notes[**2023.0** (__OSS EOL__)]
-
-link:Spring-Data-2022.0-(Turing)-Release-Notes[**2022.0** (__OSS EOL__)]
-
-link:Spring-Data-2021.2-(Raj)-Release-Notes[**2021.2** (__OSS EOL__)]
-
-link:Spring-Data-2021.1-(Q)-Release-Notes[**2021.1** (__EOL__)]
+link:Spring-Data-Older-Release-Notes[**Older Versions**]
 
 ## Development Process
 
