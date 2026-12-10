@@ -72,6 +72,13 @@ To fix this, either register the corresponding named query or remove `countName`
 [[redis]]
 == Spring Data Redis - 4.2
 
+=== Consistent `Expiration.from(Duration)` behavior
+
+We now consistently translate `Duration` to an expiration. In previous versions, zero durations were considered persistent. 
+Durations shorter than one millisecond, including `Duration.isZero()` as well as most negative durations result in a zero expiration that expires keys immediately when applied through `EXPIRE … 0`. Durations of **exactly -1 second** map to persistent.
+
+`Expiration.fromOrPersistent(…)` retains the previous behavior.
+
 === Redis JSON
 
 We now ship support for Redis JSON supporting JSON Path v2. `RedisJsonTemplate` is the main entrypoint providing a fluent API for JSON operations, for example: 
